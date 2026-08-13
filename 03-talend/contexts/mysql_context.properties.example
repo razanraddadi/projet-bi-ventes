@@ -1,0 +1,10 @@
+#
+ Modèle de configuration. Copie ce fichier en mysql_context.properties
+#
+
+mysql_host=localhost
+mysql_port=3306
+mysql_database=dw_pfe
+mysql_user=root
+mysql_password=REMPLACE_MOI
+input_path=C:/Users/razan/Documents/projet-bi-ventes/01-sources/samples

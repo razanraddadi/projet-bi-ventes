@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_NYjNwSisEfGHl5wvYM5bSg" name="ventes" id="_NYjNwCisEfGHl5wvYM5bSg" dataPackage="_NYjNwiisEfGHl5wvYM5bSg" Server="Localhost 127.0.0.1" FilePath="C:/Users/razan/Downloads/pfeclean/Ventes_Enrichies_Final.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_NYjNwiisEfGHl5wvYM5bSg" name="default" dataManager="_NYjNwSisEfGHl5wvYM5bSg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_NYjNwyisEfGHl5wvYM5bSg" id="_DT5R8CisEfGHl5wvYM5bSg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNxCisEfGHl5wvYM5bSg" label="Id_Vente" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNxSisEfGHl5wvYM5bSg" label="Date_Vente" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNxiisEfGHl5wvYM5bSg" label="Nom_Magasin" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNxyisEfGHl5wvYM5bSg" label="Client_Id" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNyCisEfGHl5wvYM5bSg" label="Produit_ID" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNySisEfGHl5wvYM5bSg" label="Quantite" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNyiisEfGHl5wvYM5bSg" label="Remise" length="4" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNyyisEfGHl5wvYM5bSg" label="Date_Propre" length="8" talendType="id_Date" pattern="&quot;MM-dd-yy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNzCisEfGHl5wvYM5bSg" label="Est_Jour_Ferie" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNzSisEfGHl5wvYM5bSg" label="Zone" length="1" talendType="id_Character" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNziisEfGHl5wvYM5bSg" label="Est_Vacances" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_NYjNzyisEfGHl5wvYM5bSg" label="Ville" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

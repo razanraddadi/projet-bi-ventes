@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_pIQ2QS2zEfGW_JO9O3BDIg" name="clients" dataPackage="_pIQ2Qi2zEfGW_JO9O3BDIg" Server="Localhost 127.0.0.1" FilePath="C:/Users/razan/Downloads/pfeclean/xlsx/cletntalendclient.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_pIQ2Qi2zEfGW_JO9O3BDIg" name="default" dataManager="_pIQ2QS2zEfGW_JO9O3BDIg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_pIQ2Qy2zEfGW_JO9O3BDIg" id="_dwaNMC2zEfGW_JO9O3BDIg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2RC2zEfGW_JO9O3BDIg" label="ID_Client" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2RS2zEfGW_JO9O3BDIg" label="Nom_Client" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2Ri2zEfGW_JO9O3BDIg" label="Email" length="28" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2Ry2zEfGW_JO9O3BDIg" label="Genre" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2SC2zEfGW_JO9O3BDIg" label="Ville" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2SS2zEfGW_JO9O3BDIg" label="Pays" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2Si2zEfGW_JO9O3BDIg" label="Age" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2Sy2zEfGW_JO9O3BDIg" label="Date_Inscription" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2TC2zEfGW_JO9O3BDIg" label="Duplicate_Nom_Email" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pIQ2TS2zEfGW_JO9O3BDIg" label="Date_Naissance_Format" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

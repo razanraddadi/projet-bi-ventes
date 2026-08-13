@@ -1,0 +1,53 @@
+#
+ --- Talend : fichiers générés ---
+.metadata/
+**/.metadata/
+.Java/
+**/.Java/
+.JETEmitters/
+**/temp/
+**/target/
+*.lock
+*.log
+
+#
+ --- SECRETS ---
+.env
+.env.local
+!.env.example
+03-talend/contexts/*.properties
+!03-talend/contexts/*.properties.example
+**/context/*.properties
+!**/context/*.properties.example
+*credentials*
+*.pem
+*.key
+
+#
+ --- Données brutes (seuls les échantillons sont versionnés) ---
+01-sources/raw/
+01-sources/**/*.csv
+01-sources/**/*.xlsx
+!01-sources/samples/**
+!01-sources/**/README.md
+
+#
+ --- Power BI ---
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+TempSaves/
+$*.pbix
+
+#
+ --- Python / notebooks ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+#
+ --- Système ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
