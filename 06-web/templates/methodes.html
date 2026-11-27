@@ -1,0 +1,276 @@
+{% extends "base.html" %}
+{% block title %}Évaluation — DataVision BI{% endblock %}
+{% block ptitle %}Évaluation des méthodes{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Évaluation</span>{% endblock %}
+{% block actions %}
+  <span class="src {{ 'reel' if sources.get('comparaison',{}).get('reel') else 'demo' }}">
+    <span class="dot"></span>{{ sources.get('comparaison',{}).get('note','—') }}
+  </span>
+  <span class="src reel">
+    <span class="dot"></span>Fusion 80,6 % · meilleure isolée 77,8 %
+  </span>
+{% endblock %}
+
+{% block content %}
+
+<div class="note">
+  <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <span>La question posée n'est pas « est-ce que mon chatbot marche ? » — on répond toujours oui —
+    mais <b>quelle méthode répond le mieux, sur quel type de question, et à quel prix</b>.
+    Cinq méthodes sont mises en concurrence sur le même jeu de test, avec les mêmes indicateurs.</span>
+</div>
+
+<!-- Tableau comparatif -->
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        Banc d'essai — exactitude par famille de questions
+      </div>
+      <div class="sub">Une seule boucle, la même pour toutes les méthodes. Aucun traitement de faveur.</div>
+    </div>
+  </div>
+  <div class="card-b" style="padding-top:.4rem;">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>Méthode</th>
+          {% for c in colonnes %}<th class="num">{{ c|replace('_',' ')|capitalize }}</th>{% endfor %}
+          <th class="bar-cell">Global</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in comparaison %}
+        <tr class="{% if 'Fusion' in r.methode|string %}hi{% endif %}">
+          <td style="font-weight:600;">{{ r.methode }}</td>
+          {% for c in colonnes %}
+          <td class="num">{{ r[c] }} %</td>
+          {% endfor %}
+          <td class="bar-cell">
+            <div class="bar"><i class="{% if 'Fusion' in r.methode|string %}g{% endif %}"
+              style="width:{{ r['global'] }}%"></i></div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Lecture des résultats -->
+<div class="grid3">
+  <div class="card">
+    <div class="card-b">
+      <div style="font-size:.85rem;font-weight:700;color:var(--th);margin-bottom:.5rem;">
+        Chaque méthode a son terrain</div>
+      <p style="font-size:.82rem;color:var(--tm);line-height:1.7;">
+        Les méthodes vectorielles retrouvent du <b>texte</b> : elles répondent bien à la FAQ
+        et s'effondrent sur le calcul — aucune ne sait additionner. Les règles calculent
+        exactement mais ne comprennent que ce qui a été prévu. C'est précisément cette
+        complémentarité qui justifie la fusion.</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-b">
+      <div style="font-size:.85rem;font-weight:700;color:var(--th);margin-bottom:.5rem;">
+        La famille qu'on oublie</div>
+      <p style="font-size:.82rem;color:var(--tm);line-height:1.7;">
+        <b>Hors-sujet.</b> Sans elle, un système qui répond toujours quelque chose obtient
+        un excellent score tout en étant inutilisable. Une recherche du plus proche voisin
+        renvoie <i>toujours</i> un résultat, même quand rien ne correspond : c'est
+        mathématique, pas accidentel.</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-b">
+      <div style="font-size:.85rem;font-weight:700;color:var(--th);margin-bottom:.5rem;">
+        La vérité terrain est calculée</div>
+      <p style="font-size:.82rem;color:var(--tm);line-height:1.7;">
+        Pour la famille « calcul », les réponses attendues sont obtenues par pandas sur le
+        catalogue corrigé. Elles sont donc justes par construction et se recalculent seules
+        si les données changent — aucun chiffre codé en dur à maintenir.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Étude d'ablation -->
+{% if ablation %}
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M4 16V8M8 16V4M12 16v-5M16 16v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        Étude d'ablation — que coûte le retrait de chaque brique ?
+      </div>
+      <div class="sub">On retire une brique à la fois et on remesure. C'est la seule
+        façon de prouver qu'une brique sert à quelque chose plutôt que de l'affirmer.</div>
+    </div>
+  </div>
+  <div class="card-b" style="padding-top:.4rem;">
+    <table class="tbl">
+      <thead><tr><th>Variante</th><th>Brique retirée</th><th class="num">Score</th>
+        <th class="num">Perte</th><th class="bar-cell">Impact</th></tr></thead>
+      <tbody>
+        {% set mx = ablation | map(attribute='perte_points') | max %}
+        {% for a in ablation %}
+        <tr class="{% if a.brique == '-' %}hi{% endif %}">
+          <td style="font-weight:600;">{{ a.variante }}</td>
+          <td><code>{{ a.brique }}</code></td>
+          <td class="num">{{ a.score }} %</td>
+          <td class="num" style="font-weight:700;color:{% if a.perte_points > 20 %}#DC2626{% elif a.perte_points > 0 %}#D97706{% else %}var(--ts){% endif %}">
+            {{ '—' if a.perte_points == 0 else ('−%.1f'|format(a.perte_points)) }}</td>
+          <td class="bar-cell">
+            {% if a.perte_points > 0 %}
+            <div class="bar"><i style="width:{{ (100 * a.perte_points / mx)|round(1) }}%;background:#DC2626"></i></div>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <div class="note" style="margin-top:1rem;">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Plus la perte est grande, plus la brique est indispensable. Retirer les
+        <b>règles</b> fait chuter le système de 46,8 points : c'est la colonne vertébrale.
+        À l'inverse, la couche <b>multilingue</b> ne coûte rien ici — le jeu de test est
+        en français, elle n'a donc rien à y faire. Une perte nulle est une information,
+        pas un échec : elle dit où la brique doit être évaluée, pas qu'elle est inutile.</span>
+    </div>
+  </div>
+</div>
+{% endif %}
+
+<!-- Architecture du routeur -->
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M3 10h4M13 10h4M10 3v4M10 13v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+        Architecture du routeur
+      </div>
+      <div class="sub">Trois décisions, chacune justifiable devant un jury.</div>
+    </div>
+  </div>
+  <div class="card-b">
+    <table class="tbl">
+      <thead><tr><th style="width:38px">#</th><th>Étape</th><th>Justification</th><th class="num">Appels</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="rt-n">1</span></td>
+          <td style="font-weight:600;">Conversation</td>
+          <td style="color:var(--tm);">Un chatbot qui ne dit pas bonjour paraît cassé même quand tout le reste fonctionne.</td>
+          <td class="num">{{ compteur.conversation }}</td>
+        </tr>
+        <tr>
+          <td><span class="rt-n">2</span></td>
+          <td style="font-weight:600;">Règles + pandas</td>
+          <td style="color:var(--tm);">Une règle qui reconnaît « combien de produits en promotion » est une <b>certitude</b> ; la similarité cosinus n'est qu'une <b>estimation</b>.</td>
+          <td class="num">{{ compteur.regles }}</td>
+        </tr>
+        <tr>
+          <td><span class="rt-n">3</span></td>
+          <td style="font-weight:600;">Garde-fou de vocabulaire</td>
+          <td style="color:var(--tm);">Refus si aucun mot de la question n'appartient au domaine. Tolérant aux fautes de frappe : trois niveaux, du mot exact à la distance d'édition.</td>
+          <td class="num">—</td>
+        </tr>
+        <tr>
+          <td><span class="rt-n">4</span></td>
+          <td style="font-weight:600;">Index FAQ</td>
+          <td style="color:var(--tm);">FAQ et produits sont deux index <b>séparés</b>. Les mélanger laisse une fiche produit gagner contre une question de service.</td>
+          <td class="num">{{ compteur.faq }}</td>
+        </tr>
+        <tr>
+          <td><span class="rt-n">5</span></td>
+          <td style="font-weight:600;">Index produits</td>
+          <td style="color:var(--tm);">Consulté seulement si la question emploie le vocabulaire du catalogue, chacun avec son propre seuil.</td>
+          <td class="num">{{ compteur.produit }}</td>
+        </tr>
+        <tr>
+          <td><span class="rt-n">6</span></td>
+          <td style="font-weight:600;">Refus explicite</td>
+          <td style="color:var(--tm);">Répondre avec assurance à une question qu'on n'a pas comprise est pire que ne pas répondre : rien ne signale l'erreur à l'utilisateur.</td>
+          <td class="num">{{ compteur.refus }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Évaluation du recommandeur -->
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M10 1.5l2.3 5.5 5.7.5-4.4 3.8 1.4 5.7L10 14l-5 3 1.4-5.7L2 7.5l5.7-.5L10 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        Système de recommandation — le système bat-il un simple « top ventes » ?
+      </div>
+      <div class="sub">C'est la première question du jury : « comment savez-vous que ça marche ? »</div>
+    </div>
+  </div>
+  <div class="card-b">
+    <div class="kpis">
+      <div class="kpi"><span class="kpi-l">Densité de la matrice</span>
+        <span class="kpi-v">{{ stats_reco.densite_pct }} %</span>
+        <span class="kpi-d">{{ stats_reco.interactions }} interactions</span></div>
+      <div class="kpi"><span class="kpi-l">Paires exploitables</span>
+        <span class="kpi-v">{{ stats_reco.paires_pct }} %</span>
+        <span class="kpi-d">{{ stats_reco.paires_utiles }} / {{ stats_reco.paires_totales }}</span></div>
+      {% if evaluation %}
+      <div class="kpi"><span class="kpi-l">Precision@5 système</span>
+        <span class="kpi-v">{{ '%.4f'|format(evaluation.precision_systeme) }}</span>
+        <span class="kpi-d">{{ evaluation.clients_testes }} clients testés</span></div>
+      <div class="kpi"><span class="kpi-l">Precision@5 baseline</span>
+        <span class="kpi-v">{{ '%.4f'|format(evaluation.precision_baseline) }}</span>
+        <span class="kpi-d">best-sellers</span></div>
+      {% endif %}
+    </div>
+
+    {% if evaluation %}
+    <div class="note {% if evaluation.gain <= 0 %}warn{% endif %}" style="margin-top:1.1rem;">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>
+        {% if evaluation.gain > 0 %}
+        Le système fait mieux que les best-sellers ({{ '%+.4f'|format(evaluation.gain) }}) :
+        <b>la personnalisation apporte quelque chose</b>.
+        {% else %}
+        Les best-sellers font aussi bien. <b>C'est un résultat honnête à présenter :</b>
+        avec une médiane de {{ stats_reco.achats_median }} achat(s) par client, il y a trop peu
+        d'historique pour personnaliser. Le système fonctionne — c'est le volume de données qui manque.
+        Un résultat négatif expliqué vaut mieux qu'un résultat positif inventé.
+        {% endif %}
+      </span>
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+<!-- Limites assumées -->
+<div class="card">
+  <div class="card-h"><div class="card-t">
+    <svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5L18 16H2L10 2.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M10 8v3M10 13.5v.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    Limites assumées</div></div>
+  <div class="card-b">
+    <table class="tbl">
+      <tbody>
+        <tr><td style="font-weight:600;width:200px;">Calibration du seuil</td>
+          <td style="color:var(--tm);">Le seuil est choisi <b>sur le jeu de test</b> : c'est du réglage
+          sur les données d'évaluation, donc optimiste. Avec un corpus de questions réelles il
+          faudrait deux jeux distincts. À 36 questions la séparation n'aurait aucun sens statistique.</td></tr>
+        <tr><td style="font-weight:600;">Absence d'avis clients</td>
+          <td style="color:var(--tm);">Le catalogue scrapé ne contient ni note ni nombre d'avis.
+          Les questions du type « quel est le meilleur produit » sont donc impossibles à traiter
+          honnêtement — le chatbot le dit plutôt que d'inventer un classement.</td></tr>
+        <tr><td style="font-weight:600;">Catégories déduites</td>
+          <td style="color:var(--tm);">La catégorie d'origine venait de la page de listing, pas de la
+          fiche produit : elle était fausse une fois sur deux. La correction combine règles,
+          embeddings zero-shot et un contrôle de vraisemblance par le prix.</td></tr>
+        <tr><td style="font-weight:600;">Périmètre géographique</td>
+          <td style="color:var(--tm);">Les quatre enseignes sont tunisiennes, en dinars. Toute
+          comparaison France / Tunisie est hors de portée de ces données et n'est pas annoncée.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Boutique — DataVision{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body class="cbody">
+
+<!-- ── Barre de navigation client ── -->
+<header class="cnav">
+  <div class="cnav-in">
+    <a href="{{ url_for('boutique') }}" class="cnav-logo">
+      <div class="logo-i">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="13" width="4" height="8" rx="1.2" fill="currentColor"/><rect x="10" y="8" width="4" height="13" rx="1.2" fill="currentColor"/><rect x="17" y="3" width="4" height="18" rx="1.2" fill="currentColor"/></svg>
+      </div>
+      <span>Data<span>Vision</span> Store</span>
+    </a>
+
+    <nav class="cnav-links">
+      <a href="{{ url_for('boutique') }}" class="cl {% if page=='boutique' %}on{% endif %}">Boutique</a>
+      <a href="{{ url_for('mes_recommandations') }}" class="cl {% if page=='mesreco' %}on{% endif %}">
+        Pour vous
+        <span class="cl-dot"></span>
+      </a>
+      <a href="{{ url_for('mon_compte') }}" class="cl {% if page=='compte' %}on{% endif %}">Mon compte</a>
+    </nav>
+
+    <div class="cnav-right">
+      <button class="cn-btn" data-theme-toggle aria-label="Thème">
+        <svg class="imoon" viewBox="0 0 20 20" fill="none"><path d="M17.5 11A8 8 0 119 2.5a6 6 0 008.5 8.5z" stroke="currentColor" stroke-width="1.5"/></svg>
+        <svg class="isun" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M4.2 15.8l1.4-1.4M14.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <button class="cn-btn" onclick="ouvrirPanier()" aria-label="Panier" style="position:relative">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M2 2h2.5l2.2 11.2a1.6 1.6 0 001.6 1.3h7.9a1.6 1.6 0 001.55-1.25L19 5.5H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="18" r="1.3" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="18" r="1.3" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="cn-badge" id="pn" style="display:none">0</span>
+      </button>
+      <div class="cn-user">
+        <div class="av sm">{{ user.avatar }}</div>
+        <div class="cn-ui">
+          <span class="cn-un">{{ user.name }}</span>
+          <span class="cn-uid">Client #{{ user.client_id }}</span>
+        </div>
+      </div>
+      <a href="{{ url_for('logout') }}" class="cn-btn dg" title="Déconnexion">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M7 10h9M13 7l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 3H4a1 1 0 00-1 1v12a1 1 0 001 1h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="cmain">
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for cat, msg in messages %}<div class="flash {{ cat }}">{{ msg }}</div>{% endfor %}
+  {% endwith %}
+  {% block content %}{% endblock %}
+</main>
+
+<!-- ══ CHAT FLOTTANT ══ -->
+<button class="chat-fab" id="chat-fab" onclick="toggleChat()" aria-label="Assistant">
+  <svg class="ic-open" viewBox="0 0 24 24" fill="none"><path d="M20 13a3.5 3.5 0 01-3.5 3.5H8L3.5 20v-3.9A3.5 3.5 0 013 13V7a3.5 3.5 0 013.5-3.5h10A3.5 3.5 0 0120 7v6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <svg class="ic-close" viewBox="0 0 24 24" fill="none"><path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+  <span class="fab-ping"></span>
+</button>
+
+<div class="chat-panel" id="chat-panel">
+  <div class="cp-head">
+    <div class="bot-id">
+      <div class="bot-av">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M17 11a3 3 0 01-3 3H7l-4 3v-3.5A3 3 0 012 11V6a3 3 0 013-3h9a3 3 0 013 3v5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <div class="bot-n">Assistant DataVision</div>
+        <div class="bot-s"><span class="pulse"></span>en ligne · fr / en / ar</div>
+      </div>
+    </div>
+    <button class="cp-x" onclick="toggleChat()" aria-label="Fermer">
+      <svg viewBox="0 0 20 20" fill="none"><path d="M6 6l8 8M14 6l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <div class="cp-msgs" id="msgs"></div>
+
+  <div class="cp-sugg" id="sugg">
+    <button class="sg" onclick="poser(this.textContent)">Le produit le moins cher</button>
+    <button class="sg" onclick="poser(this.textContent)">Combien de produits en promotion ?</button>
+    <button class="sg" onclick="poser(this.textContent)">Délais de livraison ?</button>
+    <button class="sg" onclick="poser(this.textContent)">Montre-moi des casques</button>
+  </div>
+
+  <div class="cp-in">
+    <input id="q" type="text" placeholder="Écrivez votre message…" autocomplete="off">
+    <button class="send" id="send" onclick="envoyer()" aria-label="Envoyer">
+      <svg viewBox="0 0 20 20" fill="none"><path d="M2 10l16-7-7 16-2-7-7-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ══ PANIER ══ -->
+<div class="modal-bg" id="cart-modal" onclick="if(event.target===this)fermerPanier()">
+  <div class="modal">
+    <div class="modal-h">
+      <h3>Mon panier</h3>
+      <button class="modal-x" onclick="fermerPanier()">✕</button>
+    </div>
+    <div class="modal-b" id="cart-body"></div>
+    <div class="modal-f">
+      <div class="cart-total">Total : <strong id="cart-total">0</strong> DT</div>
+      <button class="btn pri" onclick="commander()">Valider la commande</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-w" id="toast-w"></div>
+
+<script>
+/* ══ CHAT ══ */
+var chatOuvert=false, msgs=document.getElementById('msgs'), qi=document.getElementById('q');
+var ACCUEIL="Bonjour {{ user.name.split()[0] }} 👋\n\nJe peux vous aider à trouver un produit, "+
+  "vous renseigner sur les prix et promotions, ou répondre sur la livraison, "+
+  "le paiement et la garantie.";
+
+function toggleChat(){
+  chatOuvert=!chatOuvert;
+  document.getElementById('chat-panel').classList.toggle('on',chatOuvert);
+  document.getElementById('chat-fab').classList.toggle('on',chatOuvert);
+  if(chatOuvert){
+    if(!msgs.children.length)botDit({reponse:ACCUEIL,voie:'conversation',voie_libelle:'Conversation'});
+    setTimeout(function(){qi.focus();},250);
+  }
+}
+
+function icoVoie(v){
+  var m={regles:'✓',faq:'?',produit:'▣',conversation:'💬',refus:'✕'};
+  return m[v]||'•';
+}
+
+function moiDit(t){
+  var d=document.createElement('div');d.className='m me';
+  d.innerHTML='<div class="bub">'+escapeHtml(t)+'</div>';
+  msgs.appendChild(d);scr();
+}
+
+function botDit(data){
+  var d=document.createElement('div');d.className='m bot';
+  var badge=data.voie?'<span class="voie v-'+data.voie+'">'+icoVoie(data.voie)+' '+
+    escapeHtml(data.voie_libelle||data.voie)+
+    (data.score!=null?' · '+Math.round(data.score*100)+'%':'')+
+    (data.langue&&data.langue!=='fr'?' · '+data.langue.toUpperCase():'')+'</span>':'';
+  var cards='';
+  if(data.produits&&data.produits.length){
+    cards='<div class="pcards">'+data.produits.map(function(p){
+      return '<div class="pcard"><div class="pcard-n">'+escapeHtml(p.titre)+
+        '<div class="pcard-m">'+escapeHtml(p.categorie)+' · '+escapeHtml(p.enseigne)+'</div></div>'+
+        (p.promo?'<span class="tag-promo">−'+p.remise.toFixed(0)+'%</span>':'')+
+        '<span class="pcard-p">'+p.prix.toFixed(0)+' DT</span></div>';
+    }).join('')+'</div>';
+  }
+  var ex=data.explication?'<div class="expl">'+escapeHtml(data.explication)+'</div>':'';
+  d.innerHTML='<div class="m-col">'+badge+'<div class="bub">'+escapeHtml(data.reponse)+'</div>'+cards+ex+'</div>';
+  msgs.appendChild(d);scr();
+}
+
+function typ(on){
+  var t=document.getElementById('tp');
+  if(on&&!t){var d=document.createElement('div');d.className='m bot';d.id='tp';
+    d.innerHTML='<div class="bub" style="padding:0"><div class="typing"><i></i><i></i><i></i></div></div>';
+    msgs.appendChild(d);scr();}
+  else if(!on&&t)t.remove();
+}
+function scr(){msgs.scrollTop=msgs.scrollHeight;}
+
+function envoyer(){
+  var q=qi.value.trim();if(!q)return;
+  moiDit(q);qi.value='';
+  document.getElementById('sugg').style.display='none';
+  document.getElementById('send').disabled=true;typ(true);
+  fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({message:q})})
+  .then(function(r){return r.json();})
+  .then(function(d){typ(false);botDit(d);document.getElementById('send').disabled=false;qi.focus();})
+  .catch(function(){typ(false);botDit({reponse:'Connexion interrompue.',voie:'refus',voie_libelle:'Erreur'});
+    document.getElementById('send').disabled=false;});
+}
+function poser(t){if(!chatOuvert)toggleChat();qi.value=t.trim();envoyer();}
+qi.addEventListener('keydown',function(e){if(e.key==='Enter')envoyer();});
+
+/* ══ PANIER ══ */
+function majPanier(d){
+  var b=document.getElementById('pn');
+  if(d.n>0){b.style.display='';b.textContent=d.n;}else{b.style.display='none';}
+  document.getElementById('cart-total').textContent=d.total.toFixed(0);
+  document.getElementById('cart-body').innerHTML=d.n?d.panier.map(function(i){
+    return '<div class="cart-row"><span class="cart-name">'+escapeHtml(i.titre)+'</span>'+
+      '<span class="cart-price">'+i.prix.toFixed(0)+' DT</span>'+
+      '<button class="cart-rm" onclick="panier(\''+i.produit_id+'\',\'remove\')">✕</button></div>';
+  }).join(''):'<p class="cart-empty">Votre panier est vide.</p>';
+}
+function panier(pid,action){
+  fetch('/api/panier',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({produit_id:pid,action:action||'add'})})
+  .then(function(r){return r.json();}).then(function(d){
+    majPanier(d);
+    if((action||'add')==='add')toast('Ajouté au panier');
+  });
+}
+function ouvrirPanier(){
+  fetch('/api/panier',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({action:'noop'})}).then(function(r){return r.json();})
+  .then(function(d){majPanier(d);document.getElementById('cart-modal').style.display='flex';});
+}
+function fermerPanier(){document.getElementById('cart-modal').style.display='none';}
+function commander(){
+  fetch('/api/panier',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({action:'clear'})}).then(function(r){return r.json();})
+  .then(function(d){majPanier(d);fermerPanier();toast('Commande enregistrée. Merci !');});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  fetch('/api/panier',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({action:'noop'})}).then(function(r){return r.json();}).then(majPanier);
+});
+</script>
+{% block js %}{% endblock %}
+</body>
+</html>

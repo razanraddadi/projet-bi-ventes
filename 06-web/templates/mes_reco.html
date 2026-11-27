@@ -1,0 +1,83 @@
+{% extends "client_base.html" %}
+{% block title %}Pour vous — DataVision Store{% endblock %}
+{% block content %}
+
+<section class="hero slim">
+  <div class="hero-txt">
+    <span class="hero-eyebrow">Client #{{ user.client_id }}</span>
+    <h1>Sélection personnalisée</h1>
+    <p>Ces produits sont classés par un moteur hybride qui combine deux signaux :
+      ce qu'achètent les clients au profil proche du vôtre, et la ressemblance avec
+      les produits que vous avez déjà commandés.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h">
+    <div>
+      <h2 class="sec-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M10 1.5l2.3 5.5 5.7.5-4.4 3.8 1.4 5.7L10 14l-5 3 1.4-5.7L2 7.5l5.7-.5L10 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        {{ recos|length }} recommandations
+      </h2>
+      <p class="sec-s">Origine du calcul : <b>{{ origine }}</b>{% if voisins %} ·
+        clients similaires : {{ voisins|join(', ') }}{% endif %}</p>
+    </div>
+  </div>
+
+  <div class="rgrid">
+    {% for r in recos %}
+    <div class="rc">
+      <div class="rc-rk">{{ loop.index }}</div>
+      <div class="rc-n">{{ r.titre }}</div>
+      <div class="rc-meta">
+        <span class="pill">{{ r.categorie }}</span>
+        <span class="pill soft">{{ r.enseigne }}</span>
+        {% if r.promo %}<span class="pill promo">−{{ r.remise|round|int }} %</span>{% endif %}
+      </div>
+      <div class="rc-sc">
+        <div class="sc-row"><span>Score d'intérêt</span><b>{{ r.score }} / 100</b></div>
+        {% if r.get('collab') is not none %}
+        {% set tot = (r.collab + r.contenu) if (r.collab + r.contenu) > 0 else 1 %}
+        <div class="mbar">
+          <i class="cb" style="width:{{ (100*r.collab/tot)|round(1) }}%"></i>
+          <i class="ct" style="width:{{ (100*r.contenu/tot)|round(1) }}%"></i>
+        </div>
+        <div class="sc-row"><span>Collaboratif {{ r.collab }}</span><span>Contenu {{ r.contenu }}</span></div>
+        {% endif %}
+        <div class="sc-row" style="margin-top:.2rem;"><span>Basé sur</span>
+          <b style="font-size:.72rem;">{{ r.base }}</b></div>
+      </div>
+      <div class="rc-ft">
+        <span class="rc-pr">{{ r.prix|round|int }} <small>DT</small></span>
+        <button class="btn pri sm" onclick="panier('{{ r.produit_id }}')">Ajouter</button>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% if historique %}
+<section class="sec">
+  <div class="sec-h"><div>
+    <h2 class="sec-t">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.4"/><path d="M10 6v4l3 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      Votre historique — {{ historique|length }} produit(s)</h2>
+    <p class="sec-s">C'est cette ligne d'achats qui est comparée à celle des autres clients.</p>
+  </div></div>
+  <div class="hist">
+    {% for h in historique %}<span class="hitem">{{ h.titre }} · <b>{{ h.prix|round|int }} DT</b></span>{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="sec">
+  <div class="note">
+    <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span>Le score combine deux mesures d'échelles différentes. Chacune est ramenée
+      entre 0 et 1 <b>avant</b> la somme : sans cette normalisation, une similarité de
+      contenu de 0,1 serait écrasée par une moyenne de notes de 4, et la pondération
+      50/50 ne voudrait rien dire.</span>
+  </div>
+</section>
+
+{% endblock %}

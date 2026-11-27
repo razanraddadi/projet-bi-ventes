@@ -1,0 +1,11 @@
+id,Nom_Magasin,Ville,Responsable,Date_Ouverture,Date_Ouverture_clean
+1,TechStore,Lyon,Alexandre Traore,2015-07-17,17/07/2015
+2,Maison Plus,Nice,Frédéric Joly-Gallet,09/08/2012,09/08/2012
+3,Mode Avenue,Toulouse,Aurore Maury-Briand,28/05/2011,28/05/2011
+4,ElectroCity,Lyon,Benjamin Carpentier,2014-10-27,27/10/2014
+5,Univers Maison,Lille,Alexandrie de la Auger,"Dec 02, 2021",02/12/2021
+6,Côté Déco,Paris,Paulette Vasseur-Pons,2020-11-20,20/11/2020
+7,SportZone,Lyon,Adrien-Édouard Rocher,20/01/2018,20/01/2018
+8,Le Marché,Toulouse,Laurence Meyer,2014-07-11,11/07/2014
+9,SuperPrix,Bordeaux,Caroline Morin,29/04/2017,29/04/2017
+10,Mobilia,Bordeaux,Joseph Barre,"Feb 18, 2021",18/02/2021

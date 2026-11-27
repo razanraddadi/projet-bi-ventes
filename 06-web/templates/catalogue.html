@@ -1,0 +1,192 @@
+{% extends "base.html" %}
+{% block title %}Catalogue — DataVision BI{% endblock %}
+{% block ptitle %}Catalogue produits{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Catalogue</span>{% endblock %}
+{% block actions %}
+  <div class="searchbox">
+    <svg viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M15 15l-3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    <input id="rech" type="text" placeholder="Rechercher un produit…">
+  </div>
+  <span class="src {{ 'reel' if sources.get('catalogue',{}).get('reel') else 'demo' }}">
+    <span class="dot"></span>{{ sources.get('catalogue',{}).get('note','—') }}
+  </span>
+{% endblock %}
+
+{% block content %}
+
+<div class="card">
+  <div class="card-b" style="padding:1rem 1.2rem;">
+    <div class="filters" style="margin-bottom:.7rem;">
+      <button class="fchip on" onclick="filtrerCat('all',this)">Tous les rayons</button>
+      {% for c in categories %}
+      <button class="fchip" onclick="filtrerCat('{{ c }}',this)">{{ c }}</button>
+      {% endfor %}
+    </div>
+    <div class="filters">
+      <button class="fchip on" onclick="filtrerEns('all',this)">Toutes enseignes</button>
+      {% for e in enseignes %}
+      <button class="fchip" onclick="filtrerEns('{{ e }}',this)">{{ e }}</button>
+      {% endfor %}
+      <button class="fchip" id="fpromo" onclick="togglePromo(this)">Promotions seules</button>
+      <select class="fld" style="width:auto;padding:.34rem .7rem;font-size:.78rem;"
+              onchange="trier(this.value)">
+        <option value="pa">Prix croissant</option>
+        <option value="pd">Prix décroissant</option>
+        <option value="az">Nom A → Z</option>
+        <option value="rm">Meilleure remise</option>
+      </select>
+      <span style="font-size:.79rem;color:var(--tm);margin-left:auto;">
+        <b id="nvis">{{ produits|length }}</b> produit(s)
+      </span>
+    </div>
+  </div>
+</div>
+
+<div class="pgrid" id="grid">
+  {% for p in produits %}
+  <div class="pc" data-cat="{{ p.categorie }}" data-ens="{{ p.enseigne }}"
+       data-prix="{{ p.prix }}" data-promo="{{ p.en_promotion }}"
+       data-rem="{{ p.taux_remise_pct }}" data-nom="{{ p.titre|lower }}"
+       data-id="{{ p.ID_Produit }}">
+    {% if p.en_promotion == 1 %}
+    <div class="pc-b">−{{ p.taux_remise_pct|round|int }} %</div>
+    {% endif %}
+    <div class="pc-i">
+      {% set c = p.categorie %}
+      {% if c == 'Smartphones' %}
+        <svg viewBox="0 0 24 24" fill="none"><rect x="6" y="2" width="12" height="20" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      {% elif c == 'PC portables' or c == 'Ordinateurs fixes' %}
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M2 19h20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      {% elif c == 'TV & video' %}
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="13" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 21h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      {% elif c == 'Audio' %}
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 15v-3a8 8 0 0116 0v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="2" y="14" width="4" height="6" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="18" y="14" width="4" height="6" rx="1.5" stroke="currentColor" stroke-width="1.7"/></svg>
+      {% elif c == 'Gaming' %}
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="7" width="20" height="11" rx="4" stroke="currentColor" stroke-width="1.7"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18.5 14h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      {% elif c == 'Photo' %}
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="6" width="20" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M8 6l1.5-2h5L16 6" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      {% elif c == 'Electromenager' %}
+        <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="2" width="16" height="20" rx="2.5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="14" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M8 6h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      {% else %}
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      {% endif %}
+    </div>
+    <div class="pc-n">{{ p.titre }}</div>
+    <div class="rc-meta">
+      <span class="pill">{{ p.categorie }}</span>
+      <span class="pill">{{ p.enseigne }}</span>
+    </div>
+    <div class="pc-f">
+      <div>
+        <span class="pc-p">{{ p.prix|round|int }} DT</span>
+        {% if p.en_promotion == 1 and p.get('prix_barre') %}
+        <span class="pc-old">{{ p.prix_barre|round|int }} DT</span>
+        {% endif %}
+      </div>
+      <button class="btn" style="padding:.3rem .7rem;font-size:.75rem;"
+              onclick="voirSimilaires('{{ p.ID_Produit }}')">Similaires</button>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="empty" id="vide">
+  <svg viewBox="0 0 48 48" fill="none" width="48" height="48" style="opacity:.3">
+    <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M16 24h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  <p>Aucun produit ne correspond à ces filtres.</p>
+</div>
+
+<!-- Panneau produits similaires -->
+<div class="card" id="sim-card" style="display:none;">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><circle cx="6" cy="6" r="3.5" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="14" r="3.5" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 8.5l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Produits similaires <span id="sim-src" style="font-weight:400;color:var(--tm)"></span>
+      </div>
+      <div class="sub">Filtrage par contenu — TF-IDF sur la fiche produit (nom + catégorie + enseigne + avis).</div>
+    </div>
+    <button class="btn" onclick="document.getElementById('sim-card').style.display='none'">Fermer</button>
+  </div>
+  <div class="card-b"><div class="rgrid" id="sim-grid"></div></div>
+</div>
+
+{% endblock %}
+
+{% block js %}
+<script>
+var fCat='all',fEns='all',fPromo=false,fQ='';
+
+function filtrerCat(c,el){
+  fCat=c;
+  el.parentNode.querySelectorAll('.fchip').forEach(function(b){b.classList.remove('on');});
+  el.classList.add('on');appliquer();
+}
+function filtrerEns(e,el){
+  fEns=e;
+  el.parentNode.querySelectorAll('.fchip').forEach(function(b){
+    if(b.id!=='fpromo')b.classList.remove('on');});
+  el.classList.add('on');appliquer();
+}
+function togglePromo(el){fPromo=!fPromo;el.classList.toggle('on');appliquer();}
+
+document.getElementById('rech').addEventListener('input',function(){
+  fQ=this.value.toLowerCase();appliquer();});
+
+function appliquer(){
+  var n=0;
+  document.querySelectorAll('.pc').forEach(function(c){
+    var ok=(fCat==='all'||c.dataset.cat===fCat)
+      &&(fEns==='all'||c.dataset.ens===fEns)
+      &&(!fPromo||c.dataset.promo==='1')
+      &&(!fQ||c.dataset.nom.indexOf(fQ)>=0);
+    c.style.display=ok?'':'none';
+    if(ok)n++;
+  });
+  document.getElementById('nvis').textContent=n;
+  document.getElementById('vide').style.display=n===0?'flex':'none';
+}
+
+function trier(v){
+  var g=document.getElementById('grid');
+  var cs=Array.from(g.querySelectorAll('.pc'));
+  cs.sort(function(a,b){
+    if(v==='pa')return +a.dataset.prix-+b.dataset.prix;
+    if(v==='pd')return +b.dataset.prix-+a.dataset.prix;
+    if(v==='rm')return +b.dataset.rem-+a.dataset.rem;
+    return a.dataset.nom.localeCompare(b.dataset.nom);
+  });
+  cs.forEach(function(c){g.appendChild(c);});
+}
+
+function voirSimilaires(pid){
+  var card=document.getElementById('sim-card');
+  card.style.display='';
+  document.getElementById('sim-grid').innerHTML='<div class="spin"></div>';
+  card.scrollIntoView({behavior:'smooth',block:'nearest'});
+
+  fetch('/api/similaires',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({produit_id:pid})})
+  .then(function(r){return r.json();})
+  .then(function(d){
+    document.getElementById('sim-src').textContent='de « '+d.source.titre+' »';
+    if(!d.similaires.length){
+      document.getElementById('sim-grid').innerHTML='<div class="note">Aucun produit similaire trouvé.</div>';
+      return;
+    }
+    document.getElementById('sim-grid').innerHTML=d.similaires.map(function(s,i){
+      return '<div class="rc" style="animation-delay:'+(i*0.05)+'s">'+
+        '<div class="rc-rk">'+(i+1)+'</div>'+
+        '<div class="rc-n">'+escapeHtml(s.titre)+'</div>'+
+        '<div class="rc-meta"><span class="pill">'+escapeHtml(s.categorie)+'</span>'+
+          '<span class="pill">'+escapeHtml(s.enseigne)+'</span></div>'+
+        '<div class="rc-sc"><div class="sc-row"><span>Ressemblance</span><b>'+s.score+' %</b></div>'+
+          '<div class="bar"><i style="width:'+s.score+'%"></i></div></div>'+
+        '<div class="rc-ft"><span class="rc-pr">'+s.prix.toFixed(0)+' <small>DT</small></span></div>'+
+      '</div>';
+    }).join('');
+  });
+}
+</script>
+{% endblock %}

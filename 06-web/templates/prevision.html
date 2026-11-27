@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block title %}Prévision du CA — DataVision BI{% endblock %}
+{% block ptitle %}Prévision du chiffre d'affaires{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Prévision du CA</span>{% endblock %}
+{% block actions %}
+  <span class="src {{ 'reel' if etat.charge else 'demo' }}"><span class="dot"></span>
+    {{ 'Modèle chargé : ' ~ infos.nom if etat.charge else 'Modèle non chargé' }}</span>
+{% endblock %}
+
+{% block content %}
+<style>
+  .pv-form{display:flex;gap:.8rem;align-items:flex-end;flex-wrap:wrap}
+  .pv-form label{display:block;font-size:.72rem;font-weight:600;text-transform:uppercase;
+    letter-spacing:.08em;color:var(--ts);margin-bottom:.4rem}
+  .pv-form input[type=date]{padding:.6rem .8rem;border:1px solid var(--bd);border-radius:10px;
+    background:var(--card);color:var(--th);font:inherit;font-size:.95rem;min-width:200px}
+  .pv-form input[type=date]:focus{outline:2px solid var(--acc);outline-offset:1px}
+  .pv-res{margin-top:1.2rem}
+  .pv-big{font-size:2.4rem;font-weight:800;letter-spacing:-.04em;color:var(--th);line-height:1.1}
+  .pv-mois{font-size:.9rem;color:var(--ts);margin-bottom:.3rem}
+  .pv-range{margin-top:.5rem;font-size:.85rem;color:var(--ts)}
+  .pv-err{color:#DC2626;font-size:.88rem;margin-top:1rem}
+  .pv-warn{margin-top:.6rem}
+</style>
+
+{% if not etat.charge %}
+<div class="note warn">
+  <svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5L18 16H2L10 2.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 8v3M10 13.5v.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+  <span>{{ etat.message }}</span>
+</div>
+{% else %}
+
+<div class="card">
+  <div class="card-h"><div class="card-t">Choisir une date</div></div>
+  <div class="card-b">
+    <form class="pv-form" id="pv-form">
+      <div>
+        <label for="pv-date">Date</label>
+        <input type="date" id="pv-date" value="{{ aujourdhui }}" min="2020-12-01" max="2100-12-31" required>
+      </div>
+      <button type="submit" class="btn pri" id="pv-btn">Prévoir le CA</button>
+    </form>
+    <div class="pv-err" id="pv-err" hidden></div>
+
+    <div class="pv-res" id="pv-res" hidden>
+      <div class="pv-mois" id="pv-mois"></div>
+      <div class="pv-big" id="pv-ca"></div>
+      <div class="pv-range" id="pv-range"></div>
+
+      <div class="kpis" style="margin-top:1.2rem">
+        <div class="kpi"><span class="kpi-l">Week-ends</span><span class="kpi-v" id="k-we"></span><span class="kpi-d">jours dans le mois</span></div>
+        <div class="kpi"><span class="kpi-l">Jours fériés</span><span class="kpi-v" id="k-fe"></span><span class="kpi-d">dans le mois</span></div>
+        <div class="kpi"><span class="kpi-l">Vacances scolaires</span><span class="kpi-v" id="k-va"></span><span class="kpi-d" id="k-va-d">du mois</span></div>
+      </div>
+
+      <div id="pv-notes"></div>
+    </div>
+  </div>
+</div>
+
+<div class="note" style="margin-top:1rem">
+  <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <span>Le modèle prévoit le chiffre d'affaires <b>d'un mois entier</b> (en euros). La date saisie sert à
+    déterminer le mois et son calendrier. Modèle : <b>{{ infos.nom }}</b>, appris sur {{ infos.entraine_sur }}.
+    La fourchette à 80 % est celle mesurée par le notebook sur des mois isolés.</span>
+</div>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const eur = new Intl.NumberFormat('fr-FR', {style: 'currency', currency: 'EUR', maximumFractionDigits: 0});
+
+  function note(texte, avertissement) {
+    const d = document.createElement('div');
+    d.className = 'note pv-warn' + (avertissement ? ' warn' : '');
+    const s = document.createElement('span');
+    s.textContent = texte;
+    d.appendChild(s);
+    $('pv-notes').appendChild(d);
+  }
+
+  $('pv-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = $('pv-btn');
+    btn.disabled = true;
+    $('pv-err').hidden = true;
+    try {
+      const r = await fetch('{{ url_for("api_prevision") }}', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({date: $('pv-date').value})
+      });
+      const d = await r.json();
+      if (!r.ok) { throw new Error(d.erreur || 'Erreur inattendue.'); }
+
+      $('pv-mois').textContent = 'Chiffre d\u2019affaires prévu pour ' + d.mois;
+      $('pv-ca').textContent = eur.format(d.ca_prevu);
+      $('pv-range').textContent = d.borne_basse === null ? '' :
+        'Fourchette à 80 % : de ' + eur.format(d.borne_basse) + ' à ' + eur.format(d.borne_haute);
+      $('k-we').textContent = d.calendrier.weekends;
+      $('k-fe').textContent = d.calendrier.feries;
+      $('k-va').textContent = '\u2248 ' + d.calendrier.vacances_pct + ' %';
+      $('k-va-d').textContent = d.calendrier.vacances_approx ? 'valeur moyenne (approximation)' : 'des jours du mois';
+
+      $('pv-notes').innerHTML = '';
+      if (d.modele_constant) {
+        note('Le modèle retenu (« ' + d.modele + ' ») donne le même montant pour tous les mois : il prolonge ' +
+             'le niveau moyen de l\u2019historique, sans effet de saison. Seule la date change le calendrier affiché.', false);
+      }
+      d.avertissements.forEach((t) => note(t, true));
+      $('pv-res').hidden = false;
+    } catch (err) {
+      $('pv-res').hidden = true;
+      $('pv-err').textContent = err.message;
+      $('pv-err').hidden = false;
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}

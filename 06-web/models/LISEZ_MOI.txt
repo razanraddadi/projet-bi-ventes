@@ -1,0 +1,1 @@
+Placez ici modele_prevision.pkl (exporté par le notebook, cellule 8.1).

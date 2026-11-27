@@ -1,0 +1,62 @@
+{% extends "client_base.html" %}
+{% block title %}Mon compte — DataVision Store{% endblock %}
+{% block content %}
+
+<section class="hero slim">
+  <div class="hero-txt">
+    <span class="hero-eyebrow">Client #{{ user.client_id }}</span>
+    <h1>{{ user.name }}</h1>
+    <p>{{ user.email }}</p>
+  </div>
+  <div class="hero-stats">
+    <div><b>{{ historique|length }}</b><span>achats</span></div>
+    <div><b>{{ total|round|int }}</b><span>DT dépensés</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><div>
+    <h2 class="sec-t">
+      <svg viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M7 8h6M7 11h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      Historique de commandes</h2>
+  </div></div>
+
+  {% if historique %}
+  <div class="card"><div class="card-b" style="padding-top:.4rem;">
+    <table class="tbl">
+      <thead><tr><th>Produit</th><th>Catégorie</th><th>Marque</th><th class="num">Prix</th><th></th></tr></thead>
+      <tbody>
+        {% for h in historique %}
+        <tr>
+          <td style="font-weight:600;">{{ h.titre }}</td>
+          <td>{{ h.categorie }}</td>
+          <td style="color:var(--tm);">{{ h.enseigne }}</td>
+          <td class="num">{{ h.prix|round|int }} DT</td>
+          <td><button class="btn sm" onclick="panier('{{ h.produit_id }}')">Racheter</button></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div></div>
+  {% else %}
+  <div class="note">
+    <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span>Aucun achat enregistré. Vos recommandations reposent pour l'instant sur les
+      produits les plus demandés — c'est le <b>démarrage à froid</b>.</span>
+  </div>
+  {% endif %}
+</section>
+
+<section class="sec">
+  <div class="card"><div class="card-b">
+    <h3 style="font-size:.9rem;font-weight:700;color:var(--th);margin-bottom:.9rem;">Informations du compte</h3>
+    <div class="grid2">
+      <div><label class="lbl">Nom</label><input class="fld" value="{{ user.name }}" readonly></div>
+      <div><label class="lbl">E-mail</label><input class="fld" value="{{ user.email }}" readonly></div>
+      <div><label class="lbl">Identifiant client</label><input class="fld" value="{{ user.client_id }}" readonly></div>
+      <div><label class="lbl">Type de compte</label><input class="fld" value="Client" readonly></div>
+    </div>
+  </div></div>
+</section>
+
+{% endblock %}

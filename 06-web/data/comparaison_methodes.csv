@@ -1,0 +1,6 @@
+methode,global,calcul,produit,faq,hors_sujet,duree_ms
+M1 - TF-IDF + cosinus,0.222,0.100,0.125,0.500,0.125,7.0
+M2 - MiniLM monolingue,0.194,0.100,0.000,0.500,0.125,46.0
+M3 - MiniLM multilingue,0.361,0.000,0.375,0.400,0.750,80.0
+M4 - Regles + pandas,0.778,1.000,0.875,0.300,1.000,7.0
+F - Fusion (routeur),0.806,1.000,0.875,0.600,0.750,14.0

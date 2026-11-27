@@ -1,0 +1,202 @@
+{% extends "client_base.html" %}
+{% block title %}Boutique — DataVision Store{% endblock %}
+
+{% block content %}
+
+<!-- ── Bandeau personnalisé ── -->
+<section class="hero">
+  <div class="hero-txt">
+    <span class="hero-eyebrow">Client #{{ user.client_id }}</span>
+    <h1>Bonjour {{ user.name.split()[0] }}.</h1>
+    <p>{% if historique %}Nous avons analysé vos {{ historique|length }} achat(s) et ceux
+      de clients au profil proche pour vous proposer une sélection sur mesure.
+      {% else %}Voici les produits les plus demandés en ce moment. Vos recommandations
+      s'affineront dès votre premier achat.{% endif %}</p>
+  </div>
+  <div class="hero-stats">
+    <div><b>{{ produits|length }}</b><span>produits</span></div>
+    <div><b>{{ categories|length }}</b><span>catégories</span></div>
+    <div><b>{{ historique|length }}</b><span>vos achats</span></div>
+  </div>
+</section>
+
+<!-- ── Recommandations personnalisées ── -->
+{% if recos %}
+<section class="sec">
+  <div class="sec-h">
+    <div>
+      <h2 class="sec-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M10 1.5l2.3 5.5 5.7.5-4.4 3.8 1.4 5.7L10 14l-5 3 1.4-5.7L2 7.5l5.7-.5L10 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        Recommandé pour vous
+      </h2>
+      <p class="sec-s">Calculé à partir de votre identifiant client et de votre historique
+        — {{ origine_reco }}.</p>
+    </div>
+    <a href="{{ url_for('mes_recommandations') }}" class="btn">Tout voir →</a>
+  </div>
+
+  <div class="pgrid">
+    {% for r in recos %}
+    <div class="pc reco-hl">
+      <div class="pc-tag">
+        <svg viewBox="0 0 12 12" fill="currentColor"><path d="M6 0l1.4 4.2H12L8.3 6.8 9.7 11 6 8.4 2.3 11l1.4-4.2L0 4.2h4.6L6 0z"/></svg>
+        {{ r.score }} / 100
+      </div>
+      <div class="pc-i">{% include '_icone.html' %}</div>
+      <div class="pc-n">{{ r.titre }}</div>
+      <div class="rc-meta">
+        <span class="pill">{{ r.categorie }}</span>
+        {% if r.promo %}<span class="pill promo">−{{ r.remise|round|int }} %</span>{% endif %}
+      </div>
+      <div class="why">Basé sur : <b>{{ r.base }}</b></div>
+      <div class="pc-f">
+        <span class="pc-p">{{ r.prix|round|int }} DT</span>
+        <button class="btn pri sm" onclick="panier('{{ r.produit_id }}')">Ajouter</button>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<!-- ── Historique ── -->
+{% if historique %}
+<section class="sec">
+  <div class="sec-h">
+    <div>
+      <h2 class="sec-t">
+        <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.4"/><path d="M10 6v4l3 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        Vos achats précédents
+      </h2>
+      <p class="sec-s">C'est ce signal qui alimente le filtrage collaboratif.</p>
+    </div>
+  </div>
+  <div class="hist">
+    {% for h in historique %}
+    <span class="hitem">{{ h.titre }} · <b>{{ h.prix|round|int }} DT</b></span>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<!-- ── Catalogue ── -->
+<section class="sec">
+  <div class="sec-h">
+    <div>
+      <h2 class="sec-t">
+        <svg viewBox="0 0 20 20" fill="none"><rect x="2.5" y="2.5" width="15" height="15" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 7.5h15M7.5 7.5v10" stroke="currentColor" stroke-width="1.4"/></svg>
+        Notre catalogue
+      </h2>
+      <p class="sec-s">{{ produits|length }} produits · prix affichés en dinars tunisiens.</p>
+    </div>
+    <div class="searchbox">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M15 15l-3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <input id="rech" type="text" placeholder="Rechercher…">
+    </div>
+  </div>
+
+  <div class="filters" style="margin-bottom:1rem;">
+    <button class="fchip on" onclick="fCat('all',this)">Tout</button>
+    {% for c in categories %}<button class="fchip" onclick="fCat('{{ c }}',this)">{{ c }}</button>{% endfor %}
+    <button class="fchip" id="fp" onclick="fPromo(this)">Promotions</button>
+    <select class="fld sel-sm" onchange="trier(this.value)">
+      <option value="pa">Prix croissant</option>
+      <option value="pd">Prix décroissant</option>
+      <option value="az">Nom A → Z</option>
+    </select>
+    <span class="cnt"><b id="nv">{{ produits|length }}</b> produit(s)</span>
+  </div>
+
+  <div class="pgrid" id="grid">
+    {% for p in produits %}
+    <div class="pc" data-cat="{{ p.categorie }}" data-promo="{{ p.en_promotion }}"
+         data-prix="{{ p.prix }}" data-nom="{{ p.titre|lower }}">
+      {% if p.en_promotion == 1 %}<div class="pc-b">−{{ p.taux_remise_pct|round|int }} %</div>{% endif %}
+      <div class="pc-i">{% with r = p %}{% include '_icone.html' %}{% endwith %}</div>
+      <div class="pc-n">{{ p.titre }}</div>
+      <div class="rc-meta">
+        <span class="pill">{{ p.get('sous_categorie', p.categorie) }}</span>
+        <span class="pill soft">{{ p.enseigne }}</span>
+      </div>
+      <div class="pc-f">
+        <div>
+          <span class="pc-p">{{ p.prix|round|int }} DT</span>
+          {% if p.en_promotion == 1 and p.get('prix_barre') %}
+          <span class="pc-old">{{ p.prix_barre|round|int }}</span>{% endif %}
+        </div>
+        <div style="display:flex;gap:.35rem;">
+          <button class="btn sm" onclick="simil('{{ p.ID_Produit }}')" title="Produits similaires">≈</button>
+          <button class="btn pri sm" onclick="panier('{{ p.ID_Produit }}')">Ajouter</button>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="empty" id="vide">
+    <p>Aucun produit ne correspond à votre recherche.</p>
+  </div>
+</section>
+
+<!-- ── Similaires ── -->
+<section class="sec" id="sim-sec" style="display:none;">
+  <div class="sec-h">
+    <div>
+      <h2 class="sec-t">
+        <svg viewBox="0 0 20 20" fill="none"><circle cx="6" cy="6" r="3.5" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="14" r="3.5" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 8.5l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Produits similaires <span id="sim-src" style="font-weight:400;color:var(--tm)"></span>
+      </h2>
+      <p class="sec-s">Filtrage par contenu : ressemblance textuelle des fiches produit.</p>
+    </div>
+    <button class="btn" onclick="document.getElementById('sim-sec').style.display='none'">Fermer</button>
+  </div>
+  <div class="pgrid" id="sim-grid"></div>
+</section>
+
+{% endblock %}
+
+{% block js %}
+<script>
+var cCat='all',cPromo=false,cQ='';
+function fCat(c,el){cCat=c;el.parentNode.querySelectorAll('.fchip').forEach(function(b){
+  if(b.id!=='fp')b.classList.remove('on');});el.classList.add('on');app();}
+function fPromo(el){cPromo=!cPromo;el.classList.toggle('on');app();}
+document.getElementById('rech').addEventListener('input',function(){cQ=this.value.toLowerCase();app();});
+
+function app(){
+  var n=0;
+  document.querySelectorAll('#grid .pc').forEach(function(c){
+    var ok=(cCat==='all'||c.dataset.cat===cCat)&&(!cPromo||c.dataset.promo==='1')
+      &&(!cQ||c.dataset.nom.indexOf(cQ)>=0);
+    c.style.display=ok?'':'none';if(ok)n++;
+  });
+  document.getElementById('nv').textContent=n;
+  document.getElementById('vide').style.display=n===0?'flex':'none';
+}
+function trier(v){
+  var g=document.getElementById('grid');
+  Array.from(g.querySelectorAll('.pc')).sort(function(a,b){
+    if(v==='pa')return +a.dataset.prix-+b.dataset.prix;
+    if(v==='pd')return +b.dataset.prix-+a.dataset.prix;
+    return a.dataset.nom.localeCompare(b.dataset.nom);
+  }).forEach(function(c){g.appendChild(c);});
+}
+function simil(pid){
+  var s=document.getElementById('sim-sec');s.style.display='';
+  document.getElementById('sim-grid').innerHTML='<div class="spin"></div>';
+  s.scrollIntoView({behavior:'smooth',block:'start'});
+  fetch('/api/similaires',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({produit_id:pid})})
+  .then(function(r){return r.json();}).then(function(d){
+    document.getElementById('sim-src').textContent='de « '+d.source.titre+' »';
+    document.getElementById('sim-grid').innerHTML=d.similaires.map(function(x){
+      return '<div class="pc"><div class="pc-tag">'+x.score+' %</div>'+
+        '<div class="pc-n" style="margin-top:.4rem">'+escapeHtml(x.titre)+'</div>'+
+        '<div class="rc-meta"><span class="pill">'+escapeHtml(x.categorie)+'</span></div>'+
+        '<div class="pc-f"><span class="pc-p">'+x.prix.toFixed(0)+' DT</span>'+
+        '<button class="btn pri sm" onclick="panier(\''+x.produit_id+'\')">Ajouter</button></div></div>';
+    }).join('');
+  });
+}
+</script>
+{% endblock %}

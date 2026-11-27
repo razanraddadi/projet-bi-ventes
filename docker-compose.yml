@@ -1,0 +1,70 @@
+# Tout le projet en une commande :
+#
+#   docker compose up -d --build --wait
+#
+#   entrepot : la base MariaDB dw_pfe. Au premier démarrage, elle charge toute seule les deux
+#              fichiers SQL ci-dessous, dans l'ordre alphabétique de leur nom dans le conteneur :
+#              01_dump.sql, puis 02_controles.sql.
+#   web      : le site Flask DataVision BI (06-web). Il attend que l'entrepôt soit complètement
+#              chargé, puis lit ses données dedans.
+#
+#   Site     : http://localhost:5000      (admin@pfe.tn / admin123)
+#   Power BI : serveur localhost:3307, base dw_pfe, utilisateur pfe, mot de passe pfe_local.
+#              (Port 3307 et non 3306, pour ne pas entrer en conflit avec le MySQL de XAMPP.)
+#
+# Repartir de zéro (le dump est rechargé, les inscriptions sont effacées) :  docker compose down -v
+
+services:
+  entrepot:
+    image: mariadb:10.11
+    # utf8mb4 : les accents du dump arrivent intacts.
+    # skip-name-resolve : MariaDB n'interroge pas le DNS à chaque connexion (sinon, sur un réseau
+    # au DNS lent, chaque connexion de Power BI ou du site peut prendre plusieurs secondes).
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_general_ci", "--skip-name-resolve"]
+    environment:
+      # Mots de passe de démonstration : ils ne servent que sur ton PC (ports liés à 127.0.0.1).
+      MARIADB_ROOT_PASSWORD: root_local
+      MARIADB_DATABASE: dw_pfe
+      MARIADB_USER: pfe
+      MARIADB_PASSWORD: pfe_local
+    volumes:
+      - ./02-sql/00_dump_complet_dw_pfe.sql:/docker-entrypoint-initdb.d/01_dump.sql:ro
+      - ./02-sql/controles_qualite.sql:/docker-entrypoint-initdb.d/02_controles.sql:ro
+      - donnees-entrepot:/var/lib/mysql
+    ports:
+      - "127.0.0.1:3307:3306"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  web:
+    build: ./06-web
+    depends_on:
+      entrepot:
+        condition: service_healthy
+    environment:
+      # Dans le réseau Docker, la base s'appelle « entrepot » et écoute sur son port d'origine 3306.
+      DB_HOST: entrepot
+      DB_PORT: "3306"
+      DB_USER: pfe
+      DB_PASSWORD: pfe_local
+      DB_NAME: dw_pfe
+      # Clé qui signe les sessions. Pour la soutenance, mets la tienne dans le fichier .env :
+      #   SECRET_KEY=une-longue-chaine-aleatoire
+      SECRET_KEY: ${SECRET_KEY:-cle-de-developpement-a-remplacer}
+      # Fichier où le site écrit les inscriptions : gardé dans le volume ci-dessous.
+      TALEND_CLIENTS_CSV: /app/runtime/source_clients.csv
+      # Optionnel : l'adresse de ton rapport Power BI, si elle est définie dans .env.
+      POWERBI_URL:
+    volumes:
+      - donnees-web:/app/runtime
+    ports:
+      - "127.0.0.1:5000:5000"
+    restart: unless-stopped
+
+volumes:
+  donnees-entrepot:
+  donnees-web:

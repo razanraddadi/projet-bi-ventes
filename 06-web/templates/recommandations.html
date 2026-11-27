@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+{% block title %}Recommandations — DataVision BI{% endblock %}
+{% block ptitle %}Système de recommandation hybride{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Recommandations</span>{% endblock %}
+{% block actions %}
+  <span class="src {{ 'reel' if sources.get('reco',{}).get('reel') else 'demo' }}">
+    <span class="dot"></span>{{ sources.get('reco',{}).get('note','—') }}
+  </span>
+{% endblock %}
+
+{% block content %}
+
+<!-- Panneau de contrôle -->
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M10 1.5l2.3 5.5 5.7.5-4.4 3.8 1.4 5.7L10 14l-5 3 1.4-5.7L2 7.5l5.7-.5L10 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        Moteur hybride
+      </div>
+      <div class="sub">Collaboratif (clients similaires) + contenu (produits similaires).
+        Chaque score est normalisé en [0,1] <b>avant</b> la somme — sinon 50/50 ne veut pas dire 50/50.</div>
+    </div>
+  </div>
+  <div class="card-b">
+    <div class="reco-ctl">
+      <div>
+        <label class="lbl" for="cli">Client</label>
+        <select class="fld" id="cli">
+          {% for c in clients %}<option value="{{ c }}">Client {{ c }}</option>{% endfor %}
+          <option value="999999">Client inconnu (test démarrage à froid)</option>
+        </select>
+      </div>
+      <div>
+        <div class="wmix">
+          <span>Pondération</span>
+          <span><b id="wc">50</b> % collaboratif · <b id="wt">50</b> % contenu</span>
+        </div>
+        <input type="range" class="sky" id="mix" min="0" max="100" step="5" value="50">
+      </div>
+    </div>
+    <div style="display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap;">
+      <button class="btn pri" id="go" onclick="lancer()">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M10 1.5l2.3 5.5 5.7.5-4.4 3.8 1.4 5.7L10 14l-5 3 1.4-5.7L2 7.5l5.7-.5L10 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        Générer les recommandations
+      </button>
+      <button class="btn" onclick="document.getElementById('cli').value='999999';lancer()">
+        Tester le démarrage à froid
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Historique du client -->
+<div class="card" id="hist-card" style="display:none;">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.4"/><path d="M10 6v4l3 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        Historique d'achat du client
+      </div>
+      <div class="sub" id="voisins-txt"></div>
+    </div>
+  </div>
+  <div class="card-b"><div class="hist" id="hist"></div></div>
+</div>
+
+<!-- Résultats -->
+<div id="zone"></div>
+
+<!-- Explication de la méthode -->
+<div class="card">
+  <div class="card-h"><div class="card-t">
+    <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    Comment le score est construit</div></div>
+  <div class="card-b">
+    <div class="grid3">
+      <div>
+        <div style="font-size:.85rem;font-weight:700;color:var(--th);margin-bottom:.4rem;">
+          1 · Filtrage collaboratif</div>
+        <p style="font-size:.82rem;color:var(--tm);line-height:1.65;">
+          Les 10 plus proches voisins du client par similarité cosinus sur la matrice
+          d'interactions. La matrice est construite sur les <b>ventes</b>, pas sur les avis :
+          avec les avis seuls, {{ 100 - stats.paires_pct }} % des paires de clients avaient
+          une similarité nulle.</p>
+      </div>
+      <div>
+        <div style="font-size:.85rem;font-weight:700;color:var(--th);margin-bottom:.4rem;">
+          2 · Filtrage par contenu</div>
+        <p style="font-size:.82rem;color:var(--tm);line-height:1.65;">
+          Chaque produit reçoit une fiche texte (nom + catégorie + enseigne + avis reçus),
+          vectorisée en TF-IDF avec des mots vides <b>français</b>. La diagonale est
+          neutralisée : un produit n'est pas son propre voisin.
+          {{ stats.termes_tfidf }} termes dans le vocabulaire.</p>
+      </div>
+      <div>
+        <div style="font-size:.85rem;font-weight:700;color:var(--th);margin-bottom:.4rem;">
+          3 · Fusion normalisée</div>
+        <p style="font-size:.82rem;color:var(--tm);line-height:1.65;">
+          Une similarité de contenu vaut ~0,1 ; une moyenne de notes ~4. Les additionner
+          brutes revient à ignorer le contenu. Chaque score est donc ramené en [0,1]
+          avant la combinaison pondérée.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block js %}
+<script>
+var mix=document.getElementById('mix');
+mix.addEventListener('input',function(){
+  document.getElementById('wc').textContent=this.value;
+  document.getElementById('wt').textContent=100-this.value;
+});
+
+function lancer(){
+  var cid=document.getElementById('cli').value;
+  var btn=document.getElementById('go');
+  var zone=document.getElementById('zone');
+  btn.disabled=true;
+  zone.innerHTML='<div class="spin"></div>';
+
+  fetch('/api/reco',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({client_id:cid,poids_collab:+mix.value,top_n:6})})
+  .then(function(r){return r.json();})
+  .then(function(d){
+    btn.disabled=false;
+    afficherHistorique(d);
+    afficherRecos(d);
+  })
+  .catch(function(){btn.disabled=false;zone.innerHTML='<div class="note warn">Erreur de calcul.</div>';});
+}
+
+function afficherHistorique(d){
+  var card=document.getElementById('hist-card');
+  if(!d.historique||!d.historique.length){card.style.display='none';return;}
+  card.style.display='';
+  document.getElementById('hist').innerHTML=d.historique.map(function(h){
+    return '<span class="hitem">'+escapeHtml(h.titre)+' · <b>'+h.prix.toFixed(0)+' DT</b></span>';
+  }).join('');
+  document.getElementById('voisins-txt').textContent=
+    d.voisins.length?('Clients les plus similaires : '+d.voisins.join(', ')):'Aucun voisin exploitable.';
+}
+
+function afficherRecos(d){
+  var zone=document.getElementById('zone');
+  if(!d.recos.length){
+    zone.innerHTML='<div class="note warn"><span>Aucune recommandation possible pour ce client.</span></div>';
+    return;
+  }
+  var origine='<div class="card" style="margin-bottom:1.2rem;"><div class="card-h">'+
+    '<div><div class="card-t">'+d.recos.length+' recommandations</div>'+
+    '<div class="sub">Origine du calcul : <b>'+escapeHtml(d.origine)+'</b></div></div></div></div>';
+
+  var cards=d.recos.map(function(r,i){
+    var mixBar='';
+    if(r.collab!==undefined){
+      var tot=Math.max(1,r.collab+r.contenu);
+      mixBar='<div class="mbar">'+
+        '<i class="cb" style="width:'+(100*r.collab/tot)+'%"></i>'+
+        '<i class="ct" style="width:'+(100*r.contenu/tot)+'%"></i></div>'+
+        '<div class="sc-row"><span>Collaboratif '+r.collab+'</span><span>Contenu '+r.contenu+'</span></div>';
+    }
+    var cls=r.interesse==='Oui'?'bi-oui':(r.interesse==='Peut-être'?'bi-peut':'bi-faible');
+    return '<div class="rc" style="animation-delay:'+(i*0.06)+'s">'+
+      '<div class="rc-rk">'+(i+1)+'</div>'+
+      '<div class="rc-n">'+escapeHtml(r.titre)+'</div>'+
+      '<div class="rc-meta"><span class="pill">'+escapeHtml(r.categorie)+'</span>'+
+        '<span class="pill">'+escapeHtml(r.enseigne)+'</span>'+
+        (r.promo?'<span class="pill" style="background:rgba(239,68,68,.09);color:#DC2626;border-color:rgba(239,68,68,.2)">−'+r.remise.toFixed(0)+' %</span>':'')+
+      '</div>'+
+      '<div class="rc-sc">'+
+        '<div class="sc-row"><span>Score d\'intérêt</span><b>'+r.score+' / 100</b></div>'+
+        mixBar+
+        '<div class="sc-row" style="margin-top:.2rem;"><span>Basé sur</span><b style="font-size:.72rem;">'+escapeHtml(r.base)+'</b></div>'+
+      '</div>'+
+      '<div class="rc-ft">'+
+        '<span class="rc-pr">'+r.prix.toFixed(0)+' <small>DT</small></span>'+
+        '<span class="badge-int '+cls+'">'+escapeHtml(r.interesse)+'</span>'+
+      '</div></div>';
+  }).join('');
+
+  zone.innerHTML=origine+'<div class="rgrid">'+cards+'</div>';
+}
+
+document.addEventListener('DOMContentLoaded',lancer);
+</script>
+{% endblock %}

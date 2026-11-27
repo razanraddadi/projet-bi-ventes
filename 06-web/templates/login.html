@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connexion — DataVision BI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body>
+
+<button class="tfloat" data-theme-toggle aria-label="Thème">
+  <svg class="imoon" viewBox="0 0 20 20" fill="none"><path d="M17.5 11A8 8 0 119 2.5a6 6 0 008.5 8.5z" stroke="currentColor" stroke-width="1.5"/></svg>
+  <svg class="isun" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M4.2 15.8l1.4-1.4M14.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+</button>
+
+<div class="lp">
+  <div class="ll">
+    <div class="lb">
+      <div class="ll-logo">
+        <div class="ll-logo-i">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="13" width="4" height="8" rx="1.2" fill="currentColor"/><rect x="10" y="8" width="4" height="13" rx="1.2" fill="currentColor"/><rect x="17" y="3" width="4" height="18" rx="1.2" fill="currentColor"/></svg>
+        </div>
+        <span class="ll-logo-t">Data<span>Vision</span> BI</span>
+      </div>
+
+      <h1 class="lh">De la donnée<br>à la décision.</h1>
+      <p class="ls">Plateforme décisionnelle intégrant un entrepôt Power BI, un système
+        de recommandation hybride et un chatbot à architecture de fusion.</p>
+
+      <div class="lfeat">
+        <div class="lf">
+          <div class="lf-i"><svg viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="2" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="2" y="11" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div><b>Dashboard Power BI</b>Rapports intégrés et KPIs temps réel</div>
+        </div>
+        <div class="lf">
+          <div class="lf-i"><svg viewBox="0 0 20 20" fill="none"><path d="M10 1.5l2.3 5.5 5.7.5-4.4 3.8 1.4 5.7L10 14l-5 3 1.4-5.7L2 7.5l5.7-.5L10 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+          <div><b>Recommandation hybride</b>Collaboratif + contenu, scores normalisés</div>
+        </div>
+        <div class="lf">
+          <div class="lf-i"><svg viewBox="0 0 20 20" fill="none"><path d="M17 11a3 3 0 01-3 3H7l-4 3v-3.5A3 3 0 012 11V6a3 3 0 013-3h9a3 3 0 013 3v5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+          <div><b>Chatbot à routeur explicable</b>Règles, FAQ, produits — et refus assumé</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lr">
+    <div class="lc">
+      <h2 class="lt">Connexion</h2>
+      <p class="lsub">Accédez à la plateforme d'analyse.</p>
+
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for cat, msg in messages %}<div class="flash {{ cat }}">{{ msg }}</div>{% endfor %}
+      {% endwith %}
+
+      <form method="POST">
+        <div class="fg">
+          <label class="lbl" for="email">Adresse e-mail</label>
+          <div class="iw">
+            <svg class="ii" viewBox="0 0 20 20" fill="none"><path d="M2.5 5.5L10 11l7.5-5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="1.5" y="3.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+            <input class="fld" type="email" id="email" name="email" placeholder="vous@pfe.tn" required autocomplete="email">
+          </div>
+        </div>
+        <div class="fg">
+          <label class="lbl" for="password">Mot de passe</label>
+          <div class="iw">
+            <svg class="ii" viewBox="0 0 20 20" fill="none"><rect x="4" y="9" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6a3 3 0 116 0v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <input class="fld" type="password" id="password" name="password" placeholder="••••••••" required autocomplete="current-password">
+            <button type="button" class="eye" onclick="eyeToggle()">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M1 10s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+        </div>
+        <button type="submit" class="btn-lg">
+          Se connecter
+          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+
+      <div class="hint">
+        <div style="display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:.7rem;">
+          <button type="button" class="fchip" onclick="remplir('admin@pfe.tn','admin123')">Espace admin</button>
+          {% if annuaire %}
+          <button type="button" class="fchip" onclick="remplir('{{ annuaire[0].email }}','{{ annuaire[0].mdp }}')">Espace client</button>
+          {% endif %}
+        </div>
+        <div style="margin-bottom:.9rem;padding-bottom:.9rem;border-bottom:1px solid var(--bd2);">
+          Pas encore de compte ?
+          <a href="{{ url_for('inscription') }}" style="color:var(--acc);font-weight:700;">
+            Créer un compte client →</a>
+        </div>
+        Admin : <code>admin@pfe.tn</code> / <code>admin123</code><br>
+        {% for a in annuaire[:3] %}
+        {{ a.nom }} : <code>{{ a.email }}</code> / <code>{{ a.mdp }}</code><br>
+        {% endfor %}
+        <span style="color:var(--tx);font-size:.74rem;">Mot de passe client = prénom + 123</span>
+      </div>
+      <script>
+      function remplir(e,p){
+        document.getElementById('email').value=e;
+        document.getElementById('password').value=p;
+      }
+      </script>
+    </div>
+  </div>
+</div>
+</body>
+</html>

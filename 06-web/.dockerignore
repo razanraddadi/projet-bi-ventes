@@ -1,0 +1,26 @@
+# Ce qui ne doit PAS entrer dans l'image Docker.
+
+# caches Python et environnements virtuels
+**/__pycache__
+**/*.pyc
+.venv
+venv
+
+# Git, secrets, outils de test
+.git
+.gitignore
+.env
+.pytest_cache
+.ruff_cache
+tests
+tests_integration
+requirements-dev.txt
+pytest.ini
+ruff.toml
+Dockerfile
+.dockerignore
+
+# Données créées par les inscriptions faites sur ton PC : elles ne partent pas dans l'image.
+data/webusers.csv
+data/source_clients.csv
+data/*.avant-reparation

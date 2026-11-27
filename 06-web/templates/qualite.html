@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Qualité des données — DataVision BI{% endblock %}
+{% block ptitle %}Qualité des données{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Qualité</span>{% endblock %}
+{% block actions %}
+  <span class="src {{ 'reel' if db_mode != 'CSV' else 'demo' }}"><span class="dot"></span>Mode {{ db_mode }}</span>
+  <span class="src reel"><span class="dot"></span>{{ constats|length }} constats mesurés</span>
+{% endblock %}
+{% block content %}
+
+<div class="note">
+  <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <span>Chaque anomalie est <b>comptée sur les données réelles</b> de <code>dw_pfe</code>,
+    avec le traitement appliqué et la raison de ce choix. Aucune correction n'est faite
+    en silence : ce qui n'a pas pu être corrigé est signalé comme tel.</span>
+</div>
+
+<div class="kpis">
+  {% for t in tables %}
+  <div class="kpi">
+    <span class="kpi-l">{{ t.nom }}</span>
+    <span class="kpi-v">{{ t.lignes }}</span>
+    <span class="kpi-d">{{ t.colonnes }} colonnes</span>
+  </div>
+  {% endfor %}
+</div>
+
+{% for c in constats %}
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        {% if c.gravite == 'haute' %}
+        <svg viewBox="0 0 20 20" fill="none" style="color:#DC2626"><path d="M10 2.5L18 16H2L10 2.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 8v3M10 13.5v.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        {% elif c.gravite == 'moyenne' %}
+        <svg viewBox="0 0 20 20" fill="none" style="color:#D97706"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 6v4.5M10 13.5v.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        {% else %}
+        <svg viewBox="0 0 20 20" fill="none" style="color:var(--acc)"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        {% endif %}
+        {{ c.titre }}
+      </div>
+      <div class="sub"><code>{{ c.table }}</code>{% if c.champ != '—' %} · champ <code>{{ c.champ }}</code>{% endif %}</div>
+    </div>
+    <span class="src {{ 'demo' if c.gravite != 'faible' else 'reel' }}">
+      <span class="dot"></span>gravité {{ c.gravite }}
+    </span>
+  </div>
+  <div class="card-b">
+    <div class="q-mesure">{{ c.mesure }}</div>
+    <div class="grid2" style="margin-top:1rem;">
+      <div>
+        <div class="q-lbl">Pourquoi c'est un problème</div>
+        <p class="q-txt">{{ c.constat }}</p>
+      </div>
+      <div>
+        <div class="q-lbl ok">Traitement appliqué</div>
+        <p class="q-txt">{{ c.traitement }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endfor %}
+
+{% endblock %}

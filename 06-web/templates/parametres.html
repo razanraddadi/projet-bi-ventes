@@ -1,0 +1,241 @@
+{% extends "base.html" %}
+{% block title %}Paramètres — DataVision BI{% endblock %}
+{% block ptitle %}Paramètres{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Paramètres</span>{% endblock %}
+
+{% block content %}
+
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M10 2v10M6 8l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 15v2h14v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Brancher vos données
+      </div>
+      <div class="sub">Déposez vos exports dans le dossier <code>data/</code> puis relancez l'application.
+        Le site les détecte automatiquement et l'indicateur passe de « Démonstration » à « Vos données ».</div>
+    </div>
+  </div>
+  <div class="card-b" style="padding-top:.5rem;">
+    <table class="tbl">
+      <thead><tr><th>Fichier à déposer</th><th>Produit par</th><th>Alimente</th><th>État</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><code>catalogue_corrige.xlsx</code></td>
+          <td style="color:var(--tm);">Notebook chatbot, §2</td>
+          <td style="color:var(--tm);">Catalogue, chatbot, contenu</td>
+          <td><span class="src {{ 'reel' if sources.get('catalogue',{}).get('reel') else 'demo' }}"><span class="dot"></span>{{ 'Chargé' if sources.get('catalogue',{}).get('reel') else 'Absent' }}</span></td>
+        </tr>
+        <tr>
+          <td><code>reco_top5.csv</code></td>
+          <td style="color:var(--tm);">Notebook recommandation, §15</td>
+          <td style="color:var(--tm);">Page Recommandations</td>
+          <td><span class="src {{ 'reel' if sources.get('reco',{}).get('reel') else 'demo' }}"><span class="dot"></span>{{ 'Chargé' if sources.get('reco',{}).get('reel') else 'Absent' }}</span></td>
+        </tr>
+        <tr>
+          <td><code>facttab.csv</code> · <code>dimclients.csv</code> · <code>dimproduits.csv</code></td>
+          <td style="color:var(--tm);">Entrepôt dw_pfe</td>
+          <td style="color:var(--tm);">Filtrage collaboratif</td>
+          <td><span class="src {{ 'reel' if sources.get('entrepot',{}).get('reel') else 'demo' }}"><span class="dot"></span>{{ 'Chargé' if sources.get('entrepot',{}).get('reel') else 'Absent' }}</span></td>
+        </tr>
+        <tr>
+          <td><code>comparaison_methodes.csv</code></td>
+          <td style="color:var(--tm);">Notebook chatbot, §6</td>
+          <td style="color:var(--tm);">Page Évaluation</td>
+          <td><span class="src {{ 'reel' if sources.get('comparaison',{}).get('reel') else 'demo' }}"><span class="dot"></span>{{ 'Chargé' if sources.get('comparaison',{}).get('reel') else 'Absent' }}</span></td>
+        </tr>
+        <tr>
+          <td><code>feedbacks.csv</code></td>
+          <td style="color:var(--tm);">Notebook recommandation, étape 2</td>
+          <td style="color:var(--tm);">Enrichit contenu et notes</td>
+          <td><span class="src {{ 'reel' if sources.get('feedbacks',{}).get('reel') else 'demo' }}"><span class="dot"></span>{{ 'Chargé' if sources.get('feedbacks',{}).get('reel') else 'Absent' }}</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M3 6c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7-1.3-7-3z" stroke="currentColor" stroke-width="1.4"/><path d="M3 6v8c0 1.7 3.1 3 7 3s7-1.3 7-3V6" stroke="currentColor" stroke-width="1.4"/><path d="M3 10c0 1.7 3.1 3 7 3s7-1.3 7-3" stroke="currentColor" stroke-width="1.4"/></svg>
+        Architecture décisionnelle
+      </div>
+      <div class="sub">Deux couches, testées séparément au démarrage.</div>
+    </div>
+    <span class="src {{ 'reel' if db_mode != 'CSV' else 'demo' }}">
+      <span class="dot"></span>Mode {{ db_mode }}
+    </span>
+  </div>
+  <div class="card-b">
+
+    <div class="flux">
+      <div class="flux-etape {{ 'warn' if source.invalides else 'on' }}">
+        <div class="flux-t">Fichier source</div>
+        <div class="flux-n"><code>{{ source.chemin.split('\\')[-1].split('/')[-1] }}</code></div>
+        <div class="flux-s">{{ source.note }}</div>
+      </div>
+      <div class="flux-arrow">
+        <svg viewBox="0 0 40 20" fill="none"><path d="M2 10h34M30 5l6 5-6 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Talend</span>
+      </div>
+      <div class="flux-etape {{ 'on' if sa_etat.connecte else 'off' }}">
+        <div class="flux-t">Staging Area</div>
+        <div class="flux-n"><code>{{ sa_config.database }}</code></div>
+        <div class="flux-s">{{ 'connectée' if sa_etat.connecte else 'hors ligne' }}
+          {% if sa_etat.connecte %}· {{ sa_etat.tables|length }} tables{% endif %}</div>
+      </div>
+      <div class="flux-arrow">
+        <svg viewBox="0 0 40 20" fill="none"><path d="M2 10h34M30 5l6 5-6 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Talend</span>
+      </div>
+      <div class="flux-etape {{ 'on' if db_etat.connecte else 'off' }}">
+        <div class="flux-t">Data Warehouse</div>
+        <div class="flux-n"><code>{{ db_config.database }}</code></div>
+        <div class="flux-s">{{ 'connecté' if db_etat.connecte else 'hors ligne' }}
+          {% if db_etat.connecte %}· {{ db_etat.tables|length }} tables{% endif %}</div>
+      </div>
+      <div class="flux-arrow">
+        <svg viewBox="0 0 40 20" fill="none"><path d="M2 10h34M30 5l6 5-6 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>lecture</span>
+      </div>
+      <div class="flux-etape on">
+        <div class="flux-t">Application</div>
+        <div class="flux-n"><code>Flask</code></div>
+        <div class="flux-s">recommandation · chatbot</div>
+      </div>
+    </div>
+
+    {% if source.invalides %}
+    <div class="note warn" style="margin-top:1.1rem;">
+      <svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5L18 16H2L10 2.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M10 8v3M10 13.5v.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>
+        <b>Le job Talend échouerait sur ce fichier.</b>
+        {{ source.invalides|length }} valeur(s) ne respectent pas le format des
+        lignes existantes — une seule suffit à interrompre l'alimentation en cours
+        de route, et la table cible reste à moitié remplie.
+        <table class="tbl" style="margin-top:.7rem;">
+          <thead><tr><th>Ligne</th><th>Colonne</th><th>Valeur</th><th>Attendu</th></tr></thead>
+          <tbody>
+            {% for p in source.invalides %}
+            <tr><td>{{ p.ligne }}</td><td><code>{{ p.colonne }}</code></td>
+                <td><code>{{ p.valeur }}</code></td>
+                <td style="color:var(--tm);font-size:.78rem;">{{ p.attendu }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <div style="margin-top:.7rem;">
+          Corrigez avec <code>python diagnostic.py --reparer</code>, puis relancez
+          les jobs <code>clientsa</code> et <code>dw</code>.
+        </div>
+      </span>
+    </div>
+    {% endif %}
+
+    {% if couches %}
+    <table class="tbl" style="margin-top:1.2rem;">
+      <thead><tr><th>Table source</th><th class="num">Lignes SA</th>
+        <th>Table cible</th><th class="num">Lignes DW</th><th class="num">Écart</th></tr></thead>
+      <tbody>
+        {% for c in couches %}
+        <tr>
+          <td><code>{{ c.sa }}</code></td>
+          <td class="num">{{ c.n_sa }}</td>
+          <td><code>{{ c.dw }}</code></td>
+          <td class="num">{{ c.n_dw }}</td>
+          <td class="num" style="font-weight:700;color:{{ 'var(--ok)' if c.ecart == 0 else '#D97706' }}">
+            {{ '=' if c.ecart == 0 else ('%+d'|format(c.ecart)) }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% endif %}
+
+    <table class="tbl" style="margin-top:1.2rem;">
+      <tbody>
+        <tr><td style="width:160px;font-weight:600;">Hôte</td>
+            <td><code>{{ db_config.host }}:{{ db_config.port }}</code> · utilisateur <code>{{ db_config.user }}</code></td></tr>
+        <tr><td style="font-weight:600;">Fichier source</td>
+            <td><code>{{ source.chemin }}</code><br>
+              <span style="color:var(--tm);font-size:.78rem;">
+                Surchargez avec <code>TALEND_CLIENTS_CSV</code></span></td></tr>
+        <tr><td style="font-weight:600;">Comptes inscrits</td>
+            <td><b>{{ n_inscrits }}</b> compte(s) créé(s) via le formulaire</td></tr>
+      </tbody>
+    </table>
+
+    <div class="note {{ '' if db_mode != 'CSV' else 'warn' }}" style="margin-top:1rem;">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>{% if db_mode == 'CSV' %}
+        Aucune base joignable — le site tourne sur les CSV de <code>data/</code>.
+        Démarrez MySQL dans XAMPP puis relancez. Les inscriptions sont alors
+        écrites dans <code>dimclients.csv</code> et <code>webusers.csv</code>.
+        {% else %}
+        Une inscription entre par le <b>fichier source</b>, en amont de tout, puis
+        traverse Talend jusqu'à l'entrepôt. Écrire directement dans
+        <code>saclients</code> ou <code>dimclients</code> court-circuiterait la
+        chaîne : la ligne existerait en aval sans exister en amont, et la
+        prochaine alimentation l'écraserait.
+        Les identifiants vont dans <code>webusers</code>, jamais dans une dimension :
+        celle-ci se recharge à chaque ETL et les comptes doivent y survivre.
+        {% endif %}</span>
+    </div>
+  </div>
+</div>
+
+<div class="grid2">
+  <div class="card">
+    <div class="card-h"><div class="card-t">
+      <svg viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="2" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="2" y="11" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg>
+      Rapport Power BI</div></div>
+    <div class="card-b">
+      <label class="lbl">URL d'intégration actuelle</label>
+      <input class="fld" type="text" value="{{ powerbi_url }}" readonly style="font-size:.78rem;">
+      <div class="note" style="margin-top:.9rem;">
+        <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span>Modifiez <code>POWERBI_URL</code> dans <code>app.py</code>, ou définissez la variable
+          d'environnement du même nom avant de lancer le serveur.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><div class="card-t">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="7" r="3.5" stroke="currentColor" stroke-width="1.5"/><path d="M3 18v-1a7 7 0 0114 0v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      Compte</div></div>
+    <div class="card-b">
+      <div style="display:flex;flex-direction:column;gap:.8rem;">
+        <div><label class="lbl">Nom</label><input class="fld" value="{{ user.name }}" readonly></div>
+        <div><label class="lbl">E-mail</label><input class="fld" value="{{ user.email }}" readonly></div>
+        <div><label class="lbl">Rôle</label><input class="fld" value="{{ user.role }}" readonly></div>
+      </div>
+      <div class="note warn" style="margin-top:.9rem;">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5L18 16H2L10 2.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M10 8v3M10 13.5v.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span>Les comptes sont définis en dur dans <code>app.py</code> pour la démonstration.
+          En production : base de données et mots de passe hachés (<code>werkzeug.security</code>).</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h"><div class="card-t">
+    <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    Apparence</div></div>
+  <div class="card-b">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <div>
+        <div style="font-size:.87rem;font-weight:600;color:var(--th);">Mode sombre</div>
+        <div style="font-size:.78rem;color:var(--tm);">Le choix est mémorisé dans votre navigateur.</div>
+      </div>
+      <button class="btn" data-theme-toggle>
+        <svg class="imoon" viewBox="0 0 20 20" fill="none"><path d="M17.5 11A8 8 0 119 2.5a6 6 0 008.5 8.5z" stroke="currentColor" stroke-width="1.5"/></svg>
+        <svg class="isun" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Basculer
+      </button>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+{% block title %}Chatbot — DataVision BI{% endblock %}
+{% block ptitle %}Chatbot à architecture de fusion{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Chatbot</span>{% endblock %}
+{% block actions %}
+  <div class="live"><span class="pulse"></span>Routeur actif</div>
+  <a href="{{ url_for('methodes') }}" class="btn">Comparaison des méthodes</a>
+{% endblock %}
+
+{% block content %}
+
+<div class="chat-wrap">
+
+  <!-- Conversation -->
+  <div class="chat-box">
+    <div class="chat-hd">
+      <div class="bot-id">
+        <div class="bot-av">
+          <svg viewBox="0 0 20 20" fill="none"><path d="M17 11a3 3 0 01-3 3H7l-4 3v-3.5A3 3 0 012 11V6a3 3 0 013-3h9a3 3 0 013 3v5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="bot-n">Assistant catalogue</div>
+          <div class="bot-s"><span class="pulse"></span>Règles + FAQ + produits · fr / en / ar</div>
+        </div>
+      </div>
+      <button class="btn" onclick="resetChat()">Effacer</button>
+    </div>
+
+    <div class="msgs" id="msgs"></div>
+
+    <div class="chat-in">
+      <input id="q" type="text" placeholder="Posez votre question…" autocomplete="off">
+      <button class="send" id="send" onclick="envoyer()" aria-label="Envoyer">
+        <svg viewBox="0 0 20 20" fill="none"><path d="M2 10l16-7-7 16-2-7-7-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Panneau latéral -->
+  <div class="aside">
+    <div class="card">
+      <div class="card-h" style="padding:.85rem 1.1rem;">
+        <div class="card-t" style="font-size:.83rem;">Questions d'exemple</div>
+      </div>
+      <div class="card-b" style="padding:.85rem;">
+        <div class="chips">
+          {% for e in exemples %}
+          <button class="chip" onclick="poser(this.textContent.trim())">{{ e }}</button>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-h" style="padding:.85rem 1.1rem;">
+        <div>
+          <div class="card-t" style="font-size:.83rem;">Voies empruntées</div>
+          <div class="sub" style="font-size:.73rem;">Compteur du routeur, mis à jour à chaque réponse</div>
+        </div>
+      </div>
+      <div class="card-b" style="padding:.85rem 1.1rem;">
+        <div class="rt" id="compteur">
+          <div class="rt-row"><span class="rt-n">1</span><span class="rt-t">Conversation</span><span class="rt-c" id="c-conversation">0</span></div>
+          <div class="rt-row"><span class="rt-n">2</span><span class="rt-t">Règles + pandas</span><span class="rt-c" id="c-regles">0</span></div>
+          <div class="rt-row"><span class="rt-n">3</span><span class="rt-t">Index FAQ</span><span class="rt-c" id="c-faq">0</span></div>
+          <div class="rt-row"><span class="rt-n">4</span><span class="rt-t">Index produits</span><span class="rt-c" id="c-produit">0</span></div>
+          <div class="rt-row"><span class="rt-n">5</span><span class="rt-t">Refus explicite</span><span class="rt-c" id="c-refus">0</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="note" style="font-size:.77rem;">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Chaque réponse affiche la <b>voie</b> empruntée par le routeur.
+        Une règle qui calcule est une certitude ; la similarité cosinus n'est
+        qu'une estimation — c'est pourquoi les règles passent devant.</span>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block js %}
+<script>
+var msgs=document.getElementById('msgs');
+var input=document.getElementById('q');
+
+var ACCUEIL="Bonjour 👋\n\nJe renseigne sur le catalogue et sur le service client.\n\n"+
+  "Essayez par exemple :\n  • « combien de produits sont en promotion ? »\n"+
+  "  • « le smartphone le moins cher »\n  • « quels sont vos délais de livraison ? »";
+
+function icoVoie(v){
+  var m={
+    regles:'<svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    faq:'<svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2"/><path d="M10 14v-.5M8 7.5a2 2 0 114 .5c0 1.5-2 1.5-2 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+    produit:'<svg viewBox="0 0 20 20" fill="none"><rect x="3" y="3" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/></svg>',
+    conversation:'<svg viewBox="0 0 20 20" fill="none"><path d="M17 11a3 3 0 01-3 3H7l-4 3v-3.5A3 3 0 012 11V6a3 3 0 013-3h9a3 3 0 013 3v5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+    refus:'<svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2"/><path d="M7 7l6 6M13 7l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+  };
+  return m[v]||m.refus;
+}
+
+function ajouterMoi(txt){
+  var d=document.createElement('div');
+  d.className='msg me';
+  d.innerHTML='<div class="m-av">{{ user.avatar }}</div>'+
+    '<div class="m-col"><div class="bub">'+escapeHtml(txt)+'</div></div>';
+  msgs.appendChild(d);scroll();
+}
+
+function ajouterBot(data){
+  var d=document.createElement('div');
+  d.className='msg bot';
+
+  var badge='';
+  if(data.voie){
+    badge='<span class="voie v-'+data.voie+'">'+icoVoie(data.voie)+
+      escapeHtml(data.voie_libelle||data.voie)+
+      (data.score!==null&&data.score!==undefined?' · '+Math.round(data.score*100)+'%':'')+
+      (data.langue&&data.langue!=='fr'?' · '+data.langue.toUpperCase():'')+'</span>';
+  }
+
+  var cartes='';
+  if(data.produits&&data.produits.length){
+    cartes='<div class="pcards">'+data.produits.map(function(p){
+      return '<div class="pcard">'+
+        '<div class="pcard-n">'+escapeHtml(p.titre)+
+          '<div class="pcard-m">'+escapeHtml(p.categorie)+' · '+escapeHtml(p.enseigne)+'</div></div>'+
+        (p.promo?'<span class="tag-promo">−'+p.remise.toFixed(0)+'%</span>':'')+
+        '<span class="pcard-p">'+p.prix.toFixed(0)+' DT</span></div>';
+    }).join('')+'</div>';
+  }
+
+  var expl=data.explication?'<div class="expl">'+escapeHtml(data.explication)+'</div>':'';
+
+  d.innerHTML='<div class="m-av"><svg viewBox="0 0 20 20" fill="none"><path d="M17 11a3 3 0 01-3 3H7l-4 3v-3.5A3 3 0 012 11V6a3 3 0 013-3h9a3 3 0 013 3v5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>'+
+    '<div class="m-col">'+badge+
+    '<div class="bub">'+escapeHtml(data.reponse)+'</div>'+cartes+expl+'</div>';
+  msgs.appendChild(d);scroll();
+}
+
+function typing(on){
+  var t=document.getElementById('tp');
+  if(on&&!t){
+    var d=document.createElement('div');
+    d.className='msg bot';d.id='tp';
+    d.innerHTML='<div class="m-av"><svg viewBox="0 0 20 20" fill="none"><path d="M17 11a3 3 0 01-3 3H7l-4 3v-3.5A3 3 0 012 11V6a3 3 0 013-3h9a3 3 0 013 3v5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>'+
+      '<div class="bub" style="padding:0"><div class="typing"><i></i><i></i><i></i></div></div>';
+    msgs.appendChild(d);scroll();
+  } else if(!on&&t){t.remove();}
+}
+
+function scroll(){msgs.scrollTop=msgs.scrollHeight;}
+
+function envoyer(){
+  var q=input.value.trim();
+  if(!q)return;
+  ajouterMoi(q);
+  input.value='';
+  document.getElementById('send').disabled=true;
+  typing(true);
+
+  fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({message:q})})
+  .then(function(r){return r.json();})
+  .then(function(d){
+    typing(false);ajouterBot(d);
+    document.getElementById('send').disabled=false;
+    if(d.compteur){
+      for(var k in d.compteur){
+        var el=document.getElementById('c-'+k);
+        if(el)el.textContent=d.compteur[k];
+      }
+    }
+    input.focus();
+  })
+  .catch(function(){
+    typing(false);
+    ajouterBot({reponse:'Erreur de connexion au serveur.',voie:'refus',voie_libelle:'Erreur'});
+    document.getElementById('send').disabled=false;
+  });
+}
+
+function poser(txt){input.value=txt;envoyer();}
+function resetChat(){msgs.innerHTML='';ajouterBot({reponse:ACCUEIL,voie:'conversation',voie_libelle:'Conversation',explication:'Message d\'accueil'});}
+
+input.addEventListener('keydown',function(e){if(e.key==='Enter')envoyer();});
+document.addEventListener('DOMContentLoaded',function(){resetChat();input.focus();});
+</script>
+{% endblock %}

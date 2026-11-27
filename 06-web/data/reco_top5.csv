@@ -1,0 +1,1986 @@
+Client_ID,Produit_ID,Produit,Rang,Score_interet,Base_sur,Interesse
+2,P198,P198 - Sacs Dehors,1,80.2,Clients similaires + Contenu,Oui
+2,P060,P060 - Téléphones Mode,2,57.5,Clients similaires + Contenu,Oui
+2,P049,P049 - PC Problème,3,54.1,Clients similaires + Contenu,Oui
+2,P059,P059 - Jeux de société Monter,4,52.2,Clients similaires + Contenu,Oui
+2,P094,P094 - Casques Étouffer,5,52.0,Clients similaires + Contenu,Oui
+3,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+3,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+3,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+3,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+3,P021,P021 - Écrans Supposer,5,38.3,Contenu,Peut-être
+5,P078,P078 - Jouets Que,1,50.0,Contenu,Oui
+5,P112,P112 - Montres Observer,2,50.0,Clients similaires,Oui
+5,P159,P159 - Lunettes Pauvre,3,40.0,Clients similaires + Contenu,Peut-être
+5,P076,P076 - Jouets Billet,4,36.1,Contenu,Peut-être
+5,P082,P082 - Jouets Politique,5,36.1,Contenu,Peut-être
+7,P081,P081 - Montres Jeune,1,100.0,Clients similaires + Contenu,Oui
+7,P002,P002 - Casques Été,2,73.8,Clients similaires + Contenu,Oui
+7,P050,P050 - Sacs Rapport,3,50.2,Clients similaires + Contenu,Oui
+7,P004,P004 - Consoles Appeler,4,50.0,Clients similaires,Oui
+7,P048,P048 - Montres Baisser,5,50.0,Contenu,Oui
+8,P169,P169 - Claviers Politique,1,91.0,Clients similaires + Contenu,Oui
+8,P019,P019 - Claviers Te,2,50.0,Contenu,Oui
+8,P080,P080 - Sacs Chercher,3,50.0,Clients similaires,Oui
+8,P098,P098 - Vaisselle Importer,4,50.0,Clients similaires,Oui
+8,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+9,P061,P061 - Montres Mémoire,1,100.0,Clients similaires + Contenu,Oui
+9,P135,P135 - Lunettes Plaindre,2,94.7,Clients similaires + Contenu,Oui
+9,P034,P034 - Montres Oiseau,3,50.0,Contenu,Oui
+9,P048,P048 - Montres Baisser,4,50.0,Contenu,Oui
+9,P068,P068 - Sacs Commander,5,50.0,Clients similaires,Oui
+10,P008,P008 - Jouets Vin,1,59.1,Clients similaires + Contenu,Oui
+10,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+10,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+10,P140,P140 - Jouets Satisfaire,4,48.1,Clients similaires + Contenu,Peut-être
+10,P076,P076 - Jouets Billet,5,40.2,Contenu,Peut-être
+11,P163,P163 - Décoration Foi,1,50.0,Clients similaires + Contenu,Oui
+11,P002,P002 - Casques Été,2,50.0,Clients similaires,Oui
+11,P020,P020 - Jouets Quitter,3,50.0,Clients similaires,Oui
+11,P070,P070 - PC Respecter,4,50.0,Clients similaires,Oui
+11,P086,P086 - Montres Relever,5,50.0,Contenu,Oui
+12,P102,P102 - Tablettes Sec,1,50.0,Contenu,Oui
+12,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+12,P123,P123 - Tablettes Étranger,3,49.0,Contenu,Peut-être
+12,P093,P093 - Tablettes Angoisse,4,49.0,Contenu,Peut-être
+12,P182,P182 - Tablettes Oui,5,49.0,Contenu,Peut-être
+13,P189,P189 - Sacs Grand,1,50.0,Contenu,Oui
+13,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+13,P030,P030 - Sacs Sec,3,47.7,Contenu,Peut-être
+13,P007,P007 - Sacs Salle,4,46.3,Contenu,Peut-être
+13,P038,P038 - Sacs Allumer,5,46.3,Contenu,Peut-être
+14,P166,P166 - Jouets Effet,1,58.8,Clients similaires + Contenu,Oui
+14,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+14,P183,P183 - Claviers Événement,3,50.0,Clients similaires,Oui
+14,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+14,P082,P082 - Jouets Politique,5,40.0,Contenu,Peut-être
+16,P068,P068 - Sacs Commander,1,85.7,Clients similaires + Contenu,Oui
+16,P065,P065 - Jeux de société Rouler,2,50.2,Clients similaires + Contenu,Oui
+16,P098,P098 - Vaisselle Importer,3,50.0,Clients similaires,Oui
+16,P061,P061 - Montres Mémoire,4,50.0,Clients similaires,Oui
+16,P041,P041 - Vaisselle Dégager,5,50.0,Clients similaires,Oui
+17,P004,P004 - Consoles Appeler,1,70.0,Clients similaires + Contenu,Oui
+17,P084,P084 - Consoles Accent,2,50.0,Contenu,Oui
+17,P115,P115 - Consoles Souvenir,3,50.0,Contenu,Oui
+17,P116,P116 - Consoles Trente,4,50.0,Contenu,Oui
+17,P130,P130 - Consoles Rare,5,50.0,Contenu,Oui
+18,P136,P136 - Casques Noir,1,74.9,Clients similaires + Contenu,Oui
+18,P120,P120 - Casques Ministre,2,74.9,Clients similaires + Contenu,Oui
+18,P167,P167 - Lunettes Fois,3,50.6,Clients similaires + Contenu,Oui
+18,P107,P107 - Lunettes Glace,4,50.5,Clients similaires + Contenu,Oui
+18,P026,P026 - Lunettes Rappeler,5,50.5,Clients similaires + Contenu,Oui
+19,P169,P169 - Claviers Politique,1,74.3,Clients similaires + Contenu,Oui
+19,P052,P052 - Claviers Cerveau,2,73.6,Clients similaires + Contenu,Oui
+19,P008,P008 - Jouets Vin,3,50.0,Clients similaires,Oui
+19,P043,P043 - PC Drame,4,50.0,Clients similaires,Oui
+19,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+21,P008,P008 - Jouets Vin,1,81.8,Clients similaires + Contenu,Oui
+21,P166,P166 - Jouets Effet,2,81.8,Clients similaires + Contenu,Oui
+21,P100,P100 - Sacs Inquiéter,3,67.0,Clients similaires + Contenu,Oui
+21,P053,P053 - Jeux de société Note,4,51.5,Clients similaires + Contenu,Oui
+21,P084,P084 - Consoles Accent,5,50.0,Clients similaires,Oui
+22,P022,P022 - Écrans Appuyer,1,85.3,Clients similaires + Contenu,Oui
+22,P008,P008 - Jouets Vin,2,75.2,Clients similaires + Contenu,Oui
+22,P190,P190 - Écrans Échapper,3,54.6,Clients similaires + Contenu,Oui
+22,P096,P096 - Décoration Endroit,4,50.0,Clients similaires,Oui
+22,P026,P026 - Lunettes Rappeler,5,50.0,Clients similaires,Oui
+23,P082,P082 - Jouets Politique,1,87.7,Clients similaires + Contenu,Oui
+23,P051,P051 - Casques Étage,2,70.6,Clients similaires + Contenu,Oui
+23,P088,P088 - Écrans Arracher,3,50.0,Clients similaires,Oui
+23,P070,P070 - PC Respecter,4,50.0,Clients similaires,Oui
+23,P084,P084 - Consoles Accent,5,50.0,Clients similaires,Oui
+25,P008,P008 - Jouets Vin,1,86.2,Clients similaires + Contenu,Oui
+25,P126,P126 - Sacs D'autres,2,85.4,Clients similaires + Contenu,Oui
+25,P009,P009 - Meubles D'abord,3,50.0,Clients similaires,Oui
+25,P078,P078 - Jouets Que,4,50.0,Contenu,Oui
+25,P026,P026 - Lunettes Rappeler,5,50.0,Clients similaires,Oui
+26,P193,P193 - Vaisselle Perte,1,51.0,Clients similaires + Contenu,Oui
+26,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+26,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+26,P183,P183 - Claviers Événement,4,50.0,Clients similaires,Oui
+26,P192,P192 - Décoration Mort,5,41.3,Contenu,Peut-être
+27,P026,P026 - Lunettes Rappeler,1,50.0,Clients similaires,Oui
+27,P019,P019 - Claviers Te,2,50.0,Contenu,Oui
+27,P001,P001 - Téléphones Supporter,3,48.9,Contenu,Peut-être
+27,P046,P046 - Téléphones Inutile,4,42.1,Contenu,Peut-être
+27,P040,P040 - Claviers Blanc,5,39.2,Contenu,Peut-être
+29,P074,P074 - PC Résistance,1,50.0,Contenu,Oui
+29,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+29,P070,P070 - PC Respecter,3,50.0,Contenu,Oui
+29,P073,P073 - PC Heure,4,50.0,Contenu,Oui
+29,P098,P098 - Vaisselle Importer,5,50.0,Clients similaires,Oui
+30,P167,P167 - Lunettes Fois,1,68.3,Clients similaires + Contenu,Oui
+30,P107,P107 - Lunettes Glace,2,67.0,Clients similaires + Contenu,Oui
+30,P081,P081 - Montres Jeune,3,50.0,Clients similaires + Contenu,Oui
+30,P121,P121 - Lunettes Cher,4,50.0,Contenu,Oui
+30,P193,P193 - Vaisselle Perte,5,50.0,Clients similaires,Oui
+31,P011,P011 - Sacs Fatigue,1,59.0,Clients similaires + Contenu,Oui
+31,P025,P025 - Sacs Patron,2,57.3,Clients similaires + Contenu,Oui
+31,P065,P065 - Jeux de société Rouler,3,53.7,Clients similaires + Contenu,Oui
+31,P015,P015 - Vaisselle François,4,50.0,Clients similaires + Contenu,Oui
+31,P028,P028 - Écrans Conversation,5,50.0,Clients similaires,Oui
+32,P008,P008 - Jouets Vin,1,89.0,Clients similaires + Contenu,Oui
+32,P166,P166 - Jouets Effet,2,89.0,Clients similaires + Contenu,Oui
+32,P053,P053 - Jeux de société Note,3,56.4,Clients similaires + Contenu,Oui
+32,P084,P084 - Consoles Accent,4,51.3,Clients similaires + Contenu,Oui
+32,P075,P075 - Sacs Président,5,50.0,Clients similaires,Oui
+33,P008,P008 - Jouets Vin,1,59.0,Clients similaires + Contenu,Oui
+33,P193,P193 - Vaisselle Perte,2,54.9,Clients similaires + Contenu,Oui
+33,P078,P078 - Jouets Que,3,50.0,Contenu,Oui
+33,P081,P081 - Montres Jeune,4,50.0,Clients similaires,Oui
+33,P104,P104 - Jouets Exemple,5,41.2,Contenu,Peut-être
+35,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+35,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+35,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+35,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+35,P022,P022 - Écrans Appuyer,5,38.9,Contenu,Peut-être
+36,P004,P004 - Consoles Appeler,1,50.0,Contenu,Oui
+36,P010,P010 - Consoles Marchand,2,50.0,Contenu,Oui
+36,P115,P115 - Consoles Souvenir,3,50.0,Contenu,Oui
+36,P116,P116 - Consoles Trente,4,50.0,Contenu,Oui
+36,P130,P130 - Consoles Rare,5,50.0,Contenu,Oui
+37,P133,P133 - Décoration Ne,1,100.0,Clients similaires + Contenu,Oui
+37,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+37,P164,P164 - Sacs Retourner,3,50.0,Clients similaires,Oui
+37,P108,P108 - Meubles Immense,4,50.0,Clients similaires,Oui
+37,P011,P011 - Sacs Fatigue,5,50.0,Clients similaires,Oui
+38,P117,P117 - Écrans Court,1,50.0,Clients similaires,Oui
+38,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+38,P157,P157 - Décoration Blanc,3,40.7,Contenu,Peut-être
+38,P134,P134 - Décoration Rouler,4,40.7,Clients similaires + Contenu,Peut-être
+38,P192,P192 - Décoration Mort,5,40.7,Contenu,Peut-être
+39,P004,P004 - Consoles Appeler,1,50.0,Contenu,Oui
+39,P010,P010 - Consoles Marchand,2,50.0,Contenu,Oui
+39,P098,P098 - Vaisselle Importer,3,50.0,Clients similaires,Oui
+39,P081,P081 - Montres Jeune,4,50.0,Clients similaires,Oui
+39,P084,P084 - Consoles Accent,5,50.0,Contenu,Oui
+40,P121,P121 - Lunettes Cher,1,100.0,Clients similaires + Contenu,Oui
+40,P147,P147 - Lunettes Apprendre,2,97.1,Clients similaires + Contenu,Oui
+40,P081,P081 - Montres Jeune,3,82.8,Clients similaires + Contenu,Oui
+40,P013,P013 - Sacs Fumée,4,67.2,Clients similaires + Contenu,Oui
+40,P072,P072 - Écrans Mien,5,52.2,Clients similaires + Contenu,Oui
+41,P011,P011 - Sacs Fatigue,1,50.0,Contenu,Oui
+41,P026,P026 - Lunettes Rappeler,2,50.0,Clients similaires,Oui
+41,P001,P001 - Téléphones Supporter,3,48.6,Contenu,Peut-être
+41,P042,P042 - Téléphones Nord,4,42.2,Clients similaires + Contenu,Peut-être
+41,P025,P025 - Sacs Patron,5,39.4,Contenu,Peut-être
+42,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+42,P127,P127 - Claviers Étoile,2,50.0,Clients similaires,Oui
+42,P079,P079 - Jeux de société Tourner,3,44.7,Contenu,Peut-être
+42,P160,P160 - Jeux de société Temps,4,44.7,Contenu,Peut-être
+42,P119,P119 - Jeux de société Riche,5,44.0,Contenu,Peut-être
+43,P074,P074 - PC Résistance,1,50.0,Contenu,Oui
+43,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+43,P070,P070 - PC Respecter,3,50.0,Contenu,Oui
+43,P073,P073 - PC Heure,4,50.0,Contenu,Oui
+43,P098,P098 - Vaisselle Importer,5,50.0,Clients similaires,Oui
+44,P078,P078 - Jouets Que,1,50.0,Contenu,Oui
+44,P176,P176 - Claviers Vers,2,50.0,Clients similaires,Oui
+44,P069,P069 - Jouets Calmer,3,43.9,Contenu,Peut-être
+44,P063,P063 - Casques Gauche,4,40.6,Contenu,Peut-être
+44,P076,P076 - Jouets Billet,5,39.8,Contenu,Peut-être
+45,P081,P081 - Montres Jeune,1,70.0,Clients similaires + Contenu,Oui
+45,P061,P061 - Montres Mémoire,2,50.0,Contenu,Oui
+45,P129,P129 - Montres Envoyer,3,50.0,Contenu,Oui
+45,P112,P112 - Montres Observer,4,50.0,Contenu,Oui
+45,P086,P086 - Montres Relever,5,50.0,Contenu,Oui
+46,P002,P002 - Casques Été,1,50.0,Contenu,Oui
+46,P031,P031 - Casques Permettre,2,50.0,Contenu,Oui
+46,P036,P036 - Casques Supérieur,3,50.0,Contenu,Oui
+46,P037,P037 - Casques Quelque,4,50.0,Contenu,Oui
+46,P199,P199 - Casques Franchir,5,50.0,Contenu,Oui
+48,P172,P172 - Vaisselle Phrase,1,92.1,Clients similaires + Contenu,Oui
+48,P124,P124 - Décoration Traîner,2,66.7,Clients similaires + Contenu,Oui
+48,P007,P007 - Sacs Salle,3,50.0,Clients similaires,Oui
+48,P073,P073 - PC Heure,4,50.0,Contenu,Oui
+48,P070,P070 - PC Respecter,5,50.0,Contenu,Oui
+51,P008,P008 - Jouets Vin,1,58.8,Clients similaires + Contenu,Oui
+51,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+51,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+51,P082,P082 - Jouets Politique,4,40.0,Contenu,Peut-être
+51,P076,P076 - Jouets Billet,5,40.0,Contenu,Peut-être
+54,P092,P092 - Vaisselle Monter,1,50.0,Contenu,Oui
+54,P058,P058 - Téléphones Autorité,2,50.0,Clients similaires,Oui
+54,P193,P193 - Vaisselle Perte,3,48.8,Clients similaires + Contenu,Peut-être
+54,P023,P023 - Vaisselle Besoin,4,47.7,Contenu,Peut-être
+54,P017,P017 - Vaisselle Déclarer,5,47.7,Contenu,Peut-être
+55,P185,P185 - Lunettes Soumettre,1,80.0,Clients similaires + Contenu,Oui
+55,P032,P032 - Écrans Un,2,50.0,Contenu,Oui
+55,P039,P039 - Écrans Avoir,3,50.0,Contenu,Oui
+55,P077,P077 - Écrans Réclamer,4,38.1,Contenu,Peut-être
+55,P022,P022 - Écrans Appuyer,5,38.1,Clients similaires + Contenu,Peut-être
+56,P061,P061 - Montres Mémoire,1,100.0,Clients similaires + Contenu,Oui
+56,P074,P074 - PC Résistance,2,96.4,Clients similaires + Contenu,Oui
+56,P145,P145 - PC Peser,3,96.4,Clients similaires + Contenu,Oui
+56,P088,P088 - Écrans Arracher,4,50.0,Clients similaires,Oui
+56,P072,P072 - Écrans Mien,5,50.0,Clients similaires,Oui
+58,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+58,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+58,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+58,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+58,P022,P022 - Écrans Appuyer,5,38.9,Contenu,Peut-être
+59,P162,P162 - Téléphones Fer,1,64.1,Clients similaires + Contenu,Oui
+59,P004,P004 - Consoles Appeler,2,50.0,Contenu,Oui
+59,P041,P041 - Vaisselle Dégager,3,50.0,Clients similaires,Oui
+59,P010,P010 - Consoles Marchand,4,50.0,Contenu,Oui
+59,P036,P036 - Casques Supérieur,5,50.0,Clients similaires,Oui
+60,P003,P003 - Téléphones Reculer,1,97.2,Clients similaires + Contenu,Oui
+60,P014,P014 - Jeux de société Voilà,2,86.9,Clients similaires + Contenu,Oui
+60,P046,P046 - Téléphones Inutile,3,75.2,Clients similaires + Contenu,Oui
+60,P042,P042 - Téléphones Nord,4,65.2,Clients similaires + Contenu,Oui
+60,P031,P031 - Casques Permettre,5,50.0,Contenu,Oui
+61,P007,P007 - Sacs Salle,1,96.3,Clients similaires + Contenu,Oui
+61,P126,P126 - Sacs D'autres,2,96.3,Clients similaires + Contenu,Oui
+61,P011,P011 - Sacs Fatigue,3,66.5,Clients similaires + Contenu,Oui
+61,P048,P048 - Montres Baisser,4,54.1,Clients similaires + Contenu,Oui
+61,P022,P022 - Écrans Appuyer,5,50.0,Clients similaires,Oui
+62,P068,P068 - Sacs Commander,1,66.3,Clients similaires + Contenu,Oui
+62,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+62,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+62,P016,P016 - Sacs Fleur,4,47.7,Contenu,Peut-être
+62,P064,P064 - Sacs Bas,5,46.3,Contenu,Peut-être
+63,P047,P047 - Meubles Saison,1,98.7,Clients similaires + Contenu,Oui
+63,P009,P009 - Meubles D'abord,2,70.5,Clients similaires + Contenu,Oui
+63,P073,P073 - PC Heure,3,50.0,Clients similaires,Oui
+63,P067,P067 - Meubles Billet,4,50.0,Contenu,Oui
+63,P035,P035 - Jouets Préférer,5,50.0,Clients similaires,Oui
+65,P121,P121 - Lunettes Cher,1,50.0,Contenu,Oui
+65,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+65,P167,P167 - Lunettes Fois,3,48.4,Contenu,Peut-être
+65,P107,P107 - Lunettes Glace,4,47.1,Contenu,Peut-être
+65,P026,P026 - Lunettes Rappeler,5,47.1,Contenu,Peut-être
+66,P072,P072 - Écrans Mien,1,60.7,Clients similaires + Contenu,Oui
+66,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+66,P025,P025 - Sacs Patron,3,41.4,Clients similaires + Contenu,Peut-être
+66,P142,P142 - Sacs Facile,4,37.9,Contenu,Peut-être
+66,P030,P030 - Sacs Sec,5,32.7,Contenu,Peut-être
+67,P117,P117 - Écrans Court,1,67.5,Clients similaires + Contenu,Oui
+67,P018,P018 - Écrans Travail,2,62.6,Clients similaires + Contenu,Oui
+67,P169,P169 - Claviers Politique,3,52.7,Clients similaires + Contenu,Oui
+67,P070,P070 - PC Respecter,4,52.6,Clients similaires + Contenu,Oui
+67,P032,P032 - Écrans Un,5,50.0,Contenu,Oui
+68,P098,P098 - Vaisselle Importer,1,89.6,Clients similaires + Contenu,Oui
+68,P022,P022 - Écrans Appuyer,2,50.0,Clients similaires,Oui
+68,P066,P066 - Écrans Dans,3,50.0,Clients similaires,Oui
+68,P042,P042 - Téléphones Nord,4,50.0,Clients similaires,Oui
+68,P153,P153 - Meubles Maître,5,50.0,Clients similaires,Oui
+69,P098,P098 - Vaisselle Importer,1,95.2,Clients similaires + Contenu,Oui
+69,P103,P103 - Téléphones Oncle,2,69.6,Clients similaires + Contenu,Oui
+69,P104,P104 - Jouets Exemple,3,50.0,Clients similaires,Oui
+69,P092,P092 - Vaisselle Monter,4,50.0,Contenu,Oui
+69,P045,P045 - Décoration Part,5,50.0,Clients similaires,Oui
+70,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+70,P081,P081 - Montres Jeune,2,50.0,Clients similaires,Oui
+70,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires + Contenu,Oui
+70,P008,P008 - Jouets Vin,4,49.1,Clients similaires + Contenu,Peut-être
+70,P079,P079 - Jeux de société Tourner,5,44.8,Contenu,Peut-être
+71,P103,P103 - Téléphones Oncle,1,100.0,Clients similaires + Contenu,Oui
+71,P138,P138 - Téléphones Type,2,100.0,Clients similaires + Contenu,Oui
+71,P136,P136 - Casques Noir,3,53.3,Clients similaires + Contenu,Oui
+71,P011,P011 - Sacs Fatigue,4,50.0,Clients similaires,Oui
+71,P075,P075 - Sacs Président,5,50.0,Clients similaires,Oui
+72,P189,P189 - Sacs Grand,1,50.0,Contenu,Oui
+72,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+72,P030,P030 - Sacs Sec,3,47.7,Contenu,Peut-être
+72,P016,P016 - Sacs Fleur,4,47.7,Contenu,Peut-être
+72,P080,P080 - Sacs Chercher,5,46.3,Contenu,Peut-être
+73,P134,P134 - Décoration Rouler,1,87.6,Clients similaires + Contenu,Oui
+73,P096,P096 - Décoration Endroit,2,86.6,Clients similaires + Contenu,Oui
+73,P193,P193 - Vaisselle Perte,3,81.3,Clients similaires + Contenu,Oui
+73,P008,P008 - Jouets Vin,4,50.0,Clients similaires,Oui
+73,P092,P092 - Vaisselle Monter,5,50.0,Contenu,Oui
+74,P134,P134 - Décoration Rouler,1,61.3,Clients similaires + Contenu,Oui
+74,P193,P193 - Vaisselle Perte,2,51.0,Clients similaires + Contenu,Oui
+74,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+74,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+74,P192,P192 - Décoration Mort,5,41.3,Contenu,Peut-être
+76,P081,P081 - Montres Jeune,1,50.0,Clients similaires,Oui
+76,P181,P181 - Meubles Âge,2,50.0,Contenu,Oui
+76,P067,P067 - Meubles Billet,3,48.6,Contenu,Peut-être
+76,P161,P161 - Meubles Plutôt,4,48.4,Contenu,Peut-être
+76,P047,P047 - Meubles Saison,5,47.4,Contenu,Peut-être
+77,P098,P098 - Vaisselle Importer,1,89.4,Clients similaires + Contenu,Oui
+77,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+77,P070,P070 - PC Respecter,3,48.6,Contenu,Peut-être
+77,P090,P090 - PC Guère,4,48.6,Contenu,Peut-être
+77,P073,P073 - PC Heure,5,48.6,Contenu,Peut-être
+78,P026,P026 - Lunettes Rappeler,1,96.5,Clients similaires + Contenu,Oui
+78,P107,P107 - Lunettes Glace,2,96.5,Clients similaires + Contenu,Oui
+78,P062,P062 - Lunettes Nord,3,76.3,Clients similaires + Contenu,Oui
+78,P024,P024 - Consoles Terrible,4,50.0,Clients similaires,Oui
+78,P066,P066 - Écrans Dans,5,50.0,Clients similaires,Oui
+79,P009,P009 - Meubles D'abord,1,63.6,Clients similaires + Contenu,Oui
+79,P003,P003 - Téléphones Reculer,2,62.5,Clients similaires + Contenu,Oui
+79,P136,P136 - Casques Noir,3,52.8,Clients similaires + Contenu,Oui
+79,P141,P141 - Téléphones Content,4,52.3,Clients similaires + Contenu,Oui
+79,P089,P089 - Téléphones Couvrir,5,50.0,Contenu,Oui
+80,P007,P007 - Sacs Salle,1,83.8,Clients similaires + Contenu,Oui
+80,P142,P142 - Sacs Facile,2,52.3,Clients similaires + Contenu,Oui
+80,P121,P121 - Lunettes Cher,3,50.0,Contenu,Oui
+80,P053,P053 - Jeux de société Note,4,50.0,Clients similaires,Oui
+80,P200,P200 - Jeux de société Vérité,5,50.0,Clients similaires,Oui
+81,P045,P045 - Décoration Part,1,89.5,Clients similaires + Contenu,Oui
+81,P180,P180 - Décoration Fruit,2,89.5,Clients similaires + Contenu,Oui
+81,P190,P190 - Écrans Échapper,3,66.6,Clients similaires + Contenu,Oui
+81,P066,P066 - Écrans Dans,4,65.3,Clients similaires + Contenu,Oui
+81,P088,P088 - Écrans Arracher,5,60.8,Clients similaires + Contenu,Oui
+82,P098,P098 - Vaisselle Importer,1,83.4,Clients similaires + Contenu,Oui
+82,P044,P044 - Claviers Témoin,2,50.0,Clients similaires,Oui
+82,P078,P078 - Jouets Que,3,50.0,Contenu,Oui
+82,P042,P042 - Téléphones Nord,4,50.0,Clients similaires,Oui
+82,P022,P022 - Écrans Appuyer,5,50.0,Clients similaires,Oui
+83,P193,P193 - Vaisselle Perte,1,50.0,Clients similaires,Oui
+83,P117,P117 - Écrans Court,2,50.0,Clients similaires + Contenu,Oui
+83,P039,P039 - Écrans Avoir,3,44.5,Contenu,Peut-être
+83,P066,P066 - Écrans Dans,4,44.5,Contenu,Peut-être
+83,P032,P032 - Écrans Un,5,44.5,Contenu,Peut-être
+84,P066,P066 - Écrans Dans,1,50.0,Contenu,Oui
+84,P032,P032 - Écrans Un,2,50.0,Contenu,Oui
+84,P039,P039 - Écrans Avoir,3,50.0,Contenu,Oui
+84,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+84,P189,P189 - Sacs Grand,5,41.2,Contenu,Peut-être
+86,P016,P016 - Sacs Fleur,1,50.0,Contenu,Oui
+86,P030,P030 - Sacs Sec,2,50.0,Contenu,Oui
+86,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+86,P064,P064 - Sacs Bas,4,48.6,Contenu,Peut-être
+86,P080,P080 - Sacs Chercher,5,48.6,Contenu,Peut-être
+87,P081,P081 - Montres Jeune,1,70.0,Clients similaires + Contenu,Oui
+87,P048,P048 - Montres Baisser,2,50.0,Contenu,Oui
+87,P061,P061 - Montres Mémoire,3,50.0,Contenu,Oui
+87,P129,P129 - Montres Envoyer,4,50.0,Contenu,Oui
+87,P112,P112 - Montres Observer,5,50.0,Contenu,Oui
+88,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+88,P056,P056 - Téléphones Côté,2,50.0,Contenu,Oui
+88,P103,P103 - Téléphones Oncle,3,50.0,Contenu,Oui
+88,P089,P089 - Téléphones Couvrir,4,50.0,Contenu,Oui
+88,P138,P138 - Téléphones Type,5,50.0,Contenu,Oui
+90,P067,P067 - Meubles Billet,1,50.0,Contenu,Oui
+90,P179,P179 - Lunettes Voler,2,50.0,Clients similaires,Oui
+90,P108,P108 - Meubles Immense,3,48.8,Contenu,Peut-être
+90,P047,P047 - Meubles Saison,4,48.8,Contenu,Peut-être
+90,P155,P155 - Meubles Sein,5,48.8,Contenu,Peut-être
+91,P167,P167 - Lunettes Fois,1,98.4,Clients similaires + Contenu,Oui
+91,P100,P100 - Sacs Inquiéter,2,65.1,Clients similaires + Contenu,Oui
+91,P081,P081 - Montres Jeune,3,53.5,Clients similaires + Contenu,Oui
+91,P060,P060 - Téléphones Mode,4,50.0,Clients similaires,Oui
+91,P067,P067 - Meubles Billet,5,50.0,Clients similaires,Oui
+92,P042,P042 - Téléphones Nord,1,63.9,Clients similaires + Contenu,Oui
+92,P001,P001 - Téléphones Supporter,2,50.0,Contenu,Oui
+92,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+92,P142,P142 - Sacs Facile,4,41.8,Clients similaires + Contenu,Peut-être
+92,P046,P046 - Téléphones Inutile,5,39.0,Contenu,Peut-être
+93,P193,P193 - Vaisselle Perte,1,50.0,Clients similaires,Oui
+93,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+93,P016,P016 - Sacs Fleur,3,47.7,Contenu,Peut-être
+93,P030,P030 - Sacs Sec,4,47.7,Contenu,Peut-être
+93,P050,P050 - Sacs Rapport,5,46.3,Contenu,Peut-être
+94,P168,P168 - Téléphones Profondément,1,50.2,Clients similaires + Contenu,Oui
+94,P123,P123 - Tablettes Étranger,2,50.0,Contenu,Oui
+94,P128,P128 - Tablettes Poésie,3,50.0,Contenu,Oui
+94,P093,P093 - Tablettes Angoisse,4,50.0,Contenu,Oui
+94,P182,P182 - Tablettes Oui,5,50.0,Contenu,Oui
+95,P002,P002 - Casques Été,1,70.0,Clients similaires + Contenu,Oui
+95,P036,P036 - Casques Supérieur,2,50.0,Contenu,Oui
+95,P031,P031 - Casques Permettre,3,50.0,Contenu,Oui
+95,P057,P057 - Casques Peau,4,50.0,Contenu,Oui
+95,P193,P193 - Vaisselle Perte,5,50.0,Clients similaires,Oui
+97,P139,P139 - Casques Père,1,70.0,Clients similaires + Contenu,Oui
+97,P057,P057 - Casques Peau,2,50.0,Contenu,Oui
+97,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+97,P036,P036 - Casques Supérieur,4,50.0,Contenu,Oui
+97,P002,P002 - Casques Été,5,50.0,Contenu,Oui
+98,P074,P074 - PC Résistance,1,86.3,Clients similaires + Contenu,Oui
+98,P032,P032 - Écrans Un,2,70.0,Clients similaires + Contenu,Oui
+98,P033,P033 - Jeux de société Sur,3,53.7,Clients similaires + Contenu,Oui
+98,P039,P039 - Écrans Avoir,4,50.0,Contenu,Oui
+98,P042,P042 - Téléphones Nord,5,50.0,Clients similaires,Oui
+99,P073,P073 - PC Heure,1,50.0,Contenu,Oui
+99,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+99,P074,P074 - PC Résistance,3,50.0,Contenu,Oui
+99,P070,P070 - PC Respecter,4,50.0,Contenu,Oui
+99,P090,P090 - PC Guère,5,50.0,Contenu,Oui
+101,P081,P081 - Montres Jeune,1,50.0,Contenu,Oui
+101,P034,P034 - Montres Oiseau,2,50.0,Contenu,Oui
+101,P086,P086 - Montres Relever,3,50.0,Contenu,Oui
+101,P174,P174 - Montres Feuille,4,50.0,Contenu,Oui
+101,P061,P061 - Montres Mémoire,5,50.0,Contenu,Oui
+102,P193,P193 - Vaisselle Perte,1,81.5,Clients similaires + Contenu,Oui
+102,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+102,P015,P015 - Vaisselle François,3,47.6,Contenu,Peut-être
+102,P087,P087 - Vaisselle Ci,4,47.6,Contenu,Peut-être
+102,P105,P105 - Vaisselle Proposer,5,47.6,Clients similaires + Contenu,Peut-être
+103,P193,P193 - Vaisselle Perte,1,50.0,Clients similaires,Oui
+103,P117,P117 - Écrans Court,2,50.0,Clients similaires + Contenu,Oui
+103,P039,P039 - Écrans Avoir,3,44.5,Contenu,Peut-être
+103,P066,P066 - Écrans Dans,4,44.5,Contenu,Peut-être
+103,P032,P032 - Écrans Un,5,44.5,Contenu,Peut-être
+104,P052,P052 - Claviers Cerveau,1,84.3,Clients similaires + Contenu,Oui
+104,P138,P138 - Téléphones Type,2,80.8,Clients similaires + Contenu,Oui
+104,P026,P026 - Lunettes Rappeler,3,50.0,Clients similaires,Oui
+104,P080,P080 - Sacs Chercher,4,50.0,Clients similaires,Oui
+104,P046,P046 - Téléphones Inutile,5,50.0,Contenu,Oui
+105,P066,P066 - Écrans Dans,1,100.0,Clients similaires + Contenu,Oui
+105,P098,P098 - Vaisselle Importer,2,83.5,Clients similaires + Contenu,Oui
+105,P132,P132 - Vaisselle Morceau,3,78.6,Clients similaires + Contenu,Oui
+105,P028,P028 - Écrans Conversation,4,72.8,Clients similaires + Contenu,Oui
+105,P039,P039 - Écrans Avoir,5,50.0,Contenu,Oui
+107,P115,P115 - Consoles Souvenir,1,70.0,Clients similaires + Contenu,Oui
+107,P010,P010 - Consoles Marchand,2,50.0,Contenu,Oui
+107,P113,P113 - Consoles Ouvrir,3,50.0,Contenu,Oui
+107,P084,P084 - Consoles Accent,4,50.0,Contenu,Oui
+107,P193,P193 - Vaisselle Perte,5,50.0,Clients similaires,Oui
+108,P172,P172 - Vaisselle Phrase,1,53.5,Clients similaires + Contenu,Oui
+108,P121,P121 - Lunettes Cher,2,50.0,Contenu,Oui
+108,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+108,P167,P167 - Lunettes Fois,4,48.3,Contenu,Peut-être
+108,P135,P135 - Lunettes Plaindre,5,47.0,Contenu,Peut-être
+109,P188,P188 - Meubles Page,1,98.7,Clients similaires + Contenu,Oui
+109,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+109,P067,P067 - Meubles Billet,3,50.0,Contenu,Oui
+109,P153,P153 - Meubles Maître,4,48.7,Contenu,Peut-être
+109,P108,P108 - Meubles Immense,5,48.7,Contenu,Peut-être
+110,P003,P003 - Téléphones Reculer,1,62.5,Clients similaires + Contenu,Oui
+110,P136,P136 - Casques Noir,2,53.4,Clients similaires + Contenu,Oui
+110,P089,P089 - Téléphones Couvrir,3,50.0,Contenu,Oui
+110,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+110,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+111,P189,P189 - Sacs Grand,1,50.0,Contenu,Oui
+111,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+111,P016,P016 - Sacs Fleur,3,47.7,Contenu,Peut-être
+111,P030,P030 - Sacs Sec,4,47.7,Contenu,Peut-être
+111,P075,P075 - Sacs Président,5,46.3,Contenu,Peut-être
+112,P081,P081 - Montres Jeune,1,50.0,Clients similaires,Oui
+112,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+112,P094,P094 - Casques Étouffer,3,50.0,Contenu,Oui
+112,P051,P051 - Casques Étage,4,38.6,Contenu,Peut-être
+112,P037,P037 - Casques Quelque,5,38.4,Contenu,Peut-être
+113,P098,P098 - Vaisselle Importer,1,100.0,Clients similaires + Contenu,Oui
+113,P132,P132 - Vaisselle Morceau,2,93.4,Clients similaires + Contenu,Oui
+113,P175,P175 - Tablettes Comme,3,51.5,Clients similaires + Contenu,Oui
+113,P028,P028 - Écrans Conversation,4,51.1,Clients similaires + Contenu,Oui
+113,P192,P192 - Décoration Mort,5,50.1,Clients similaires + Contenu,Oui
+114,P081,P081 - Montres Jeune,1,53.2,Clients similaires + Contenu,Oui
+114,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+114,P121,P121 - Lunettes Cher,3,50.0,Contenu,Oui
+114,P167,P167 - Lunettes Fois,4,48.4,Contenu,Peut-être
+114,P062,P062 - Lunettes Nord,5,48.2,Clients similaires + Contenu,Peut-être
+115,P193,P193 - Vaisselle Perte,1,77.3,Clients similaires + Contenu,Oui
+115,P102,P102 - Tablettes Sec,2,50.0,Contenu,Oui
+115,P123,P123 - Tablettes Étranger,3,48.9,Contenu,Peut-être
+115,P093,P093 - Tablettes Angoisse,4,48.9,Clients similaires + Contenu,Peut-être
+115,P182,P182 - Tablettes Oui,5,48.9,Contenu,Peut-être
+116,P102,P102 - Tablettes Sec,1,50.0,Clients similaires + Contenu,Oui
+116,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+116,P128,P128 - Tablettes Poésie,3,49.0,Contenu,Peut-être
+116,P123,P123 - Tablettes Étranger,4,49.0,Contenu,Peut-être
+116,P182,P182 - Tablettes Oui,5,49.0,Contenu,Peut-être
+117,P193,P193 - Vaisselle Perte,1,80.0,Clients similaires + Contenu,Oui
+117,P151,P151 - Lunettes Décrire,2,66.9,Clients similaires + Contenu,Oui
+117,P098,P098 - Vaisselle Importer,3,58.4,Clients similaires + Contenu,Oui
+117,P172,P172 - Vaisselle Phrase,4,53.6,Clients similaires + Contenu,Oui
+117,P121,P121 - Lunettes Cher,5,50.0,Contenu,Oui
+118,P064,P064 - Sacs Bas,1,76.6,Clients similaires + Contenu,Oui
+118,P050,P050 - Sacs Rapport,2,76.6,Clients similaires + Contenu,Oui
+118,P004,P004 - Consoles Appeler,3,50.0,Clients similaires,Oui
+118,P051,P051 - Casques Étage,4,50.0,Clients similaires,Oui
+118,P033,P033 - Jeux de société Sur,5,50.0,Contenu,Oui
+119,P157,P157 - Décoration Blanc,1,90.8,Clients similaires + Contenu,Oui
+119,P155,P155 - Meubles Sein,2,50.4,Clients similaires + Contenu,Oui
+119,P001,P001 - Téléphones Supporter,3,50.0,Clients similaires,Oui
+119,P052,P052 - Claviers Cerveau,4,50.0,Clients similaires,Oui
+119,P104,P104 - Jouets Exemple,5,50.0,Clients similaires,Oui
+120,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+120,P056,P056 - Téléphones Côté,2,50.0,Contenu,Oui
+120,P089,P089 - Téléphones Couvrir,3,50.0,Contenu,Oui
+120,P103,P103 - Téléphones Oncle,4,50.0,Contenu,Oui
+120,P143,P143 - Téléphones Parvenir,5,50.0,Contenu,Oui
+121,P193,P193 - Vaisselle Perte,1,51.0,Clients similaires + Contenu,Oui
+121,P172,P172 - Vaisselle Phrase,2,50.0,Clients similaires + Contenu,Oui
+121,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+121,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+121,P134,P134 - Décoration Rouler,5,41.3,Contenu,Peut-être
+122,P020,P020 - Jouets Quitter,1,50.0,Clients similaires,Oui
+122,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+122,P133,P133 - Décoration Ne,3,50.0,Clients similaires + Contenu,Oui
+122,P134,P134 - Décoration Rouler,4,40.3,Contenu,Peut-être
+122,P157,P157 - Décoration Blanc,5,40.3,Contenu,Peut-être
+123,P134,P134 - Décoration Rouler,1,61.3,Clients similaires + Contenu,Oui
+123,P096,P096 - Décoration Endroit,2,60.3,Clients similaires + Contenu,Oui
+123,P193,P193 - Vaisselle Perte,3,51.0,Clients similaires + Contenu,Oui
+123,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+123,P133,P133 - Décoration Ne,5,50.0,Contenu,Oui
+124,P100,P100 - Sacs Inquiéter,1,50.0,Contenu,Oui
+124,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+124,P189,P189 - Sacs Grand,3,39.4,Contenu,Peut-être
+124,P030,P030 - Sacs Sec,4,37.6,Contenu,Peut-être
+124,P016,P016 - Sacs Fleur,5,37.6,Contenu,Peut-être
+125,P193,P193 - Vaisselle Perte,1,50.0,Clients similaires,Oui
+125,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+125,P016,P016 - Sacs Fleur,3,47.7,Contenu,Peut-être
+125,P064,P064 - Sacs Bas,4,46.3,Contenu,Peut-être
+125,P013,P013 - Sacs Fumée,5,46.3,Contenu,Peut-être
+127,P121,P121 - Lunettes Cher,1,50.0,Contenu,Oui
+127,P169,P169 - Claviers Politique,2,50.0,Clients similaires,Oui
+127,P182,P182 - Tablettes Oui,3,50.0,Clients similaires,Oui
+127,P192,P192 - Décoration Mort,4,50.0,Clients similaires,Oui
+127,P167,P167 - Lunettes Fois,5,46.4,Contenu,Peut-être
+128,P102,P102 - Tablettes Sec,1,50.0,Contenu,Oui
+128,P179,P179 - Lunettes Voler,2,50.0,Clients similaires,Oui
+128,P093,P093 - Tablettes Angoisse,3,49.0,Contenu,Peut-être
+128,P128,P128 - Tablettes Poésie,4,49.0,Contenu,Peut-être
+128,P182,P182 - Tablettes Oui,5,49.0,Contenu,Peut-être
+129,P026,P026 - Lunettes Rappeler,1,51.3,Clients similaires + Contenu,Oui
+129,P164,P164 - Sacs Retourner,2,50.0,Contenu,Oui
+129,P025,P025 - Sacs Patron,3,49.1,Contenu,Peut-être
+129,P189,P189 - Sacs Grand,4,47.5,Contenu,Peut-être
+129,P016,P016 - Sacs Fleur,5,45.1,Contenu,Peut-être
+130,P137,P137 - PC Poids,1,52.5,Clients similaires + Contenu,Oui
+130,P059,P059 - Jeux de société Monter,2,50.0,Clients similaires,Oui
+130,P039,P039 - Écrans Avoir,3,50.0,Contenu,Oui
+130,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+130,P077,P077 - Écrans Réclamer,5,38.5,Contenu,Peut-être
+131,P008,P008 - Jouets Vin,1,96.5,Clients similaires + Contenu,Oui
+131,P134,P134 - Décoration Rouler,2,88.2,Clients similaires + Contenu,Oui
+131,P096,P096 - Décoration Endroit,3,86.8,Clients similaires + Contenu,Oui
+131,P167,P167 - Lunettes Fois,4,85.5,Clients similaires + Contenu,Oui
+131,P026,P026 - Lunettes Rappeler,5,84.1,Clients similaires + Contenu,Oui
+132,P092,P092 - Vaisselle Monter,1,50.0,Contenu,Oui
+132,P058,P058 - Téléphones Autorité,2,50.0,Clients similaires,Oui
+132,P193,P193 - Vaisselle Perte,3,48.8,Clients similaires + Contenu,Peut-être
+132,P023,P023 - Vaisselle Besoin,4,47.7,Contenu,Peut-être
+132,P017,P017 - Vaisselle Déclarer,5,47.7,Contenu,Peut-être
+133,P193,P193 - Vaisselle Perte,1,83.7,Clients similaires + Contenu,Oui
+133,P098,P098 - Vaisselle Importer,2,62.0,Clients similaires + Contenu,Oui
+133,P172,P172 - Vaisselle Phrase,3,57.3,Clients similaires + Contenu,Oui
+133,P009,P009 - Meubles D'abord,4,51.4,Clients similaires + Contenu,Oui
+133,P041,P041 - Vaisselle Dégager,5,50.0,Contenu,Oui
+136,P048,P048 - Montres Baisser,1,50.0,Contenu,Oui
+136,P034,P034 - Montres Oiseau,2,50.0,Contenu,Oui
+136,P081,P081 - Montres Jeune,3,50.0,Clients similaires + Contenu,Oui
+136,P086,P086 - Montres Relever,4,50.0,Contenu,Oui
+136,P061,P061 - Montres Mémoire,5,50.0,Contenu,Oui
+137,P046,P046 - Téléphones Inutile,1,78.0,Clients similaires + Contenu,Oui
+137,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+137,P074,P074 - PC Résistance,3,50.0,Clients similaires,Oui
+137,P079,P079 - Jeux de société Tourner,4,44.6,Contenu,Peut-être
+137,P160,P160 - Jeux de société Temps,5,44.6,Contenu,Peut-être
+138,P078,P078 - Jouets Que,1,50.0,Contenu,Oui
+138,P081,P081 - Montres Jeune,2,50.0,Clients similaires,Oui
+138,P067,P067 - Meubles Billet,3,41.7,Contenu,Peut-être
+138,P047,P047 - Meubles Saison,4,40.7,Contenu,Peut-être
+138,P153,P153 - Meubles Maître,5,40.7,Contenu,Peut-être
+139,P017,P017 - Vaisselle Déclarer,1,50.0,Clients similaires,Oui
+139,P069,P069 - Jouets Calmer,2,50.0,Clients similaires,Oui
+139,P053,P053 - Jeux de société Note,3,50.0,Clients similaires,Oui
+139,P041,P041 - Vaisselle Dégager,4,50.0,Clients similaires,Oui
+139,P061,P061 - Montres Mémoire,5,50.0,Clients similaires,Oui
+140,P102,P102 - Tablettes Sec,1,100.0,Clients similaires + Contenu,Oui
+140,P128,P128 - Tablettes Poésie,2,98.7,Clients similaires + Contenu,Oui
+140,P033,P033 - Jeux de société Sur,3,97.8,Clients similaires + Contenu,Oui
+140,P132,P132 - Vaisselle Morceau,4,90.6,Clients similaires + Contenu,Oui
+140,P172,P172 - Vaisselle Phrase,5,79.5,Clients similaires + Contenu,Oui
+141,P001,P001 - Téléphones Supporter,1,50.0,Clients similaires,Oui
+141,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+141,P026,P026 - Lunettes Rappeler,3,50.0,Clients similaires,Oui
+141,P064,P064 - Sacs Bas,4,50.0,Clients similaires,Oui
+141,P057,P057 - Casques Peau,5,50.0,Clients similaires,Oui
+143,P072,P072 - Écrans Mien,1,85.8,Clients similaires + Contenu,Oui
+143,P117,P117 - Écrans Court,2,50.0,Contenu,Oui
+143,P025,P025 - Sacs Patron,3,39.9,Clients similaires + Contenu,Peut-être
+143,P189,P189 - Sacs Grand,4,39.1,Contenu,Peut-être
+143,P032,P032 - Écrans Un,5,32.7,Contenu,Peut-être
+146,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+146,P056,P056 - Téléphones Côté,2,50.0,Contenu,Oui
+146,P103,P103 - Téléphones Oncle,3,50.0,Contenu,Oui
+146,P089,P089 - Téléphones Couvrir,4,50.0,Contenu,Oui
+146,P138,P138 - Téléphones Type,5,50.0,Contenu,Oui
+147,P167,P167 - Lunettes Fois,1,50.0,Clients similaires,Oui
+147,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+147,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+147,P157,P157 - Décoration Blanc,4,40.7,Contenu,Peut-être
+147,P192,P192 - Décoration Mort,5,40.7,Contenu,Peut-être
+148,P171,P171 - Décoration Mon,1,100.0,Clients similaires + Contenu,Oui
+148,P134,P134 - Décoration Rouler,2,90.7,Clients similaires + Contenu,Oui
+148,P039,P039 - Écrans Avoir,3,69.9,Clients similaires + Contenu,Oui
+148,P187,P187 - Écrans Nécessaire,4,64.7,Clients similaires + Contenu,Oui
+148,P117,P117 - Écrans Court,5,61.1,Clients similaires + Contenu,Oui
+151,P026,P026 - Lunettes Rappeler,1,50.0,Clients similaires,Oui
+151,P079,P079 - Jeux de société Tourner,2,50.0,Contenu,Oui
+151,P033,P033 - Jeux de société Sur,3,48.0,Contenu,Peut-être
+151,P160,P160 - Jeux de société Temps,4,41.9,Contenu,Peut-être
+151,P053,P053 - Jeux de société Note,5,41.1,Contenu,Peut-être
+152,P002,P002 - Casques Été,1,50.0,Contenu,Oui
+152,P031,P031 - Casques Permettre,2,50.0,Contenu,Oui
+152,P036,P036 - Casques Supérieur,3,50.0,Contenu,Oui
+152,P037,P037 - Casques Quelque,4,50.0,Contenu,Oui
+152,P199,P199 - Casques Franchir,5,50.0,Contenu,Oui
+153,P046,P046 - Téléphones Inutile,1,50.0,Contenu,Oui
+153,P059,P059 - Jeux de société Monter,2,50.0,Clients similaires,Oui
+153,P060,P060 - Téléphones Mode,3,36.6,Contenu,Peut-être
+153,P058,P058 - Téléphones Autorité,4,27.7,Contenu,Peut-être
+153,P001,P001 - Téléphones Supporter,5,26.6,Contenu,Peut-être
+154,P070,P070 - PC Respecter,1,50.0,Contenu,Oui
+154,P073,P073 - PC Heure,2,50.0,Contenu,Oui
+154,P074,P074 - PC Résistance,3,50.0,Contenu,Oui
+154,P043,P043 - PC Drame,4,50.0,Contenu,Oui
+154,P145,P145 - PC Peser,5,50.0,Contenu,Oui
+155,P120,P120 - Casques Ministre,1,70.0,Clients similaires + Contenu,Oui
+155,P138,P138 - Téléphones Type,2,53.6,Clients similaires + Contenu,Oui
+155,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+155,P036,P036 - Casques Supérieur,4,50.0,Contenu,Oui
+155,P002,P002 - Casques Été,5,50.0,Contenu,Oui
+156,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+156,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+156,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+156,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+156,P170,P170 - PC Pareil,5,50.0,Clients similaires,Oui
+157,P041,P041 - Vaisselle Dégager,1,50.4,Clients similaires + Contenu,Oui
+157,P177,P177 - Vaisselle Fixe,2,50.4,Clients similaires + Contenu,Oui
+157,P196,P196 - Vaisselle Douceur,3,50.4,Clients similaires + Contenu,Oui
+157,P063,P063 - Casques Gauche,4,50.0,Clients similaires,Oui
+157,P068,P068 - Sacs Commander,5,50.0,Clients similaires + Contenu,Oui
+159,P022,P022 - Écrans Appuyer,1,50.2,Clients similaires + Contenu,Oui
+159,P007,P007 - Sacs Salle,2,50.0,Clients similaires,Oui
+159,P003,P003 - Téléphones Reculer,3,50.0,Clients similaires,Oui
+159,P017,P017 - Vaisselle Déclarer,4,50.0,Clients similaires,Oui
+159,P011,P011 - Sacs Fatigue,5,50.0,Clients similaires,Oui
+167,P084,P084 - Consoles Accent,1,50.0,Clients similaires,Oui
+167,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+167,P032,P032 - Écrans Un,3,50.0,Contenu,Oui
+167,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+167,P121,P121 - Lunettes Cher,5,42.3,Contenu,Peut-être
+169,P169,P169 - Claviers Politique,1,91.0,Clients similaires + Contenu,Oui
+169,P110,P110 - Claviers Trouver,2,90.0,Clients similaires + Contenu,Oui
+169,P066,P066 - Écrans Dans,3,54.5,Clients similaires + Contenu,Oui
+169,P137,P137 - PC Poids,4,53.1,Clients similaires + Contenu,Oui
+169,P085,P085 - Écrans Suite,5,50.9,Clients similaires + Contenu,Oui
+171,P172,P172 - Vaisselle Phrase,1,50.0,Clients similaires,Oui
+171,P121,P121 - Lunettes Cher,2,50.0,Contenu,Oui
+171,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+171,P167,P167 - Lunettes Fois,4,48.4,Contenu,Peut-être
+171,P027,P027 - Lunettes Obéir,5,47.1,Contenu,Peut-être
+172,P008,P008 - Jouets Vin,1,58.8,Clients similaires + Contenu,Oui
+172,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+172,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+172,P076,P076 - Jouets Billet,4,40.0,Contenu,Peut-être
+172,P035,P035 - Jouets Préférer,5,38.8,Contenu,Peut-être
+173,P098,P098 - Vaisselle Importer,1,100.0,Clients similaires + Contenu,Oui
+173,P132,P132 - Vaisselle Morceau,2,93.4,Clients similaires + Contenu,Oui
+173,P175,P175 - Tablettes Comme,3,51.5,Clients similaires + Contenu,Oui
+173,P028,P028 - Écrans Conversation,4,51.1,Clients similaires + Contenu,Oui
+173,P192,P192 - Décoration Mort,5,50.1,Clients similaires + Contenu,Oui
+174,P171,P171 - Décoration Mon,1,50.0,Contenu,Oui
+174,P172,P172 - Vaisselle Phrase,2,50.0,Clients similaires,Oui
+174,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+174,P004,P004 - Consoles Appeler,4,41.5,Contenu,Peut-être
+174,P115,P115 - Consoles Souvenir,5,41.5,Contenu,Peut-être
+175,P025,P025 - Sacs Patron,1,81.3,Clients similaires + Contenu,Oui
+175,P100,P100 - Sacs Inquiéter,2,76.9,Clients similaires + Contenu,Oui
+175,P190,P190 - Écrans Échapper,3,72.9,Clients similaires + Contenu,Oui
+175,P046,P046 - Téléphones Inutile,4,61.7,Clients similaires + Contenu,Oui
+175,P122,P122 - Lunettes Vieux,5,50.7,Clients similaires + Contenu,Oui
+177,P126,P126 - Sacs D'autres,1,96.3,Clients similaires + Contenu,Oui
+177,P194,P194 - Lunettes Français,2,53.9,Clients similaires + Contenu,Oui
+177,P048,P048 - Montres Baisser,3,53.5,Clients similaires + Contenu,Oui
+177,P081,P081 - Montres Jeune,4,53.5,Clients similaires + Contenu,Oui
+177,P067,P067 - Meubles Billet,5,50.0,Clients similaires,Oui
+178,P009,P009 - Meubles D'abord,1,100.0,Clients similaires + Contenu,Oui
+178,P106,P106 - Meubles Inconnu,2,47.9,Contenu,Peut-être
+178,P031,P031 - Casques Permettre,3,47.6,Contenu,Peut-être
+178,P037,P037 - Casques Quelque,4,47.6,Contenu,Peut-être
+178,P057,P057 - Casques Peau,5,47.6,Contenu,Peut-être
+180,P054,P054 - Sacs Trésor,1,96.1,Clients similaires + Contenu,Oui
+180,P161,P161 - Meubles Plutôt,2,74.3,Clients similaires + Contenu,Oui
+180,P155,P155 - Meubles Sein,3,72.2,Clients similaires + Contenu,Oui
+180,P092,P092 - Vaisselle Monter,4,58.8,Clients similaires + Contenu,Oui
+180,P167,P167 - Lunettes Fois,5,50.6,Clients similaires + Contenu,Oui
+181,P067,P067 - Meubles Billet,1,50.0,Contenu,Oui
+181,P120,P120 - Casques Ministre,2,50.0,Clients similaires,Oui
+181,P108,P108 - Meubles Immense,3,48.8,Contenu,Peut-être
+181,P155,P155 - Meubles Sein,4,48.8,Clients similaires + Contenu,Peut-être
+181,P153,P153 - Meubles Maître,5,48.8,Contenu,Peut-être
+185,P106,P106 - Meubles Inconnu,1,50.0,Clients similaires,Oui
+185,P121,P121 - Lunettes Cher,2,50.0,Contenu,Oui
+185,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+185,P167,P167 - Lunettes Fois,4,48.4,Contenu,Peut-être
+185,P027,P027 - Lunettes Obéir,5,47.1,Contenu,Peut-être
+186,P102,P102 - Tablettes Sec,1,52.9,Clients similaires + Contenu,Oui
+186,P003,P003 - Téléphones Reculer,2,50.0,Contenu,Oui
+186,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+186,P056,P056 - Téléphones Côté,4,50.0,Contenu,Oui
+186,P114,P114 - Téléphones Toit,5,50.0,Contenu,Oui
+187,P081,P081 - Montres Jeune,1,50.0,Clients similaires,Oui
+187,P181,P181 - Meubles Âge,2,50.0,Contenu,Oui
+187,P067,P067 - Meubles Billet,3,48.6,Contenu,Peut-être
+187,P161,P161 - Meubles Plutôt,4,48.4,Contenu,Peut-être
+187,P047,P047 - Meubles Saison,5,47.4,Contenu,Peut-être
+188,P169,P169 - Claviers Politique,1,61.0,Clients similaires + Contenu,Oui
+188,P183,P183 - Claviers Événement,2,60.0,Clients similaires + Contenu,Oui
+188,P019,P019 - Claviers Te,3,50.0,Contenu,Oui
+188,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+188,P040,P040 - Claviers Blanc,5,41.0,Contenu,Peut-être
+189,P100,P100 - Sacs Inquiéter,1,50.0,Contenu,Oui
+189,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+189,P189,P189 - Sacs Grand,3,39.4,Contenu,Peut-être
+189,P030,P030 - Sacs Sec,4,37.6,Contenu,Peut-être
+189,P016,P016 - Sacs Fleur,5,37.6,Contenu,Peut-être
+191,P026,P026 - Lunettes Rappeler,1,50.0,Clients similaires + Contenu,Oui
+191,P027,P027 - Lunettes Obéir,2,50.0,Contenu,Oui
+191,P185,P185 - Lunettes Soumettre,3,50.0,Contenu,Oui
+191,P135,P135 - Lunettes Plaindre,4,50.0,Contenu,Oui
+191,P134,P134 - Décoration Rouler,5,50.0,Clients similaires,Oui
+194,P048,P048 - Montres Baisser,1,50.0,Contenu,Oui
+194,P034,P034 - Montres Oiseau,2,50.0,Contenu,Oui
+194,P081,P081 - Montres Jeune,3,50.0,Clients similaires + Contenu,Oui
+194,P086,P086 - Montres Relever,4,50.0,Contenu,Oui
+194,P061,P061 - Montres Mémoire,5,50.0,Contenu,Oui
+195,P093,P093 - Tablettes Angoisse,1,62.5,Clients similaires + Contenu,Oui
+195,P168,P168 - Téléphones Profondément,2,53.0,Clients similaires + Contenu,Oui
+195,P123,P123 - Tablettes Étranger,3,50.0,Contenu,Oui
+195,P128,P128 - Tablettes Poésie,4,50.0,Contenu,Oui
+195,P182,P182 - Tablettes Oui,5,50.0,Contenu,Oui
+196,P171,P171 - Décoration Mon,1,50.0,Contenu,Oui
+196,P167,P167 - Lunettes Fois,2,50.0,Clients similaires,Oui
+196,P133,P133 - Décoration Ne,3,50.0,Clients similaires + Contenu,Oui
+196,P078,P078 - Jouets Que,4,47.3,Contenu,Peut-être
+196,P157,P157 - Décoration Blanc,5,40.7,Contenu,Peut-être
+198,P123,P123 - Tablettes Étranger,1,96.1,Clients similaires + Contenu,Oui
+198,P020,P020 - Jouets Quitter,2,85.7,Clients similaires + Contenu,Oui
+198,P114,P114 - Téléphones Toit,3,66.0,Clients similaires + Contenu,Oui
+198,P108,P108 - Meubles Immense,4,64.3,Clients similaires + Contenu,Oui
+198,P078,P078 - Jouets Que,5,50.0,Contenu,Oui
+199,P024,P024 - Consoles Terrible,1,74.7,Clients similaires + Contenu,Oui
+199,P032,P032 - Écrans Un,2,51.2,Clients similaires + Contenu,Oui
+199,P001,P001 - Téléphones Supporter,3,50.0,Clients similaires,Oui
+199,P020,P020 - Jouets Quitter,4,50.0,Clients similaires + Contenu,Oui
+199,P026,P026 - Lunettes Rappeler,5,50.0,Clients similaires,Oui
+200,P001,P001 - Téléphones Supporter,1,51.4,Clients similaires + Contenu,Oui
+200,P002,P002 - Casques Été,2,50.0,Contenu,Oui
+200,P031,P031 - Casques Permettre,3,50.0,Contenu,Oui
+200,P057,P057 - Casques Peau,4,50.0,Contenu,Oui
+200,P037,P037 - Casques Quelque,5,50.0,Contenu,Oui
+201,P193,P193 - Vaisselle Perte,1,82.2,Clients similaires + Contenu,Oui
+201,P098,P098 - Vaisselle Importer,2,60.1,Clients similaires + Contenu,Oui
+201,P172,P172 - Vaisselle Phrase,3,55.6,Clients similaires + Contenu,Oui
+201,P085,P085 - Écrans Suite,4,50.0,Clients similaires,Oui
+201,P092,P092 - Vaisselle Monter,5,50.0,Contenu,Oui
+204,P047,P047 - Meubles Saison,1,98.8,Clients similaires + Contenu,Oui
+204,P177,P177 - Vaisselle Fixe,2,54.0,Clients similaires + Contenu,Oui
+204,P193,P193 - Vaisselle Perte,3,51.1,Clients similaires + Contenu,Oui
+204,P098,P098 - Vaisselle Importer,4,51.0,Clients similaires + Contenu,Oui
+204,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+205,P098,P098 - Vaisselle Importer,1,100.0,Clients similaires + Contenu,Oui
+205,P132,P132 - Vaisselle Morceau,2,93.4,Clients similaires + Contenu,Oui
+205,P175,P175 - Tablettes Comme,3,51.5,Clients similaires + Contenu,Oui
+205,P028,P028 - Écrans Conversation,4,51.1,Clients similaires + Contenu,Oui
+205,P192,P192 - Décoration Mort,5,50.1,Clients similaires + Contenu,Oui
+207,P004,P004 - Consoles Appeler,1,50.0,Clients similaires,Oui
+207,P019,P019 - Claviers Te,2,50.0,Contenu,Oui
+207,P018,P018 - Écrans Travail,3,50.0,Clients similaires,Oui
+207,P055,P055 - Meubles Chien,4,50.0,Clients similaires,Oui
+207,P034,P034 - Montres Oiseau,5,50.0,Clients similaires,Oui
+208,P102,P102 - Tablettes Sec,1,50.1,Clients similaires + Contenu,Oui
+208,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+208,P056,P056 - Téléphones Côté,3,47.9,Contenu,Peut-être
+208,P089,P089 - Téléphones Couvrir,4,47.9,Contenu,Peut-être
+208,P103,P103 - Téléphones Oncle,5,47.9,Contenu,Peut-être
+209,P089,P089 - Téléphones Couvrir,1,63.2,Clients similaires + Contenu,Oui
+209,P093,P093 - Tablettes Angoisse,2,50.0,Contenu,Oui
+209,P097,P097 - Jouets Énergie,3,50.0,Clients similaires,Oui
+209,P080,P080 - Sacs Chercher,4,50.0,Clients similaires,Oui
+209,P182,P182 - Tablettes Oui,5,50.0,Contenu,Oui
+210,P133,P133 - Décoration Ne,1,96.6,Clients similaires + Contenu,Oui
+210,P134,P134 - Décoration Rouler,2,80.4,Clients similaires + Contenu,Oui
+210,P041,P041 - Vaisselle Dégager,3,69.8,Clients similaires + Contenu,Oui
+210,P172,P172 - Vaisselle Phrase,4,65.0,Clients similaires + Contenu,Oui
+210,P061,P061 - Montres Mémoire,5,50.0,Clients similaires,Oui
+211,P008,P008 - Jouets Vin,1,87.3,Clients similaires + Contenu,Oui
+211,P098,P098 - Vaisselle Importer,2,80.8,Clients similaires + Contenu,Oui
+211,P104,P104 - Jouets Exemple,3,73.9,Clients similaires + Contenu,Oui
+211,P078,P078 - Jouets Que,4,50.0,Contenu,Oui
+211,P050,P050 - Sacs Rapport,5,50.0,Clients similaires,Oui
+212,P154,P154 - PC Briller,1,70.0,Clients similaires + Contenu,Oui
+212,P073,P073 - PC Heure,2,50.0,Contenu,Oui
+212,P074,P074 - PC Résistance,3,50.0,Contenu,Oui
+212,P101,P101 - PC Roman,4,50.0,Contenu,Oui
+212,P145,P145 - PC Peser,5,50.0,Contenu,Oui
+214,P011,P011 - Sacs Fatigue,1,51.2,Clients similaires + Contenu,Oui
+214,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+214,P017,P017 - Vaisselle Déclarer,3,47.6,Contenu,Peut-être
+214,P023,P023 - Vaisselle Besoin,4,47.6,Contenu,Peut-être
+214,P087,P087 - Vaisselle Ci,5,47.6,Contenu,Peut-être
+215,P167,P167 - Lunettes Fois,1,69.5,Clients similaires + Contenu,Oui
+215,P004,P004 - Consoles Appeler,2,50.0,Contenu,Oui
+215,P113,P113 - Consoles Ouvrir,3,50.0,Contenu,Oui
+215,P116,P116 - Consoles Trente,4,50.0,Contenu,Oui
+215,P115,P115 - Consoles Souvenir,5,50.0,Contenu,Oui
+216,P089,P089 - Téléphones Couvrir,1,77.8,Clients similaires + Contenu,Oui
+216,P058,P058 - Téléphones Autorité,2,70.7,Clients similaires + Contenu,Oui
+216,P149,P149 - PC Empêcher,3,64.3,Clients similaires + Contenu,Oui
+216,P092,P092 - Vaisselle Monter,4,50.0,Contenu,Oui
+216,P138,P138 - Téléphones Type,5,47.8,Contenu,Peut-être
+217,P123,P123 - Tablettes Étranger,1,89.2,Clients similaires + Contenu,Oui
+217,P003,P003 - Téléphones Reculer,2,50.1,Clients similaires + Contenu,Oui
+217,P114,P114 - Téléphones Toit,3,50.1,Clients similaires + Contenu,Oui
+217,P168,P168 - Téléphones Profondément,4,50.1,Clients similaires + Contenu,Oui
+217,P179,P179 - Lunettes Voler,5,50.0,Clients similaires,Oui
+220,P053,P053 - Jeux de société Note,1,93.3,Clients similaires + Contenu,Oui
+220,P186,P186 - Décoration Grâce,2,55.0,Clients similaires + Contenu,Oui
+220,P124,P124 - Décoration Traîner,3,55.0,Clients similaires + Contenu,Oui
+220,P180,P180 - Décoration Fruit,4,55.0,Clients similaires + Contenu,Oui
+220,P166,P166 - Jouets Effet,5,51.4,Clients similaires + Contenu,Oui
+221,P134,P134 - Décoration Rouler,1,61.3,Clients similaires + Contenu,Oui
+221,P193,P193 - Vaisselle Perte,2,51.0,Clients similaires + Contenu,Oui
+221,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+221,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+221,P192,P192 - Décoration Mort,5,41.3,Contenu,Peut-être
+222,P169,P169 - Claviers Politique,1,70.0,Clients similaires + Contenu,Oui
+222,P183,P183 - Claviers Événement,2,68.7,Clients similaires + Contenu,Oui
+222,P040,P040 - Claviers Blanc,3,50.0,Contenu,Oui
+222,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+222,P044,P044 - Claviers Témoin,5,48.7,Contenu,Peut-être
+224,P048,P048 - Montres Baisser,1,50.0,Contenu,Oui
+224,P034,P034 - Montres Oiseau,2,50.0,Contenu,Oui
+224,P086,P086 - Montres Relever,3,50.0,Contenu,Oui
+224,P061,P061 - Montres Mémoire,4,50.0,Contenu,Oui
+224,P129,P129 - Montres Envoyer,5,50.0,Contenu,Oui
+225,P034,P034 - Montres Oiseau,1,50.0,Contenu,Oui
+225,P048,P048 - Montres Baisser,2,50.0,Contenu,Oui
+225,P061,P061 - Montres Mémoire,3,50.0,Contenu,Oui
+225,P118,P118 - Claviers Sien,4,50.0,Clients similaires,Oui
+225,P086,P086 - Montres Relever,5,50.0,Contenu,Oui
+226,P002,P002 - Casques Été,1,50.0,Contenu,Oui
+226,P031,P031 - Casques Permettre,2,50.0,Contenu,Oui
+226,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+226,P057,P057 - Casques Peau,4,50.0,Contenu,Oui
+226,P199,P199 - Casques Franchir,5,50.0,Contenu,Oui
+227,P011,P011 - Sacs Fatigue,1,58.2,Clients similaires + Contenu,Oui
+227,P142,P142 - Sacs Facile,2,50.0,Contenu,Oui
+227,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+227,P189,P189 - Sacs Grand,4,45.0,Contenu,Peut-être
+227,P030,P030 - Sacs Sec,5,42.9,Contenu,Peut-être
+230,P169,P169 - Claviers Politique,1,56.3,Clients similaires + Contenu,Oui
+230,P111,P111 - Claviers Regard,2,55.2,Clients similaires + Contenu,Oui
+230,P183,P183 - Claviers Événement,3,55.2,Clients similaires + Contenu,Oui
+230,P160,P160 - Jeux de société Temps,4,50.0,Contenu,Oui
+230,P079,P079 - Jeux de société Tourner,5,50.0,Contenu,Oui
+231,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+231,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+231,P064,P064 - Sacs Bas,3,50.0,Clients similaires,Oui
+231,P164,P164 - Sacs Retourner,4,50.0,Clients similaires,Oui
+231,P185,P185 - Lunettes Soumettre,5,50.0,Clients similaires,Oui
+232,P006,P006 - Écrans Visite,1,87.9,Clients similaires + Contenu,Oui
+232,P018,P018 - Écrans Travail,2,62.2,Clients similaires + Contenu,Oui
+232,P002,P002 - Casques Été,3,50.0,Clients similaires,Oui
+232,P004,P004 - Consoles Appeler,4,50.0,Clients similaires,Oui
+232,P032,P032 - Écrans Un,5,50.0,Contenu,Oui
+233,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+233,P056,P056 - Téléphones Côté,2,50.0,Contenu,Oui
+233,P138,P138 - Téléphones Type,3,50.0,Contenu,Oui
+233,P168,P168 - Téléphones Profondément,4,50.0,Contenu,Oui
+233,P197,P197 - Téléphones Enfin,5,50.0,Contenu,Oui
+235,P081,P081 - Montres Jeune,1,53.2,Clients similaires + Contenu,Oui
+235,P121,P121 - Lunettes Cher,2,50.0,Contenu,Oui
+235,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+235,P167,P167 - Lunettes Fois,4,48.4,Contenu,Peut-être
+235,P107,P107 - Lunettes Glace,5,47.1,Contenu,Peut-être
+236,P092,P092 - Vaisselle Monter,1,50.0,Contenu,Oui
+236,P058,P058 - Téléphones Autorité,2,50.0,Clients similaires,Oui
+236,P193,P193 - Vaisselle Perte,3,48.8,Clients similaires + Contenu,Peut-être
+236,P023,P023 - Vaisselle Besoin,4,47.7,Contenu,Peut-être
+236,P017,P017 - Vaisselle Déclarer,5,47.7,Contenu,Peut-être
+237,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+237,P050,P050 - Sacs Rapport,2,50.0,Clients similaires,Oui
+237,P095,P095 - Claviers Cheveu,3,50.0,Clients similaires,Oui
+237,P145,P145 - PC Peser,4,50.0,Clients similaires,Oui
+237,P198,P198 - Sacs Dehors,5,50.0,Clients similaires,Oui
+238,P166,P166 - Jouets Effet,1,83.9,Clients similaires + Contenu,Oui
+238,P004,P004 - Consoles Appeler,2,50.0,Contenu,Oui
+238,P010,P010 - Consoles Marchand,3,50.0,Contenu,Oui
+238,P032,P032 - Écrans Un,4,50.0,Clients similaires,Oui
+238,P049,P049 - PC Problème,5,50.0,Clients similaires,Oui
+239,P162,P162 - Téléphones Fer,1,58.9,Clients similaires + Contenu,Oui
+239,P059,P059 - Jeux de société Monter,2,53.4,Clients similaires + Contenu,Oui
+239,P141,P141 - Téléphones Content,3,50.0,Contenu,Oui
+239,P042,P042 - Téléphones Nord,4,36.6,Contenu,Peut-être
+239,P001,P001 - Téléphones Supporter,5,34.3,Contenu,Peut-être
+240,P002,P002 - Casques Été,1,70.0,Clients similaires + Contenu,Oui
+240,P137,P137 - PC Poids,2,68.2,Clients similaires + Contenu,Oui
+240,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+240,P031,P031 - Casques Permettre,4,50.0,Contenu,Oui
+240,P059,P059 - Jeux de société Monter,5,50.0,Clients similaires,Oui
+241,P008,P008 - Jouets Vin,1,59.0,Clients similaires + Contenu,Oui
+241,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+241,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+241,P146,P146 - Jouets Juste,4,44.1,Contenu,Peut-être
+241,P076,P076 - Jouets Billet,5,40.1,Contenu,Peut-être
+244,P074,P074 - PC Résistance,1,50.0,Contenu,Oui
+244,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+244,P070,P070 - PC Respecter,3,50.0,Contenu,Oui
+244,P073,P073 - PC Heure,4,50.0,Contenu,Oui
+244,P101,P101 - PC Roman,5,50.0,Contenu,Oui
+245,P057,P057 - Casques Peau,1,50.0,Clients similaires,Oui
+245,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+245,P141,P141 - Téléphones Content,3,50.0,Clients similaires,Oui
+245,P177,P177 - Vaisselle Fixe,4,50.0,Clients similaires,Oui
+245,P122,P122 - Lunettes Vieux,5,50.0,Clients similaires,Oui
+246,P098,P098 - Vaisselle Importer,1,100.0,Clients similaires + Contenu,Oui
+246,P022,P022 - Écrans Appuyer,2,50.0,Clients similaires,Oui
+246,P059,P059 - Jeux de société Monter,3,50.0,Clients similaires,Oui
+246,P097,P097 - Jouets Énergie,4,50.0,Clients similaires,Oui
+246,P025,P025 - Sacs Patron,5,50.0,Clients similaires,Oui
+247,P047,P047 - Meubles Saison,1,61.3,Clients similaires + Contenu,Oui
+247,P067,P067 - Meubles Billet,2,50.0,Contenu,Oui
+247,P170,P170 - PC Pareil,3,50.0,Clients similaires,Oui
+247,P108,P108 - Meubles Immense,4,48.8,Contenu,Peut-être
+247,P153,P153 - Meubles Maître,5,48.8,Contenu,Peut-être
+248,P081,P081 - Montres Jeune,1,70.0,Clients similaires + Contenu,Oui
+248,P034,P034 - Montres Oiseau,2,50.0,Contenu,Oui
+248,P061,P061 - Montres Mémoire,3,50.0,Contenu,Oui
+248,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+248,P129,P129 - Montres Envoyer,5,50.0,Contenu,Oui
+249,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+249,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+249,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+249,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+249,P022,P022 - Écrans Appuyer,5,38.9,Contenu,Peut-être
+250,P154,P154 - PC Briller,1,70.0,Clients similaires + Contenu,Oui
+250,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+250,P074,P074 - PC Résistance,3,50.0,Contenu,Oui
+250,P090,P090 - PC Guère,4,50.0,Contenu,Oui
+250,P070,P070 - PC Respecter,5,50.0,Contenu,Oui
+251,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+251,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+251,P160,P160 - Jeux de société Temps,3,44.9,Contenu,Peut-être
+251,P079,P079 - Jeux de société Tourner,4,44.9,Contenu,Peut-être
+251,P119,P119 - Jeux de société Riche,5,44.2,Contenu,Peut-être
+252,P161,P161 - Meubles Plutôt,1,65.2,Clients similaires + Contenu,Oui
+252,P155,P155 - Meubles Sein,2,64.8,Clients similaires + Contenu,Oui
+252,P017,P017 - Vaisselle Déclarer,3,50.0,Clients similaires,Oui
+252,P050,P050 - Sacs Rapport,4,50.0,Clients similaires,Oui
+252,P002,P002 - Casques Été,5,50.0,Clients similaires,Oui
+253,P154,P154 - PC Briller,1,100.0,Clients similaires + Contenu,Oui
+253,P170,P170 - PC Pareil,2,81.4,Clients similaires + Contenu,Oui
+253,P114,P114 - Téléphones Toit,3,63.8,Clients similaires + Contenu,Oui
+253,P082,P082 - Jouets Politique,4,59.3,Clients similaires + Contenu,Oui
+253,P001,P001 - Téléphones Supporter,5,58.9,Clients similaires + Contenu,Oui
+254,P011,P011 - Sacs Fatigue,1,51.2,Clients similaires + Contenu,Oui
+254,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+254,P017,P017 - Vaisselle Déclarer,3,47.6,Contenu,Peut-être
+254,P023,P023 - Vaisselle Besoin,4,47.6,Contenu,Peut-être
+254,P041,P041 - Vaisselle Dégager,5,47.6,Contenu,Peut-être
+255,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+255,P026,P026 - Lunettes Rappeler,2,50.0,Clients similaires,Oui
+255,P075,P075 - Sacs Président,3,50.0,Clients similaires,Oui
+255,P039,P039 - Écrans Avoir,4,50.0,Clients similaires,Oui
+255,P150,P150 - Décoration L'un,5,50.0,Clients similaires,Oui
+256,P088,P088 - Écrans Arracher,1,88.3,Clients similaires + Contenu,Oui
+256,P014,P014 - Jeux de société Voilà,2,50.0,Clients similaires,Oui
+256,P038,P038 - Sacs Allumer,3,50.0,Clients similaires,Oui
+256,P032,P032 - Écrans Un,4,50.0,Contenu,Oui
+256,P039,P039 - Écrans Avoir,5,50.0,Contenu,Oui
+257,P081,P081 - Montres Jeune,1,57.2,Clients similaires + Contenu,Oui
+257,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+257,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+257,P183,P183 - Claviers Événement,4,50.0,Clients similaires,Oui
+257,P079,P079 - Jeux de société Tourner,5,44.8,Contenu,Peut-être
+258,P070,P070 - PC Respecter,1,87.9,Clients similaires + Contenu,Oui
+258,P046,P046 - Téléphones Inutile,2,76.7,Clients similaires + Contenu,Oui
+258,P001,P001 - Téléphones Supporter,3,62.4,Clients similaires + Contenu,Oui
+258,P106,P106 - Meubles Inconnu,4,50.5,Clients similaires + Contenu,Oui
+258,P036,P036 - Casques Supérieur,5,50.0,Clients similaires,Oui
+259,P067,P067 - Meubles Billet,1,50.0,Contenu,Oui
+259,P179,P179 - Lunettes Voler,2,50.0,Clients similaires,Oui
+259,P108,P108 - Meubles Immense,3,48.8,Contenu,Peut-être
+259,P047,P047 - Meubles Saison,4,48.8,Contenu,Peut-être
+259,P155,P155 - Meubles Sein,5,48.8,Contenu,Peut-être
+260,P092,P092 - Vaisselle Monter,1,50.0,Contenu,Oui
+260,P081,P081 - Montres Jeune,2,50.0,Clients similaires,Oui
+260,P023,P023 - Vaisselle Besoin,3,47.7,Contenu,Peut-être
+260,P017,P017 - Vaisselle Déclarer,4,47.7,Contenu,Peut-être
+260,P015,P015 - Vaisselle François,5,47.7,Contenu,Peut-être
+261,P169,P169 - Claviers Politique,1,65.8,Clients similaires + Contenu,Oui
+261,P008,P008 - Jouets Vin,2,56.8,Clients similaires + Contenu,Oui
+261,P104,P104 - Jouets Exemple,3,51.1,Clients similaires + Contenu,Oui
+261,P098,P098 - Vaisselle Importer,4,50.0,Clients similaires,Oui
+261,P039,P039 - Écrans Avoir,5,50.0,Clients similaires,Oui
+262,P172,P172 - Vaisselle Phrase,1,100.0,Clients similaires + Contenu,Oui
+262,P139,P139 - Casques Père,2,83.0,Clients similaires + Contenu,Oui
+262,P161,P161 - Meubles Plutôt,3,58.8,Clients similaires + Contenu,Oui
+262,P096,P096 - Décoration Endroit,4,50.0,Clients similaires,Oui
+262,P026,P026 - Lunettes Rappeler,5,50.0,Clients similaires,Oui
+263,P193,P193 - Vaisselle Perte,1,51.0,Clients similaires + Contenu,Oui
+263,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+263,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+263,P134,P134 - Décoration Rouler,4,41.3,Contenu,Peut-être
+263,P192,P192 - Décoration Mort,5,41.3,Contenu,Peut-être
+265,P121,P121 - Lunettes Cher,1,63.4,Clients similaires + Contenu,Oui
+265,P063,P063 - Casques Gauche,2,50.0,Clients similaires,Oui
+265,P044,P044 - Claviers Témoin,3,50.0,Clients similaires,Oui
+265,P039,P039 - Écrans Avoir,4,50.0,Contenu,Oui
+265,P030,P030 - Sacs Sec,5,50.0,Clients similaires,Oui
+266,P001,P001 - Téléphones Supporter,1,50.1,Clients similaires + Contenu,Oui
+266,P002,P002 - Casques Été,2,50.0,Contenu,Oui
+266,P031,P031 - Casques Permettre,3,50.0,Contenu,Oui
+266,P036,P036 - Casques Supérieur,4,50.0,Contenu,Oui
+266,P057,P057 - Casques Peau,5,50.0,Contenu,Oui
+268,P183,P183 - Claviers Événement,1,60.0,Clients similaires + Contenu,Oui
+268,P019,P019 - Claviers Te,2,50.0,Contenu,Oui
+268,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+268,P040,P040 - Claviers Blanc,4,41.0,Contenu,Peut-être
+268,P052,P052 - Claviers Cerveau,5,40.0,Contenu,Peut-être
+269,P189,P189 - Sacs Grand,1,50.0,Contenu,Oui
+269,P122,P122 - Lunettes Vieux,2,50.0,Clients similaires,Oui
+269,P016,P016 - Sacs Fleur,3,47.5,Contenu,Peut-être
+269,P030,P030 - Sacs Sec,4,47.5,Contenu,Peut-être
+269,P068,P068 - Sacs Commander,5,46.1,Contenu,Peut-être
+270,P133,P133 - Décoration Ne,1,50.0,Contenu,Oui
+270,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+270,P117,P117 - Écrans Court,3,50.0,Clients similaires,Oui
+270,P078,P078 - Jouets Que,4,47.2,Contenu,Peut-être
+270,P167,P167 - Lunettes Fois,5,35.1,Clients similaires + Contenu,Peut-être
+271,P008,P008 - Jouets Vin,1,58.8,Clients similaires + Contenu,Oui
+271,P002,P002 - Casques Été,2,50.0,Clients similaires,Oui
+271,P078,P078 - Jouets Que,3,50.0,Contenu,Oui
+271,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+271,P076,P076 - Jouets Billet,5,40.0,Contenu,Peut-être
+272,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+272,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+272,P081,P081 - Montres Jeune,3,50.0,Clients similaires,Oui
+272,P172,P172 - Vaisselle Phrase,4,50.0,Clients similaires,Oui
+272,P022,P022 - Écrans Appuyer,5,38.9,Contenu,Peut-être
+273,P117,P117 - Écrans Court,1,50.0,Clients similaires,Oui
+273,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+273,P157,P157 - Décoration Blanc,3,40.9,Contenu,Peut-être
+273,P134,P134 - Décoration Rouler,4,40.9,Contenu,Peut-être
+273,P192,P192 - Décoration Mort,5,40.9,Contenu,Peut-être
+274,P193,P193 - Vaisselle Perte,1,83.7,Clients similaires + Contenu,Oui
+274,P098,P098 - Vaisselle Importer,2,62.0,Clients similaires + Contenu,Oui
+274,P172,P172 - Vaisselle Phrase,3,57.3,Clients similaires + Contenu,Oui
+274,P009,P009 - Meubles D'abord,4,51.4,Clients similaires + Contenu,Oui
+274,P041,P041 - Vaisselle Dégager,5,50.0,Contenu,Oui
+275,P047,P047 - Meubles Saison,1,68.8,Clients similaires + Contenu,Oui
+275,P193,P193 - Vaisselle Perte,2,51.1,Clients similaires + Contenu,Oui
+275,P067,P067 - Meubles Billet,3,50.0,Contenu,Oui
+275,P108,P108 - Meubles Immense,4,48.8,Contenu,Peut-être
+275,P153,P153 - Meubles Maître,5,48.8,Contenu,Peut-être
+276,P103,P103 - Téléphones Oncle,1,100.0,Clients similaires + Contenu,Oui
+276,P018,P018 - Écrans Travail,2,50.0,Clients similaires,Oui
+276,P080,P080 - Sacs Chercher,3,50.0,Clients similaires,Oui
+276,P059,P059 - Jeux de société Monter,4,50.0,Clients similaires,Oui
+276,P056,P056 - Téléphones Côté,5,50.0,Contenu,Oui
+277,P055,P055 - Meubles Chien,1,66.2,Clients similaires + Contenu,Oui
+277,P188,P188 - Meubles Page,2,65.4,Clients similaires + Contenu,Oui
+277,P067,P067 - Meubles Billet,3,50.0,Contenu,Oui
+277,P108,P108 - Meubles Immense,4,48.8,Contenu,Peut-être
+277,P153,P153 - Meubles Maître,5,48.8,Contenu,Peut-être
+279,P060,P060 - Téléphones Mode,1,50.0,Contenu,Oui
+279,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+279,P042,P042 - Téléphones Nord,3,42.5,Contenu,Peut-être
+279,P046,P046 - Téléphones Inutile,4,39.8,Contenu,Peut-être
+279,P141,P141 - Téléphones Content,5,38.9,Contenu,Peut-être
+280,P002,P002 - Casques Été,1,50.0,Contenu,Oui
+280,P026,P026 - Lunettes Rappeler,2,50.0,Clients similaires,Oui
+280,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+280,P031,P031 - Casques Permettre,4,50.0,Contenu,Oui
+280,P057,P057 - Casques Peau,5,50.0,Contenu,Oui
+281,P074,P074 - PC Résistance,1,52.3,Clients similaires + Contenu,Oui
+281,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+281,P168,P168 - Téléphones Profondément,3,50.0,Clients similaires,Oui
+281,P093,P093 - Tablettes Angoisse,4,46.5,Contenu,Peut-être
+281,P128,P128 - Tablettes Poésie,5,46.5,Contenu,Peut-être
+282,P169,P169 - Claviers Politique,1,61.0,Clients similaires + Contenu,Oui
+282,P183,P183 - Claviers Événement,2,60.0,Clients similaires + Contenu,Oui
+282,P176,P176 - Claviers Vers,3,60.0,Clients similaires + Contenu,Oui
+282,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+282,P019,P019 - Claviers Te,5,50.0,Contenu,Oui
+284,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+284,P074,P074 - PC Résistance,2,50.0,Clients similaires,Oui
+284,P079,P079 - Jeux de société Tourner,3,44.2,Contenu,Peut-être
+284,P160,P160 - Jeux de société Temps,4,44.2,Contenu,Peut-être
+284,P014,P014 - Jeux de société Voilà,5,43.4,Contenu,Peut-être
+285,P004,P004 - Consoles Appeler,1,50.0,Clients similaires,Oui
+285,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+285,P137,P137 - PC Poids,3,50.0,Clients similaires,Oui
+285,P048,P048 - Montres Baisser,4,43.0,Contenu,Peut-être
+285,P081,P081 - Montres Jeune,5,43.0,Contenu,Peut-être
+286,P088,P088 - Écrans Arracher,1,85.3,Clients similaires + Contenu,Oui
+286,P027,P027 - Lunettes Obéir,2,50.0,Clients similaires,Oui
+286,P012,P012 - Montres Complet,3,50.0,Clients similaires,Oui
+286,P032,P032 - Écrans Un,4,50.0,Contenu,Oui
+286,P053,P053 - Jeux de société Note,5,50.0,Clients similaires,Oui
+287,P193,P193 - Vaisselle Perte,1,50.0,Clients similaires,Oui
+287,P117,P117 - Écrans Court,2,50.0,Clients similaires + Contenu,Oui
+287,P039,P039 - Écrans Avoir,3,44.5,Contenu,Peut-être
+287,P066,P066 - Écrans Dans,4,44.5,Contenu,Peut-être
+287,P032,P032 - Écrans Un,5,44.5,Contenu,Peut-être
+288,P081,P081 - Montres Jeune,1,53.9,Clients similaires + Contenu,Oui
+288,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+288,P189,P189 - Sacs Grand,3,50.0,Contenu,Oui
+288,P030,P030 - Sacs Sec,4,47.6,Contenu,Peut-être
+288,P016,P016 - Sacs Fleur,5,47.6,Contenu,Peut-être
+289,P098,P098 - Vaisselle Importer,1,50.0,Clients similaires,Oui
+289,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+289,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+289,P157,P157 - Décoration Blanc,4,40.7,Contenu,Peut-être
+289,P134,P134 - Décoration Rouler,5,40.7,Contenu,Peut-être
+290,P081,P081 - Montres Jeune,1,50.0,Clients similaires + Contenu,Oui
+290,P121,P121 - Lunettes Cher,2,50.0,Contenu,Oui
+290,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+290,P167,P167 - Lunettes Fois,4,48.3,Contenu,Peut-être
+290,P107,P107 - Lunettes Glace,5,46.9,Contenu,Peut-être
+291,P046,P046 - Téléphones Inutile,1,70.0,Clients similaires + Contenu,Oui
+291,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+291,P056,P056 - Téléphones Côté,3,44.8,Contenu,Peut-être
+291,P003,P003 - Téléphones Reculer,4,44.8,Contenu,Peut-être
+291,P114,P114 - Téléphones Toit,5,44.8,Contenu,Peut-être
+293,P047,P047 - Meubles Saison,1,68.8,Clients similaires + Contenu,Oui
+293,P193,P193 - Vaisselle Perte,2,51.1,Clients similaires + Contenu,Oui
+293,P067,P067 - Meubles Billet,3,50.0,Contenu,Oui
+293,P108,P108 - Meubles Immense,4,48.8,Contenu,Peut-être
+293,P153,P153 - Meubles Maître,5,48.8,Contenu,Peut-être
+294,P043,P043 - PC Drame,1,50.0,Contenu,Oui
+294,P073,P073 - PC Heure,2,50.0,Contenu,Oui
+294,P070,P070 - PC Respecter,3,50.0,Contenu,Oui
+294,P059,P059 - Jeux de société Monter,4,50.0,Clients similaires,Oui
+294,P090,P090 - PC Guère,5,50.0,Contenu,Oui
+296,P198,P198 - Sacs Dehors,1,96.3,Clients similaires + Contenu,Oui
+296,P011,P011 - Sacs Fatigue,2,66.5,Clients similaires + Contenu,Oui
+296,P081,P081 - Montres Jeune,3,54.1,Clients similaires + Contenu,Oui
+296,P022,P022 - Écrans Appuyer,4,50.0,Clients similaires,Oui
+296,P008,P008 - Jouets Vin,5,50.0,Clients similaires,Oui
+297,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+297,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+297,P026,P026 - Lunettes Rappeler,3,50.0,Clients similaires,Oui
+297,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+297,P089,P089 - Téléphones Couvrir,5,37.8,Contenu,Peut-être
+298,P078,P078 - Jouets Que,1,50.0,Contenu,Oui
+298,P118,P118 - Claviers Sien,2,50.0,Clients similaires,Oui
+298,P008,P008 - Jouets Vin,3,48.4,Clients similaires + Contenu,Peut-être
+298,P146,P146 - Jouets Juste,4,43.8,Contenu,Peut-être
+298,P063,P063 - Casques Gauche,5,40.7,Contenu,Peut-être
+299,P064,P064 - Sacs Bas,1,95.8,Clients similaires + Contenu,Oui
+299,P134,P134 - Décoration Rouler,2,50.2,Clients similaires + Contenu,Oui
+299,P167,P167 - Lunettes Fois,3,50.2,Clients similaires + Contenu,Oui
+299,P096,P096 - Décoration Endroit,4,50.0,Clients similaires + Contenu,Oui
+299,P022,P022 - Écrans Appuyer,5,50.0,Clients similaires,Oui
+301,P134,P134 - Décoration Rouler,1,61.3,Clients similaires + Contenu,Oui
+301,P193,P193 - Vaisselle Perte,2,51.0,Clients similaires + Contenu,Oui
+301,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+301,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+301,P192,P192 - Décoration Mort,5,41.3,Contenu,Peut-être
+302,P102,P102 - Tablettes Sec,1,75.0,Clients similaires + Contenu,Oui
+302,P011,P011 - Sacs Fatigue,2,51.3,Clients similaires + Contenu,Oui
+302,P093,P093 - Tablettes Angoisse,3,48.9,Contenu,Peut-être
+302,P128,P128 - Tablettes Poésie,4,48.9,Contenu,Peut-être
+302,P182,P182 - Tablettes Oui,5,48.9,Contenu,Peut-être
+303,P002,P002 - Casques Été,1,50.0,Contenu,Oui
+303,P031,P031 - Casques Permettre,2,50.0,Contenu,Oui
+303,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+303,P057,P057 - Casques Peau,4,50.0,Contenu,Oui
+303,P199,P199 - Casques Franchir,5,50.0,Contenu,Oui
+304,P138,P138 - Téléphones Type,1,68.1,Clients similaires + Contenu,Oui
+304,P103,P103 - Téléphones Oncle,2,68.1,Clients similaires + Contenu,Oui
+304,P168,P168 - Téléphones Profondément,3,68.1,Clients similaires + Contenu,Oui
+304,P075,P075 - Sacs Président,4,66.0,Clients similaires + Contenu,Oui
+304,P189,P189 - Sacs Grand,5,50.0,Contenu,Oui
+305,P046,P046 - Téléphones Inutile,1,54.6,Clients similaires + Contenu,Oui
+305,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+305,P074,P074 - PC Résistance,3,50.0,Clients similaires,Oui
+305,P079,P079 - Jeux de société Tourner,4,44.7,Contenu,Peut-être
+305,P160,P160 - Jeux de société Temps,5,44.7,Contenu,Peut-être
+306,P126,P126 - Sacs D'autres,1,96.3,Clients similaires + Contenu,Oui
+306,P194,P194 - Lunettes Français,2,53.9,Clients similaires + Contenu,Oui
+306,P048,P048 - Montres Baisser,3,53.5,Clients similaires + Contenu,Oui
+306,P081,P081 - Montres Jeune,4,53.5,Clients similaires + Contenu,Oui
+306,P067,P067 - Meubles Billet,5,50.0,Clients similaires,Oui
+307,P039,P039 - Écrans Avoir,1,50.0,Contenu,Oui
+307,P032,P032 - Écrans Un,2,50.0,Contenu,Oui
+307,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+307,P116,P116 - Consoles Trente,4,50.0,Clients similaires,Oui
+307,P006,P006 - Écrans Visite,5,37.8,Contenu,Peut-être
+308,P098,P098 - Vaisselle Importer,1,98.9,Clients similaires + Contenu,Oui
+308,P022,P022 - Écrans Appuyer,2,62.6,Clients similaires + Contenu,Oui
+308,P085,P085 - Écrans Suite,3,55.7,Clients similaires + Contenu,Oui
+308,P042,P042 - Téléphones Nord,4,50.0,Clients similaires,Oui
+308,P104,P104 - Jouets Exemple,5,50.0,Clients similaires,Oui
+309,P024,P024 - Consoles Terrible,1,50.0,Clients similaires,Oui
+309,P121,P121 - Lunettes Cher,2,50.0,Contenu,Oui
+309,P142,P142 - Sacs Facile,3,50.0,Clients similaires,Oui
+309,P167,P167 - Lunettes Fois,4,48.3,Clients similaires + Contenu,Peut-être
+309,P135,P135 - Lunettes Plaindre,5,46.9,Contenu,Peut-être
+311,P121,P121 - Lunettes Cher,1,50.0,Contenu,Oui
+311,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+311,P172,P172 - Vaisselle Phrase,3,50.0,Clients similaires,Oui
+311,P167,P167 - Lunettes Fois,4,48.4,Contenu,Peut-être
+311,P026,P026 - Lunettes Rappeler,5,47.1,Contenu,Peut-être
+312,P139,P139 - Casques Père,1,70.0,Clients similaires + Contenu,Oui
+312,P057,P057 - Casques Peau,2,50.0,Contenu,Oui
+312,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+312,P036,P036 - Casques Supérieur,4,50.0,Contenu,Oui
+312,P002,P002 - Casques Été,5,50.0,Contenu,Oui
+314,P019,P019 - Claviers Te,1,50.0,Contenu,Oui
+314,P085,P085 - Écrans Suite,2,50.0,Clients similaires,Oui
+314,P061,P061 - Montres Mémoire,3,42.3,Contenu,Peut-être
+314,P112,P112 - Montres Observer,4,42.3,Contenu,Peut-être
+314,P086,P086 - Montres Relever,5,42.3,Contenu,Peut-être
+316,P019,P019 - Claviers Te,1,50.0,Contenu,Oui
+316,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+316,P048,P048 - Montres Baisser,3,42.3,Contenu,Peut-être
+316,P034,P034 - Montres Oiseau,4,42.3,Contenu,Peut-être
+316,P061,P061 - Montres Mémoire,5,42.3,Contenu,Peut-être
+318,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+318,P127,P127 - Claviers Étoile,2,50.0,Clients similaires,Oui
+318,P160,P160 - Jeux de société Temps,3,44.7,Contenu,Peut-être
+318,P079,P079 - Jeux de société Tourner,4,44.7,Contenu,Peut-être
+318,P109,P109 - Jeux de société Remplacer,5,44.0,Contenu,Peut-être
+320,P098,P098 - Vaisselle Importer,1,81.3,Clients similaires + Contenu,Oui
+320,P172,P172 - Vaisselle Phrase,2,77.2,Clients similaires + Contenu,Oui
+320,P166,P166 - Jouets Effet,3,74.9,Clients similaires + Contenu,Oui
+320,P028,P028 - Écrans Conversation,4,50.0,Clients similaires,Oui
+320,P034,P034 - Montres Oiseau,5,50.0,Clients similaires,Oui
+321,P168,P168 - Téléphones Profondément,1,92.7,Clients similaires + Contenu,Oui
+321,P128,P128 - Tablettes Poésie,2,50.0,Contenu,Oui
+321,P123,P123 - Tablettes Étranger,3,50.0,Contenu,Oui
+321,P106,P106 - Meubles Inconnu,4,50.0,Clients similaires,Oui
+321,P182,P182 - Tablettes Oui,5,50.0,Contenu,Oui
+322,P066,P066 - Écrans Dans,1,50.0,Contenu,Oui
+322,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+322,P032,P032 - Écrans Un,3,50.0,Contenu,Oui
+322,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+322,P077,P077 - Écrans Réclamer,5,38.9,Contenu,Peut-être
+323,P193,P193 - Vaisselle Perte,1,83.7,Clients similaires + Contenu,Oui
+323,P098,P098 - Vaisselle Importer,2,62.0,Clients similaires + Contenu,Oui
+323,P172,P172 - Vaisselle Phrase,3,57.3,Clients similaires + Contenu,Oui
+323,P009,P009 - Meubles D'abord,4,51.4,Clients similaires + Contenu,Oui
+323,P041,P041 - Vaisselle Dégager,5,50.0,Contenu,Oui
+324,P167,P167 - Lunettes Fois,1,50.0,Clients similaires,Oui
+324,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+324,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+324,P157,P157 - Décoration Blanc,4,41.3,Contenu,Peut-être
+324,P192,P192 - Décoration Mort,5,41.3,Contenu,Peut-être
+325,P044,P044 - Claviers Témoin,1,89.6,Clients similaires + Contenu,Oui
+325,P066,P066 - Écrans Dans,2,70.5,Clients similaires + Contenu,Oui
+325,P088,P088 - Écrans Arracher,3,65.5,Clients similaires + Contenu,Oui
+325,P158,P158 - Écrans Port,4,65.5,Clients similaires + Contenu,Oui
+325,P085,P085 - Écrans Suite,5,59.4,Clients similaires + Contenu,Oui
+326,P193,P193 - Vaisselle Perte,1,56.1,Clients similaires + Contenu,Oui
+326,P063,P063 - Casques Gauche,2,50.0,Contenu,Oui
+326,P051,P051 - Casques Étage,3,36.3,Contenu,Peut-être
+326,P037,P037 - Casques Quelque,4,36.1,Contenu,Peut-être
+326,P057,P057 - Casques Peau,5,36.1,Contenu,Peut-être
+327,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+327,P143,P143 - Téléphones Parvenir,2,50.0,Contenu,Oui
+327,P168,P168 - Téléphones Profondément,3,50.0,Contenu,Oui
+327,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+327,P172,P172 - Vaisselle Phrase,5,50.0,Clients similaires,Oui
+329,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+329,P140,P140 - Jouets Satisfaire,2,50.0,Clients similaires,Oui
+329,P079,P079 - Jeux de société Tourner,3,43.9,Contenu,Peut-être
+329,P160,P160 - Jeux de société Temps,4,43.9,Contenu,Peut-être
+329,P109,P109 - Jeux de société Remplacer,5,43.1,Contenu,Peut-être
+330,P039,P039 - Écrans Avoir,1,70.0,Clients similaires + Contenu,Oui
+330,P077,P077 - Écrans Réclamer,2,58.3,Clients similaires + Contenu,Oui
+330,P032,P032 - Écrans Un,3,50.0,Contenu,Oui
+330,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+330,P193,P193 - Vaisselle Perte,5,50.0,Clients similaires,Oui
+331,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+331,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+331,P160,P160 - Jeux de société Temps,3,44.8,Contenu,Peut-être
+331,P079,P079 - Jeux de société Tourner,4,44.8,Contenu,Peut-être
+331,P014,P014 - Jeux de société Voilà,5,44.1,Contenu,Peut-être
+332,P104,P104 - Jouets Exemple,1,52.1,Clients similaires + Contenu,Oui
+332,P042,P042 - Téléphones Nord,2,50.0,Clients similaires,Oui
+332,P078,P078 - Jouets Que,3,50.0,Contenu,Oui
+332,P076,P076 - Jouets Billet,4,40.0,Contenu,Peut-être
+332,P082,P082 - Jouets Politique,5,40.0,Contenu,Peut-être
+333,P081,P081 - Montres Jeune,1,70.0,Clients similaires + Contenu,Oui
+333,P061,P061 - Montres Mémoire,2,50.0,Contenu,Oui
+333,P086,P086 - Montres Relever,3,50.0,Contenu,Oui
+333,P048,P048 - Montres Baisser,4,50.0,Contenu,Oui
+333,P193,P193 - Vaisselle Perte,5,50.0,Clients similaires,Oui
+334,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+334,P042,P042 - Téléphones Nord,2,50.0,Clients similaires,Oui
+334,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+334,P039,P039 - Écrans Avoir,4,50.0,Clients similaires + Contenu,Oui
+334,P116,P116 - Consoles Trente,5,44.1,Clients similaires + Contenu,Peut-être
+335,P019,P019 - Claviers Te,1,50.0,Contenu,Oui
+335,P097,P097 - Jouets Énergie,2,50.0,Clients similaires,Oui
+335,P040,P040 - Claviers Blanc,3,40.7,Contenu,Peut-être
+335,P169,P169 - Claviers Politique,4,40.7,Contenu,Peut-être
+335,P005,P005 - Claviers Semblable,5,39.6,Contenu,Peut-être
+336,P018,P018 - Écrans Travail,1,55.8,Clients similaires + Contenu,Oui
+336,P019,P019 - Claviers Te,2,50.0,Contenu,Oui
+336,P034,P034 - Montres Oiseau,3,50.0,Clients similaires,Oui
+336,P174,P174 - Montres Feuille,4,50.0,Clients similaires,Oui
+336,P171,P171 - Décoration Mon,5,50.0,Clients similaires,Oui
+337,P098,P098 - Vaisselle Importer,1,50.3,Clients similaires + Contenu,Oui
+337,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+337,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+337,P157,P157 - Décoration Blanc,4,41.2,Contenu,Peut-être
+337,P134,P134 - Décoration Rouler,5,41.2,Contenu,Peut-être
+338,P011,P011 - Sacs Fatigue,1,52.0,Clients similaires + Contenu,Oui
+338,P007,P007 - Sacs Salle,2,50.5,Clients similaires + Contenu,Oui
+338,P198,P198 - Sacs Dehors,3,50.5,Clients similaires + Contenu,Oui
+338,P081,P081 - Montres Jeune,4,50.2,Clients similaires + Contenu,Oui
+338,P022,P022 - Écrans Appuyer,5,50.0,Clients similaires,Oui
+339,P082,P082 - Jouets Politique,1,55.3,Clients similaires + Contenu,Oui
+339,P045,P045 - Décoration Part,2,50.0,Clients similaires,Oui
+339,P062,P062 - Lunettes Nord,3,50.0,Clients similaires,Oui
+339,P057,P057 - Casques Peau,4,50.0,Clients similaires,Oui
+339,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+340,P008,P008 - Jouets Vin,1,58.9,Clients similaires + Contenu,Oui
+340,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+340,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+340,P069,P069 - Jouets Calmer,4,44.5,Clients similaires + Contenu,Peut-être
+340,P082,P082 - Jouets Politique,5,40.1,Contenu,Peut-être
+342,P008,P008 - Jouets Vin,1,50.0,Clients similaires,Oui
+342,P085,P085 - Écrans Suite,2,50.0,Clients similaires,Oui
+342,P081,P081 - Montres Jeune,3,50.0,Clients similaires,Oui
+342,P064,P064 - Sacs Bas,4,50.0,Clients similaires,Oui
+342,P061,P061 - Montres Mémoire,5,50.0,Clients similaires,Oui
+343,P200,P200 - Jeux de société Vérité,1,81.3,Clients similaires + Contenu,Oui
+343,P102,P102 - Tablettes Sec,2,50.0,Contenu,Oui
+343,P093,P093 - Tablettes Angoisse,3,48.9,Contenu,Peut-être
+343,P182,P182 - Tablettes Oui,4,48.9,Contenu,Peut-être
+343,P128,P128 - Tablettes Poésie,5,48.9,Contenu,Peut-être
+344,P047,P047 - Meubles Saison,1,76.6,Clients similaires + Contenu,Oui
+344,P148,P148 - Écrans Espèce,2,51.4,Clients similaires + Contenu,Oui
+344,P005,P005 - Claviers Semblable,3,50.0,Clients similaires,Oui
+344,P137,P137 - PC Poids,4,50.0,Clients similaires,Oui
+344,P132,P132 - Vaisselle Morceau,5,50.0,Clients similaires,Oui
+345,P167,P167 - Lunettes Fois,1,50.0,Clients similaires,Oui
+345,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+345,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+345,P157,P157 - Décoration Blanc,4,41.3,Contenu,Peut-être
+345,P192,P192 - Décoration Mort,5,41.3,Contenu,Peut-être
+346,P001,P001 - Téléphones Supporter,1,50.0,Clients similaires,Oui
+346,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+346,P092,P092 - Vaisselle Monter,3,39.6,Contenu,Peut-être
+346,P043,P043 - PC Drame,4,38.2,Clients similaires + Contenu,Peut-être
+346,P073,P073 - PC Heure,5,38.2,Contenu,Peut-être
+347,P067,P067 - Meubles Billet,1,50.0,Contenu,Oui
+347,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+347,P108,P108 - Meubles Immense,3,48.7,Contenu,Peut-être
+347,P047,P047 - Meubles Saison,4,48.7,Contenu,Peut-être
+347,P188,P188 - Meubles Page,5,48.7,Contenu,Peut-être
+348,P193,P193 - Vaisselle Perte,1,51.8,Clients similaires + Contenu,Oui
+348,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+348,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+348,P067,P067 - Meubles Billet,4,42.1,Contenu,Peut-être
+348,P134,P134 - Décoration Rouler,5,41.1,Contenu,Peut-être
+349,P134,P134 - Décoration Rouler,1,90.7,Clients similaires + Contenu,Oui
+349,P026,P026 - Lunettes Rappeler,2,50.0,Clients similaires,Oui
+349,P081,P081 - Montres Jeune,3,50.0,Clients similaires,Oui
+349,P054,P054 - Sacs Trésor,4,50.0,Clients similaires,Oui
+349,P169,P169 - Claviers Politique,5,50.0,Clients similaires,Oui
+350,P092,P092 - Vaisselle Monter,1,50.0,Contenu,Oui
+350,P176,P176 - Claviers Vers,2,50.0,Clients similaires,Oui
+350,P041,P041 - Vaisselle Dégager,3,47.6,Contenu,Peut-être
+350,P023,P023 - Vaisselle Besoin,4,47.6,Contenu,Peut-être
+350,P087,P087 - Vaisselle Ci,5,47.6,Contenu,Peut-être
+351,P114,P114 - Téléphones Toit,1,95.4,Clients similaires + Contenu,Oui
+351,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+351,P081,P081 - Montres Jeune,3,50.0,Clients similaires,Oui
+351,P023,P023 - Vaisselle Besoin,4,47.5,Contenu,Peut-être
+351,P087,P087 - Vaisselle Ci,5,47.5,Contenu,Peut-être
+352,P072,P072 - Écrans Mien,1,50.0,Clients similaires,Oui
+352,P079,P079 - Jeux de société Tourner,2,50.0,Contenu,Oui
+352,P160,P160 - Jeux de société Temps,3,50.0,Contenu,Oui
+352,P014,P014 - Jeux de société Voilà,4,49.1,Contenu,Peut-être
+352,P109,P109 - Jeux de société Remplacer,5,49.1,Contenu,Peut-être
+353,P047,P047 - Meubles Saison,1,98.8,Clients similaires + Contenu,Oui
+353,P177,P177 - Vaisselle Fixe,2,54.0,Clients similaires + Contenu,Oui
+353,P193,P193 - Vaisselle Perte,3,51.1,Clients similaires + Contenu,Oui
+353,P098,P098 - Vaisselle Importer,4,51.0,Clients similaires + Contenu,Oui
+353,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+354,P193,P193 - Vaisselle Perte,1,82.8,Clients similaires + Contenu,Oui
+354,P172,P172 - Vaisselle Phrase,2,68.1,Clients similaires + Contenu,Oui
+354,P023,P023 - Vaisselle Besoin,3,67.8,Clients similaires + Contenu,Oui
+354,P098,P098 - Vaisselle Importer,4,65.8,Clients similaires + Contenu,Oui
+354,P092,P092 - Vaisselle Monter,5,50.0,Contenu,Oui
+355,P019,P019 - Claviers Te,1,50.0,Contenu,Oui
+355,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+355,P067,P067 - Meubles Billet,3,42.2,Contenu,Peut-être
+355,P153,P153 - Meubles Maître,4,41.1,Contenu,Peut-être
+355,P155,P155 - Meubles Sein,5,41.1,Contenu,Peut-être
+356,P046,P046 - Téléphones Inutile,1,50.0,Clients similaires,Oui
+356,P042,P042 - Téléphones Nord,2,50.0,Clients similaires,Oui
+356,P102,P102 - Tablettes Sec,3,50.0,Clients similaires,Oui
+356,P175,P175 - Tablettes Comme,4,50.0,Clients similaires,Oui
+356,P196,P196 - Vaisselle Douceur,5,50.0,Clients similaires,Oui
+357,P181,P181 - Meubles Âge,1,50.0,Clients similaires,Oui
+357,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+357,P157,P157 - Décoration Blanc,3,40.7,Contenu,Peut-être
+357,P134,P134 - Décoration Rouler,4,40.7,Contenu,Peut-être
+357,P192,P192 - Décoration Mort,5,40.7,Contenu,Peut-être
+358,P024,P024 - Consoles Terrible,1,50.0,Clients similaires,Oui
+358,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+358,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+358,P157,P157 - Décoration Blanc,4,41.0,Contenu,Peut-être
+358,P134,P134 - Décoration Rouler,5,41.0,Contenu,Peut-être
+360,P018,P018 - Écrans Travail,1,59.8,Clients similaires + Contenu,Oui
+360,P032,P032 - Écrans Un,2,50.0,Contenu,Oui
+360,P039,P039 - Écrans Avoir,3,50.0,Contenu,Oui
+360,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+360,P067,P067 - Meubles Billet,5,43.1,Contenu,Peut-être
+361,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+361,P056,P056 - Téléphones Côté,2,50.0,Contenu,Oui
+361,P089,P089 - Téléphones Couvrir,3,50.0,Contenu,Oui
+361,P103,P103 - Téléphones Oncle,4,50.0,Contenu,Oui
+361,P143,P143 - Téléphones Parvenir,5,50.0,Contenu,Oui
+362,P098,P098 - Vaisselle Importer,1,50.3,Clients similaires + Contenu,Oui
+362,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+362,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+362,P134,P134 - Décoration Rouler,4,41.2,Contenu,Peut-être
+362,P157,P157 - Décoration Blanc,5,41.2,Contenu,Peut-être
+363,P114,P114 - Téléphones Toit,1,84.7,Clients similaires + Contenu,Oui
+363,P088,P088 - Écrans Arracher,2,83.2,Clients similaires + Contenu,Oui
+363,P039,P039 - Écrans Avoir,3,50.0,Contenu,Oui
+363,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+363,P179,P179 - Lunettes Voler,5,50.0,Clients similaires,Oui
+364,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+364,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+364,P172,P172 - Vaisselle Phrase,3,50.0,Clients similaires,Oui
+364,P021,P021 - Écrans Supposer,4,38.3,Contenu,Peut-être
+364,P088,P088 - Écrans Arracher,5,38.3,Clients similaires + Contenu,Peut-être
+366,P004,P004 - Consoles Appeler,1,50.0,Contenu,Oui
+366,P010,P010 - Consoles Marchand,2,50.0,Contenu,Oui
+366,P113,P113 - Consoles Ouvrir,3,50.0,Contenu,Oui
+366,P084,P084 - Consoles Accent,4,50.0,Contenu,Oui
+366,P115,P115 - Consoles Souvenir,5,50.0,Clients similaires + Contenu,Oui
+367,P024,P024 - Consoles Terrible,1,50.0,Clients similaires,Oui
+367,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+367,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+367,P078,P078 - Jouets Que,4,48.3,Contenu,Peut-être
+367,P157,P157 - Décoration Blanc,5,39.0,Contenu,Peut-être
+369,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+369,P066,P066 - Écrans Dans,2,50.0,Contenu,Oui
+369,P127,P127 - Claviers Étoile,3,50.0,Clients similaires,Oui
+369,P033,P033 - Jeux de société Sur,4,44.0,Contenu,Peut-être
+369,P160,P160 - Jeux de société Temps,5,39.3,Contenu,Peut-être
+370,P104,P104 - Jouets Exemple,1,53.8,Clients similaires + Contenu,Oui
+370,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+370,P032,P032 - Écrans Un,3,50.0,Contenu,Oui
+370,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+370,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+371,P106,P106 - Meubles Inconnu,1,73.4,Clients similaires + Contenu,Oui
+371,P133,P133 - Décoration Ne,2,51.2,Clients similaires + Contenu,Oui
+371,P102,P102 - Tablettes Sec,3,50.0,Contenu,Oui
+371,P064,P064 - Sacs Bas,4,50.0,Clients similaires,Oui
+371,P107,P107 - Lunettes Glace,5,50.0,Clients similaires,Oui
+372,P098,P098 - Vaisselle Importer,1,70.0,Clients similaires + Contenu,Oui
+372,P015,P015 - Vaisselle François,2,63.0,Clients similaires + Contenu,Oui
+372,P172,P172 - Vaisselle Phrase,3,56.8,Clients similaires + Contenu,Oui
+372,P045,P045 - Décoration Part,4,52.3,Clients similaires + Contenu,Oui
+372,P092,P092 - Vaisselle Monter,5,45.0,Contenu,Peut-être
+373,P172,P172 - Vaisselle Phrase,1,53.8,Clients similaires + Contenu,Oui
+373,P004,P004 - Consoles Appeler,2,50.0,Contenu,Oui
+373,P084,P084 - Consoles Accent,3,50.0,Contenu,Oui
+373,P010,P010 - Consoles Marchand,4,50.0,Contenu,Oui
+373,P116,P116 - Consoles Trente,5,50.0,Contenu,Oui
+374,P128,P128 - Tablettes Poésie,1,50.0,Contenu,Oui
+374,P123,P123 - Tablettes Étranger,2,50.0,Contenu,Oui
+374,P093,P093 - Tablettes Angoisse,3,50.0,Contenu,Oui
+374,P182,P182 - Tablettes Oui,4,50.0,Contenu,Oui
+374,P072,P072 - Écrans Mien,5,50.0,Clients similaires,Oui
+376,P001,P001 - Téléphones Supporter,1,50.0,Clients similaires,Oui
+376,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+376,P026,P026 - Lunettes Rappeler,3,50.0,Clients similaires,Oui
+376,P064,P064 - Sacs Bas,4,50.0,Clients similaires,Oui
+376,P057,P057 - Casques Peau,5,50.0,Clients similaires,Oui
+377,P002,P002 - Casques Été,1,50.0,Contenu,Oui
+377,P036,P036 - Casques Supérieur,2,50.0,Contenu,Oui
+377,P037,P037 - Casques Quelque,3,50.0,Contenu,Oui
+377,P106,P106 - Meubles Inconnu,4,50.0,Clients similaires,Oui
+377,P057,P057 - Casques Peau,5,50.0,Contenu,Oui
+379,P098,P098 - Vaisselle Importer,1,81.5,Clients similaires + Contenu,Oui
+379,P059,P059 - Jeux de société Monter,2,50.0,Clients similaires,Oui
+379,P022,P022 - Écrans Appuyer,3,50.0,Clients similaires,Oui
+379,P156,P156 - Lunettes Qui,4,50.0,Clients similaires,Oui
+379,P133,P133 - Décoration Ne,5,50.0,Contenu,Oui
+380,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+380,P103,P103 - Téléphones Oncle,2,50.0,Contenu,Oui
+380,P089,P089 - Téléphones Couvrir,3,50.0,Contenu,Oui
+380,P056,P056 - Téléphones Côté,4,50.0,Contenu,Oui
+380,P114,P114 - Téléphones Toit,5,50.0,Contenu,Oui
+381,P169,P169 - Claviers Politique,1,61.0,Clients similaires + Contenu,Oui
+381,P052,P052 - Claviers Cerveau,2,59.9,Clients similaires + Contenu,Oui
+381,P183,P183 - Claviers Événement,3,59.9,Clients similaires + Contenu,Oui
+381,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+381,P019,P019 - Claviers Te,5,50.0,Contenu,Oui
+382,P060,P060 - Téléphones Mode,1,51.6,Clients similaires + Contenu,Oui
+382,P025,P025 - Sacs Patron,2,50.0,Contenu,Oui
+382,P011,P011 - Sacs Fatigue,3,34.6,Contenu,Peut-être
+382,P189,P189 - Sacs Grand,4,31.1,Contenu,Peut-être
+382,P026,P026 - Lunettes Rappeler,5,30.3,Clients similaires + Contenu,Peut-être
+383,P166,P166 - Jouets Effet,1,88.5,Clients similaires + Contenu,Oui
+383,P097,P097 - Jouets Énergie,2,88.5,Clients similaires + Contenu,Oui
+383,P178,P178 - Jouets Garder,3,88.5,Clients similaires + Contenu,Oui
+383,P004,P004 - Consoles Appeler,4,50.3,Clients similaires + Contenu,Oui
+383,P018,P018 - Écrans Travail,5,50.0,Clients similaires,Oui
+384,P059,P059 - Jeux de société Monter,1,50.0,Clients similaires + Contenu,Oui
+384,P060,P060 - Téléphones Mode,2,50.0,Contenu,Oui
+384,P072,P072 - Écrans Mien,3,47.0,Clients similaires + Contenu,Peut-être
+384,P141,P141 - Téléphones Content,4,46.7,Contenu,Peut-être
+384,P189,P189 - Sacs Grand,5,43.5,Contenu,Peut-être
+385,P137,P137 - PC Poids,1,87.1,Clients similaires + Contenu,Oui
+385,P042,P042 - Téléphones Nord,2,54.2,Clients similaires + Contenu,Oui
+385,P011,P011 - Sacs Fatigue,3,50.0,Clients similaires,Oui
+385,P033,P033 - Jeux de société Sur,4,50.0,Contenu,Oui
+385,P036,P036 - Casques Supérieur,5,50.0,Clients similaires,Oui
+386,P142,P142 - Sacs Facile,1,63.7,Clients similaires + Contenu,Oui
+386,P181,P181 - Meubles Âge,2,58.5,Clients similaires + Contenu,Oui
+386,P084,P084 - Consoles Accent,3,50.0,Clients similaires,Oui
+386,P073,P073 - PC Heure,4,50.0,Clients similaires,Oui
+386,P114,P114 - Téléphones Toit,5,50.0,Clients similaires,Oui
+387,P068,P068 - Sacs Commander,1,66.3,Clients similaires + Contenu,Oui
+387,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+387,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+387,P016,P016 - Sacs Fleur,4,47.7,Contenu,Peut-être
+387,P064,P064 - Sacs Bas,5,46.3,Contenu,Peut-être
+389,P167,P167 - Lunettes Fois,1,98.3,Clients similaires + Contenu,Oui
+389,P027,P027 - Lunettes Obéir,2,96.9,Clients similaires + Contenu,Oui
+389,P194,P194 - Lunettes Français,3,96.9,Clients similaires + Contenu,Oui
+389,P026,P026 - Lunettes Rappeler,4,96.9,Clients similaires + Contenu,Oui
+389,P198,P198 - Sacs Dehors,5,50.6,Clients similaires + Contenu,Oui
+390,P138,P138 - Téléphones Type,1,53.4,Clients similaires + Contenu,Oui
+390,P036,P036 - Casques Supérieur,2,50.0,Contenu,Oui
+390,P002,P002 - Casques Été,3,50.0,Contenu,Oui
+390,P139,P139 - Casques Père,4,50.0,Contenu,Oui
+390,P199,P199 - Casques Franchir,5,50.0,Contenu,Oui
+391,P162,P162 - Téléphones Fer,1,58.9,Clients similaires + Contenu,Oui
+391,P059,P059 - Jeux de société Monter,2,53.4,Clients similaires + Contenu,Oui
+391,P141,P141 - Téléphones Content,3,50.0,Contenu,Oui
+391,P042,P042 - Téléphones Nord,4,36.6,Contenu,Peut-être
+391,P001,P001 - Téléphones Supporter,5,34.3,Contenu,Peut-être
+392,P046,P046 - Téléphones Inutile,1,70.0,Clients similaires + Contenu,Oui
+392,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+392,P056,P056 - Téléphones Côté,3,44.8,Contenu,Peut-être
+392,P003,P003 - Téléphones Reculer,4,44.8,Contenu,Peut-être
+392,P114,P114 - Téléphones Toit,5,44.8,Contenu,Peut-être
+394,P002,P002 - Casques Été,1,50.0,Clients similaires,Oui
+394,P010,P010 - Consoles Marchand,2,50.0,Contenu,Oui
+394,P084,P084 - Consoles Accent,3,50.0,Contenu,Oui
+394,P116,P116 - Consoles Trente,4,50.0,Contenu,Oui
+394,P130,P130 - Consoles Rare,5,50.0,Contenu,Oui
+395,P019,P019 - Claviers Te,1,50.0,Contenu,Oui
+395,P167,P167 - Lunettes Fois,2,50.0,Clients similaires,Oui
+395,P033,P033 - Jeux de société Sur,3,41.8,Contenu,Peut-être
+395,P169,P169 - Claviers Politique,4,39.7,Contenu,Peut-être
+395,P040,P040 - Claviers Blanc,5,39.7,Clients similaires + Contenu,Peut-être
+396,P154,P154 - PC Briller,1,70.0,Clients similaires + Contenu,Oui
+396,P074,P074 - PC Résistance,2,50.0,Contenu,Oui
+396,P070,P070 - PC Respecter,3,50.0,Contenu,Oui
+396,P073,P073 - PC Heure,4,50.0,Contenu,Oui
+396,P101,P101 - PC Roman,5,50.0,Contenu,Oui
+397,P189,P189 - Sacs Grand,1,50.0,Contenu,Oui
+397,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+397,P030,P030 - Sacs Sec,3,47.7,Contenu,Peut-être
+397,P007,P007 - Sacs Salle,4,46.3,Contenu,Peut-être
+397,P038,P038 - Sacs Allumer,5,46.3,Contenu,Peut-être
+399,P008,P008 - Jouets Vin,1,59.0,Clients similaires + Contenu,Oui
+399,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+399,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+399,P140,P140 - Jouets Satisfaire,4,41.8,Contenu,Peut-être
+399,P076,P076 - Jouets Billet,5,40.1,Contenu,Peut-être
+400,P167,P167 - Lunettes Fois,1,50.0,Clients similaires,Oui
+400,P171,P171 - Décoration Mon,2,50.0,Contenu,Oui
+400,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+400,P134,P134 - Décoration Rouler,4,40.7,Clients similaires + Contenu,Peut-être
+400,P192,P192 - Décoration Mort,5,40.7,Contenu,Peut-être
+402,P072,P072 - Écrans Mien,1,50.0,Clients similaires + Contenu,Oui
+402,P167,P167 - Lunettes Fois,2,50.0,Clients similaires + Contenu,Oui
+402,P026,P026 - Lunettes Rappeler,3,48.6,Contenu,Peut-être
+402,P185,P185 - Lunettes Soumettre,4,48.6,Contenu,Peut-être
+402,P147,P147 - Lunettes Apprendre,5,48.6,Contenu,Peut-être
+403,P080,P080 - Sacs Chercher,1,51.1,Clients similaires + Contenu,Oui
+403,P001,P001 - Téléphones Supporter,2,50.0,Clients similaires,Oui
+403,P031,P031 - Casques Permettre,3,50.0,Clients similaires,Oui
+403,P070,P070 - PC Respecter,4,50.0,Clients similaires,Oui
+403,P046,P046 - Téléphones Inutile,5,50.0,Clients similaires,Oui
+404,P001,P001 - Téléphones Supporter,1,50.0,Clients similaires,Oui
+404,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+404,P026,P026 - Lunettes Rappeler,3,50.0,Clients similaires,Oui
+404,P064,P064 - Sacs Bas,4,50.0,Clients similaires,Oui
+404,P057,P057 - Casques Peau,5,50.0,Clients similaires,Oui
+405,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+405,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+405,P081,P081 - Montres Jeune,3,50.0,Clients similaires,Oui
+405,P172,P172 - Vaisselle Phrase,4,50.0,Clients similaires,Oui
+405,P022,P022 - Écrans Appuyer,5,38.9,Contenu,Peut-être
+406,P137,P137 - PC Poids,1,66.7,Clients similaires + Contenu,Oui
+406,P101,P101 - PC Roman,2,66.7,Clients similaires + Contenu,Oui
+406,P033,P033 - Jeux de société Sur,3,50.0,Contenu,Oui
+406,P046,P046 - Téléphones Inutile,4,50.0,Clients similaires,Oui
+406,P070,P070 - PC Respecter,5,46.7,Contenu,Peut-être
+407,P191,P191 - PC Esprit,1,80.5,Clients similaires + Contenu,Oui
+407,P155,P155 - Meubles Sein,2,76.1,Clients similaires + Contenu,Oui
+407,P024,P024 - Consoles Terrible,3,50.3,Clients similaires + Contenu,Oui
+407,P148,P148 - Écrans Espèce,4,50.2,Clients similaires + Contenu,Oui
+407,P069,P069 - Jouets Calmer,5,50.0,Clients similaires,Oui
+410,P169,P169 - Claviers Politique,1,61.0,Clients similaires + Contenu,Oui
+410,P183,P183 - Claviers Événement,2,60.0,Clients similaires + Contenu,Oui
+410,P176,P176 - Claviers Vers,3,60.0,Clients similaires + Contenu,Oui
+410,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+410,P019,P019 - Claviers Te,5,50.0,Contenu,Oui
+411,P073,P073 - PC Heure,1,50.0,Contenu,Oui
+411,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+411,P074,P074 - PC Résistance,3,50.0,Contenu,Oui
+411,P070,P070 - PC Respecter,4,50.0,Contenu,Oui
+411,P090,P090 - PC Guère,5,50.0,Contenu,Oui
+412,P121,P121 - Lunettes Cher,1,50.0,Contenu,Oui
+412,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+412,P167,P167 - Lunettes Fois,3,48.4,Contenu,Peut-être
+412,P135,P135 - Lunettes Plaindre,4,47.2,Contenu,Peut-être
+412,P147,P147 - Lunettes Apprendre,5,47.2,Contenu,Peut-être
+413,P134,P134 - Décoration Rouler,1,90.7,Clients similaires + Contenu,Oui
+413,P192,P192 - Décoration Mort,2,90.7,Clients similaires + Contenu,Oui
+413,P180,P180 - Décoration Fruit,3,89.6,Clients similaires + Contenu,Oui
+413,P039,P039 - Écrans Avoir,4,65.2,Clients similaires + Contenu,Oui
+413,P187,P187 - Écrans Nécessaire,5,60.9,Clients similaires + Contenu,Oui
+414,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+414,P089,P089 - Téléphones Couvrir,2,50.0,Contenu,Oui
+414,P056,P056 - Téléphones Côté,3,50.0,Contenu,Oui
+414,P161,P161 - Meubles Plutôt,4,50.0,Clients similaires,Oui
+414,P143,P143 - Téléphones Parvenir,5,50.0,Contenu,Oui
+415,P172,P172 - Vaisselle Phrase,1,67.7,Clients similaires + Contenu,Oui
+415,P075,P075 - Sacs Président,2,50.0,Clients similaires,Oui
+415,P068,P068 - Sacs Commander,3,50.0,Clients similaires,Oui
+415,P051,P051 - Casques Étage,4,50.0,Clients similaires,Oui
+415,P078,P078 - Jouets Que,5,50.0,Contenu,Oui
+416,P193,P193 - Vaisselle Perte,1,50.0,Clients similaires,Oui
+416,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+416,P081,P081 - Montres Jeune,3,50.0,Clients similaires,Oui
+416,P016,P016 - Sacs Fleur,4,47.5,Contenu,Peut-être
+416,P030,P030 - Sacs Sec,5,47.5,Clients similaires + Contenu,Peut-être
+417,P066,P066 - Écrans Dans,1,100.0,Clients similaires + Contenu,Oui
+417,P006,P006 - Écrans Visite,2,88.3,Clients similaires + Contenu,Oui
+417,P158,P158 - Écrans Port,3,88.3,Clients similaires + Contenu,Oui
+417,P039,P039 - Écrans Avoir,4,50.0,Contenu,Oui
+417,P056,P056 - Téléphones Côté,5,50.0,Clients similaires,Oui
+418,P082,P082 - Jouets Politique,1,88.0,Clients similaires + Contenu,Oui
+418,P158,P158 - Écrans Port,2,54.4,Clients similaires + Contenu,Oui
+418,P088,P088 - Écrans Arracher,3,54.4,Clients similaires + Contenu,Oui
+418,P045,P045 - Décoration Part,4,50.0,Clients similaires,Oui
+418,P059,P059 - Jeux de société Monter,5,50.0,Clients similaires,Oui
+419,P172,P172 - Vaisselle Phrase,1,83.6,Clients similaires + Contenu,Oui
+419,P193,P193 - Vaisselle Perte,2,80.0,Clients similaires + Contenu,Oui
+419,P135,P135 - Lunettes Plaindre,3,66.9,Clients similaires + Contenu,Oui
+419,P098,P098 - Vaisselle Importer,4,58.4,Clients similaires + Contenu,Oui
+419,P121,P121 - Lunettes Cher,5,50.0,Contenu,Oui
+420,P042,P042 - Téléphones Nord,1,52.7,Clients similaires + Contenu,Oui
+420,P010,P010 - Consoles Marchand,2,50.0,Contenu,Oui
+420,P084,P084 - Consoles Accent,3,50.0,Contenu,Oui
+420,P022,P022 - Écrans Appuyer,4,50.0,Clients similaires,Oui
+420,P004,P004 - Consoles Appeler,5,50.0,Contenu,Oui
+421,P182,P182 - Tablettes Oui,1,50.0,Contenu,Oui
+421,P123,P123 - Tablettes Étranger,2,50.0,Contenu,Oui
+421,P142,P142 - Sacs Facile,3,50.0,Clients similaires,Oui
+421,P128,P128 - Tablettes Poésie,4,50.0,Contenu,Oui
+421,P175,P175 - Tablettes Comme,5,28.8,Contenu,Peut-être
+422,P169,P169 - Claviers Politique,1,60.9,Clients similaires + Contenu,Oui
+422,P183,P183 - Claviers Événement,2,59.8,Clients similaires + Contenu,Oui
+422,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+422,P019,P019 - Claviers Te,4,50.0,Contenu,Oui
+422,P040,P040 - Claviers Blanc,5,40.9,Contenu,Peut-être
+423,P068,P068 - Sacs Commander,1,89.1,Clients similaires + Contenu,Oui
+423,P018,P018 - Écrans Travail,2,60.4,Clients similaires + Contenu,Oui
+423,P142,P142 - Sacs Facile,3,60.3,Clients similaires + Contenu,Oui
+423,P167,P167 - Lunettes Fois,4,50.5,Clients similaires + Contenu,Oui
+423,P008,P008 - Jouets Vin,5,50.0,Clients similaires,Oui
+424,P157,P157 - Décoration Blanc,1,90.1,Clients similaires + Contenu,Oui
+424,P150,P150 - Décoration L'un,2,64.2,Clients similaires + Contenu,Oui
+424,P001,P001 - Téléphones Supporter,3,50.0,Clients similaires,Oui
+424,P133,P133 - Décoration Ne,4,50.0,Contenu,Oui
+424,P123,P123 - Tablettes Étranger,5,50.0,Clients similaires,Oui
+425,P169,P169 - Claviers Politique,1,61.0,Clients similaires + Contenu,Oui
+425,P183,P183 - Claviers Événement,2,60.0,Clients similaires + Contenu,Oui
+425,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+425,P019,P019 - Claviers Te,4,50.0,Contenu,Oui
+425,P040,P040 - Claviers Blanc,5,41.0,Contenu,Peut-être
+426,P143,P143 - Téléphones Parvenir,1,53.0,Clients similaires + Contenu,Oui
+426,P001,P001 - Téléphones Supporter,2,50.4,Clients similaires + Contenu,Oui
+426,P141,P141 - Téléphones Content,3,50.3,Clients similaires + Contenu,Oui
+426,P012,P012 - Montres Complet,4,50.0,Clients similaires,Oui
+426,P064,P064 - Sacs Bas,5,50.0,Clients similaires,Oui
+427,P008,P008 - Jouets Vin,1,58.8,Clients similaires + Contenu,Oui
+427,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+427,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+427,P082,P082 - Jouets Politique,4,40.0,Contenu,Peut-être
+427,P076,P076 - Jouets Billet,5,40.0,Contenu,Peut-être
+429,P121,P121 - Lunettes Cher,1,50.0,Contenu,Oui
+429,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+429,P167,P167 - Lunettes Fois,3,48.4,Contenu,Peut-être
+429,P107,P107 - Lunettes Glace,4,47.1,Contenu,Peut-être
+429,P026,P026 - Lunettes Rappeler,5,47.1,Contenu,Peut-être
+430,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+430,P136,P136 - Casques Noir,2,50.0,Clients similaires,Oui
+430,P003,P003 - Téléphones Reculer,3,46.9,Clients similaires + Contenu,Peut-être
+430,P059,P059 - Jeux de société Monter,4,45.2,Clients similaires + Contenu,Peut-être
+430,P079,P079 - Jeux de société Tourner,5,44.7,Contenu,Peut-être
+431,P167,P167 - Lunettes Fois,1,98.4,Clients similaires + Contenu,Oui
+431,P100,P100 - Sacs Inquiéter,2,65.1,Clients similaires + Contenu,Oui
+431,P081,P081 - Montres Jeune,3,53.5,Clients similaires + Contenu,Oui
+431,P060,P060 - Téléphones Mode,4,50.0,Clients similaires,Oui
+431,P067,P067 - Meubles Billet,5,50.0,Clients similaires,Oui
+433,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+433,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+433,P160,P160 - Jeux de société Temps,3,44.7,Contenu,Peut-être
+433,P079,P079 - Jeux de société Tourner,4,44.7,Contenu,Peut-être
+433,P053,P053 - Jeux de société Note,5,44.0,Contenu,Peut-être
+435,P026,P026 - Lunettes Rappeler,1,50.0,Clients similaires,Oui
+435,P047,P047 - Meubles Saison,2,50.0,Contenu,Oui
+435,P153,P153 - Meubles Maître,3,50.0,Contenu,Oui
+435,P188,P188 - Meubles Page,4,50.0,Contenu,Oui
+435,P108,P108 - Meubles Immense,5,50.0,Contenu,Oui
+436,P016,P016 - Sacs Fleur,1,50.0,Contenu,Oui
+436,P030,P030 - Sacs Sec,2,50.0,Contenu,Oui
+436,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+436,P013,P013 - Sacs Fumée,4,48.5,Contenu,Peut-être
+436,P068,P068 - Sacs Commander,5,48.5,Contenu,Peut-être
+437,P093,P093 - Tablettes Angoisse,1,50.0,Contenu,Oui
+437,P123,P123 - Tablettes Étranger,2,50.0,Contenu,Oui
+437,P168,P168 - Téléphones Profondément,3,50.0,Clients similaires + Contenu,Oui
+437,P182,P182 - Tablettes Oui,4,50.0,Contenu,Oui
+437,P128,P128 - Tablettes Poésie,5,50.0,Contenu,Oui
+438,P102,P102 - Tablettes Sec,1,50.0,Clients similaires,Oui
+438,P121,P121 - Lunettes Cher,2,50.0,Contenu,Oui
+438,P167,P167 - Lunettes Fois,3,48.2,Contenu,Peut-être
+438,P107,P107 - Lunettes Glace,4,46.8,Contenu,Peut-être
+438,P027,P027 - Lunettes Obéir,5,46.8,Contenu,Peut-être
+439,P026,P026 - Lunettes Rappeler,1,79.7,Clients similaires + Contenu,Oui
+439,P135,P135 - Lunettes Plaindre,2,79.7,Clients similaires + Contenu,Oui
+439,P013,P013 - Sacs Fumée,3,51.4,Clients similaires + Contenu,Oui
+439,P034,P034 - Montres Oiseau,4,50.0,Contenu,Oui
+439,P036,P036 - Casques Supérieur,5,50.0,Clients similaires,Oui
+441,P174,P174 - Montres Feuille,1,50.0,Clients similaires,Oui
+441,P160,P160 - Jeux de société Temps,2,50.0,Contenu,Oui
+441,P033,P033 - Jeux de société Sur,3,48.1,Contenu,Peut-être
+441,P171,P171 - Décoration Mon,4,44.1,Contenu,Peut-être
+441,P133,P133 - Décoration Ne,5,44.1,Contenu,Peut-être
+442,P003,P003 - Téléphones Reculer,1,50.0,Clients similaires,Oui
+442,P007,P007 - Sacs Salle,2,50.0,Clients similaires,Oui
+442,P011,P011 - Sacs Fatigue,3,50.0,Clients similaires,Oui
+442,P032,P032 - Écrans Un,4,50.0,Contenu,Oui
+442,P050,P050 - Sacs Rapport,5,50.0,Clients similaires,Oui
+443,P008,P008 - Jouets Vin,1,68.7,Clients similaires + Contenu,Oui
+443,P148,P148 - Écrans Espèce,2,61.9,Clients similaires + Contenu,Oui
+443,P088,P088 - Écrans Arracher,3,61.9,Clients similaires + Contenu,Oui
+443,P060,P060 - Téléphones Mode,4,51.2,Clients similaires + Contenu,Oui
+443,P059,P059 - Jeux de société Monter,5,51.1,Clients similaires + Contenu,Oui
+445,P023,P023 - Vaisselle Besoin,1,61.3,Clients similaires + Contenu,Oui
+445,P132,P132 - Vaisselle Morceau,2,61.3,Clients similaires + Contenu,Oui
+445,P184,P184 - Vaisselle Miser,3,57.1,Clients similaires + Contenu,Oui
+445,P032,P032 - Écrans Un,4,50.0,Contenu,Oui
+445,P053,P053 - Jeux de société Note,5,50.0,Clients similaires,Oui
+446,P072,P072 - Écrans Mien,1,57.7,Clients similaires + Contenu,Oui
+446,P121,P121 - Lunettes Cher,2,50.0,Clients similaires + Contenu,Oui
+446,P167,P167 - Lunettes Fois,3,48.3,Contenu,Peut-être
+446,P135,P135 - Lunettes Plaindre,4,46.9,Contenu,Peut-être
+446,P027,P027 - Lunettes Obéir,5,46.9,Contenu,Peut-être
+447,P047,P047 - Meubles Saison,1,73.8,Clients similaires + Contenu,Oui
+447,P067,P067 - Meubles Billet,2,50.0,Contenu,Oui
+447,P175,P175 - Tablettes Comme,3,50.0,Clients similaires,Oui
+447,P153,P153 - Meubles Maître,4,48.8,Contenu,Peut-être
+447,P108,P108 - Meubles Immense,5,48.8,Contenu,Peut-être
+448,P055,P055 - Meubles Chien,1,64.0,Clients similaires + Contenu,Oui
+448,P002,P002 - Casques Été,2,50.0,Clients similaires,Oui
+448,P116,P116 - Consoles Trente,3,50.0,Contenu,Oui
+448,P010,P010 - Consoles Marchand,4,50.0,Contenu,Oui
+448,P046,P046 - Téléphones Inutile,5,50.0,Clients similaires,Oui
+449,P098,P098 - Vaisselle Importer,1,89.4,Clients similaires + Contenu,Oui
+449,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+449,P043,P043 - PC Drame,3,48.6,Contenu,Peut-être
+449,P074,P074 - PC Résistance,4,48.6,Contenu,Peut-être
+449,P073,P073 - PC Heure,5,48.6,Contenu,Peut-être
+451,P019,P019 - Claviers Te,1,50.0,Contenu,Oui
+451,P018,P018 - Écrans Travail,2,50.0,Clients similaires,Oui
+451,P078,P078 - Jouets Que,3,49.0,Contenu,Peut-être
+451,P169,P169 - Claviers Politique,4,40.4,Clients similaires + Contenu,Peut-être
+451,P040,P040 - Claviers Blanc,5,40.4,Contenu,Peut-être
+452,P102,P102 - Tablettes Sec,1,50.0,Clients similaires,Oui
+452,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+452,P003,P003 - Téléphones Reculer,3,41.7,Clients similaires + Contenu,Peut-être
+452,P073,P073 - PC Heure,4,33.8,Contenu,Peut-être
+452,P090,P090 - PC Guère,5,33.8,Contenu,Peut-être
+453,P002,P002 - Casques Été,1,50.0,Clients similaires,Oui
+453,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+453,P073,P073 - PC Heure,3,50.0,Contenu,Oui
+453,P090,P090 - PC Guère,4,50.0,Contenu,Oui
+453,P070,P070 - PC Respecter,5,50.0,Contenu,Oui
+454,P102,P102 - Tablettes Sec,1,50.0,Contenu,Oui
+454,P169,P169 - Claviers Politique,2,50.0,Clients similaires + Contenu,Oui
+454,P193,P193 - Vaisselle Perte,3,50.0,Clients similaires,Oui
+454,P149,P149 - PC Empêcher,4,49.7,Clients similaires + Contenu,Peut-être
+454,P093,P093 - Tablettes Angoisse,5,48.9,Contenu,Peut-être
+455,P081,P081 - Montres Jeune,1,50.0,Clients similaires,Oui
+455,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+455,P043,P043 - PC Drame,3,48.8,Contenu,Peut-être
+455,P074,P074 - PC Résistance,4,48.8,Contenu,Peut-être
+455,P101,P101 - PC Roman,5,48.8,Contenu,Peut-être
+456,P134,P134 - Décoration Rouler,1,90.4,Clients similaires + Contenu,Oui
+456,P096,P096 - Décoration Endroit,2,51.7,Clients similaires + Contenu,Oui
+456,P133,P133 - Décoration Ne,3,50.0,Contenu,Oui
+456,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+456,P167,P167 - Lunettes Fois,5,50.0,Clients similaires,Oui
+457,P189,P189 - Sacs Grand,1,50.0,Contenu,Oui
+457,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+457,P089,P089 - Téléphones Couvrir,3,48.1,Contenu,Peut-être
+457,P114,P114 - Téléphones Toit,4,48.1,Contenu,Peut-être
+457,P003,P003 - Téléphones Reculer,5,48.1,Contenu,Peut-être
+459,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+459,P167,P167 - Lunettes Fois,2,50.0,Clients similaires,Oui
+459,P160,P160 - Jeux de société Temps,3,44.8,Contenu,Peut-être
+459,P079,P079 - Jeux de société Tourner,4,44.8,Contenu,Peut-être
+459,P119,P119 - Jeux de société Riche,5,44.1,Contenu,Peut-être
+460,P138,P138 - Téléphones Type,1,62.5,Clients similaires + Contenu,Oui
+460,P056,P056 - Téléphones Côté,2,50.0,Contenu,Oui
+460,P197,P197 - Téléphones Enfin,3,50.0,Contenu,Oui
+460,P143,P143 - Téléphones Parvenir,4,50.0,Contenu,Oui
+460,P193,P193 - Vaisselle Perte,5,50.0,Clients similaires,Oui
+461,P008,P008 - Jouets Vin,1,50.0,Clients similaires,Oui
+461,P034,P034 - Montres Oiseau,2,50.0,Contenu,Oui
+461,P048,P048 - Montres Baisser,3,50.0,Contenu,Oui
+461,P081,P081 - Montres Jeune,4,50.0,Clients similaires + Contenu,Oui
+461,P112,P112 - Montres Observer,5,50.0,Contenu,Oui
+462,P098,P098 - Vaisselle Importer,1,80.6,Clients similaires + Contenu,Oui
+462,P015,P015 - Vaisselle François,2,79.0,Clients similaires + Contenu,Oui
+462,P172,P172 - Vaisselle Phrase,3,71.9,Clients similaires + Contenu,Oui
+462,P108,P108 - Meubles Immense,4,54.0,Clients similaires + Contenu,Oui
+462,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+463,P074,P074 - PC Résistance,1,80.0,Clients similaires + Contenu,Oui
+463,P018,P018 - Écrans Travail,2,54.8,Clients similaires + Contenu,Oui
+463,P039,P039 - Écrans Avoir,3,50.0,Contenu,Oui
+463,P034,P034 - Montres Oiseau,4,50.0,Clients similaires,Oui
+463,P032,P032 - Écrans Un,5,50.0,Contenu,Oui
+465,P102,P102 - Tablettes Sec,1,50.0,Clients similaires + Contenu,Oui
+465,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+465,P128,P128 - Tablettes Poésie,3,49.0,Contenu,Peut-être
+465,P123,P123 - Tablettes Étranger,4,49.0,Contenu,Peut-être
+465,P182,P182 - Tablettes Oui,5,49.0,Contenu,Peut-être
+466,P004,P004 - Consoles Appeler,1,50.0,Contenu,Oui
+466,P010,P010 - Consoles Marchand,2,50.0,Contenu,Oui
+466,P115,P115 - Consoles Souvenir,3,50.0,Contenu,Oui
+466,P116,P116 - Consoles Trente,4,50.0,Contenu,Oui
+466,P081,P081 - Montres Jeune,5,50.0,Clients similaires,Oui
+467,P003,P003 - Téléphones Reculer,1,50.0,Contenu,Oui
+467,P089,P089 - Téléphones Couvrir,2,50.0,Clients similaires + Contenu,Oui
+467,P056,P056 - Téléphones Côté,3,50.0,Contenu,Oui
+467,P168,P168 - Téléphones Profondément,4,50.0,Contenu,Oui
+467,P143,P143 - Téléphones Parvenir,5,50.0,Contenu,Oui
+468,P033,P033 - Jeux de société Sur,1,50.0,Contenu,Oui
+468,P193,P193 - Vaisselle Perte,2,50.0,Clients similaires,Oui
+468,P079,P079 - Jeux de société Tourner,3,44.8,Contenu,Peut-être
+468,P160,P160 - Jeux de société Temps,4,44.8,Contenu,Peut-être
+468,P109,P109 - Jeux de société Remplacer,5,44.1,Contenu,Peut-être
+470,P121,P121 - Lunettes Cher,1,93.8,Clients similaires + Contenu,Oui
+470,P174,P174 - Montres Feuille,2,93.0,Clients similaires + Contenu,Oui
+470,P026,P026 - Lunettes Rappeler,3,89.6,Clients similaires + Contenu,Oui
+470,P096,P096 - Décoration Endroit,4,84.6,Clients similaires + Contenu,Oui
+470,P003,P003 - Téléphones Reculer,5,81.2,Clients similaires + Contenu,Oui
+471,P032,P032 - Écrans Un,1,50.0,Contenu,Oui
+471,P061,P061 - Montres Mémoire,2,50.0,Clients similaires,Oui
+471,P039,P039 - Écrans Avoir,3,50.0,Contenu,Oui
+471,P066,P066 - Écrans Dans,4,50.0,Contenu,Oui
+471,P137,P137 - PC Poids,5,50.0,Clients similaires,Oui
+473,P074,P074 - PC Résistance,1,50.0,Contenu,Oui
+473,P043,P043 - PC Drame,2,50.0,Contenu,Oui
+473,P070,P070 - PC Respecter,3,50.0,Contenu,Oui
+473,P073,P073 - PC Heure,4,50.0,Contenu,Oui
+473,P101,P101 - PC Roman,5,50.0,Contenu,Oui
+474,P169,P169 - Claviers Politique,1,60.4,Clients similaires + Contenu,Oui
+474,P008,P008 - Jouets Vin,2,50.0,Clients similaires,Oui
+474,P019,P019 - Claviers Te,3,50.0,Contenu,Oui
+474,P040,P040 - Claviers Blanc,4,40.4,Contenu,Peut-être
+474,P117,P117 - Écrans Court,5,40.0,Clients similaires,Peut-être
+475,P098,P098 - Vaisselle Importer,1,70.0,Clients similaires + Contenu,Oui
+475,P015,P015 - Vaisselle François,2,63.0,Clients similaires + Contenu,Oui
+475,P172,P172 - Vaisselle Phrase,3,56.8,Clients similaires + Contenu,Oui
+475,P045,P045 - Décoration Part,4,52.3,Clients similaires + Contenu,Oui
+475,P092,P092 - Vaisselle Monter,5,45.0,Contenu,Peut-être
+478,P132,P132 - Vaisselle Morceau,1,97.8,Clients similaires + Contenu,Oui
+478,P028,P028 - Écrans Conversation,2,52.2,Clients similaires + Contenu,Oui
+478,P042,P042 - Téléphones Nord,3,50.0,Clients similaires,Oui
+478,P022,P022 - Écrans Appuyer,4,50.0,Clients similaires,Oui
+478,P092,P092 - Vaisselle Monter,5,50.0,Contenu,Oui
+479,P066,P066 - Écrans Dans,1,51.5,Clients similaires + Contenu,Oui
+479,P003,P003 - Téléphones Reculer,2,50.0,Clients similaires,Oui
+479,P063,P063 - Casques Gauche,3,50.0,Clients similaires,Oui
+479,P008,P008 - Jouets Vin,4,50.0,Clients similaires,Oui
+479,P024,P024 - Consoles Terrible,5,50.0,Clients similaires,Oui
+480,P098,P098 - Vaisselle Importer,1,70.0,Clients similaires + Contenu,Oui
+480,P015,P015 - Vaisselle François,2,63.0,Clients similaires + Contenu,Oui
+480,P172,P172 - Vaisselle Phrase,3,56.8,Clients similaires + Contenu,Oui
+480,P045,P045 - Décoration Part,4,52.3,Clients similaires + Contenu,Oui
+480,P092,P092 - Vaisselle Monter,5,45.0,Contenu,Peut-être
+482,P166,P166 - Jouets Effet,1,58.8,Clients similaires + Contenu,Oui
+482,P078,P078 - Jouets Que,2,50.0,Contenu,Oui
+482,P183,P183 - Claviers Événement,3,50.0,Clients similaires,Oui
+482,P193,P193 - Vaisselle Perte,4,50.0,Clients similaires,Oui
+482,P082,P082 - Jouets Politique,5,40.0,Contenu,Peut-être
+483,P121,P121 - Lunettes Cher,1,91.0,Clients similaires + Contenu,Oui
+483,P085,P085 - Écrans Suite,2,50.0,Clients similaires,Oui
+483,P034,P034 - Montres Oiseau,3,50.0,Clients similaires,Oui
+483,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+483,P144,P144 - PC Fleur,5,50.0,Clients similaires,Oui
+484,P193,P193 - Vaisselle Perte,1,50.0,Clients similaires,Oui
+484,P189,P189 - Sacs Grand,2,50.0,Contenu,Oui
+484,P016,P016 - Sacs Fleur,3,47.7,Contenu,Peut-être
+484,P030,P030 - Sacs Sec,4,47.7,Contenu,Peut-être
+484,P054,P054 - Sacs Trésor,5,46.3,Contenu,Peut-être
+486,P138,P138 - Téléphones Type,1,70.9,Clients similaires + Contenu,Oui
+486,P167,P167 - Lunettes Fois,2,50.6,Clients similaires + Contenu,Oui
+486,P026,P026 - Lunettes Rappeler,3,50.5,Clients similaires + Contenu,Oui
+486,P185,P185 - Lunettes Soumettre,4,50.5,Clients similaires + Contenu,Oui
+486,P096,P096 - Décoration Endroit,5,50.0,Clients similaires,Oui
+487,P193,P193 - Vaisselle Perte,1,82.2,Clients similaires + Contenu,Oui
+487,P092,P092 - Vaisselle Monter,2,50.0,Contenu,Oui
+487,P017,P017 - Vaisselle Déclarer,3,47.7,Contenu,Peut-être
+487,P087,P087 - Vaisselle Ci,4,47.7,Contenu,Peut-être
+487,P023,P023 - Vaisselle Besoin,5,47.7,Contenu,Peut-être
+489,P141,P141 - Téléphones Content,1,67.1,Clients similaires + Contenu,Oui
+489,P155,P155 - Meubles Sein,2,50.0,Clients similaires,Oui
+489,P020,P020 - Jouets Quitter,3,50.0,Clients similaires,Oui
+489,P139,P139 - Casques Père,4,50.0,Clients similaires,Oui
+489,P133,P133 - Décoration Ne,5,50.0,Contenu,Oui
+490,P193,P193 - Vaisselle Perte,1,82.8,Clients similaires + Contenu,Oui
+490,P172,P172 - Vaisselle Phrase,2,68.1,Clients similaires + Contenu,Oui
+490,P023,P023 - Vaisselle Besoin,3,67.8,Clients similaires + Contenu,Oui
+490,P098,P098 - Vaisselle Importer,4,65.8,Clients similaires + Contenu,Oui
+490,P092,P092 - Vaisselle Monter,5,50.0,Contenu,Oui
+492,P001,P001 - Téléphones Supporter,1,50.0,Clients similaires,Oui
+492,P033,P033 - Jeux de société Sur,2,50.0,Contenu,Oui
+492,P026,P026 - Lunettes Rappeler,3,50.0,Clients similaires,Oui
+492,P064,P064 - Sacs Bas,4,50.0,Clients similaires,Oui
+492,P057,P057 - Casques Peau,5,50.0,Clients similaires,Oui
+493,P167,P167 - Lunettes Fois,1,50.1,Clients similaires + Contenu,Oui
+493,P014,P014 - Jeux de société Voilà,2,50.0,Clients similaires,Oui
+493,P048,P048 - Montres Baisser,3,50.0,Contenu,Oui
+493,P129,P129 - Montres Envoyer,4,50.0,Contenu,Oui
+493,P081,P081 - Montres Jeune,5,50.0,Contenu,Oui
+494,P024,P024 - Consoles Terrible,1,50.0,Clients similaires,Oui
+494,P133,P133 - Décoration Ne,2,50.0,Contenu,Oui
+494,P171,P171 - Décoration Mon,3,50.0,Contenu,Oui
+494,P157,P157 - Décoration Blanc,4,41.3,Contenu,Peut-être
+494,P134,P134 - Décoration Rouler,5,41.3,Clients similaires + Contenu,Peut-être
+495,P172,P172 - Vaisselle Phrase,1,82.8,Clients similaires + Contenu,Oui
+495,P193,P193 - Vaisselle Perte,2,79.7,Clients similaires + Contenu,Oui
+495,P019,P019 - Claviers Te,3,50.0,Contenu,Oui
+495,P169,P169 - Claviers Politique,4,40.4,Contenu,Peut-être
+495,P040,P040 - Claviers Blanc,5,40.4,Contenu,Peut-être
+496,P019,P019 - Claviers Te,1,50.0,Contenu,Oui
+496,P134,P134 - Décoration Rouler,2,50.0,Clients similaires,Oui
+496,P169,P169 - Claviers Politique,3,40.8,Contenu,Peut-être
+496,P044,P044 - Claviers Témoin,4,39.7,Contenu,Peut-être
+496,P052,P052 - Claviers Cerveau,5,39.7,Contenu,Peut-être
+497,P061,P061 - Montres Mémoire,1,70.1,Clients similaires + Contenu,Oui
+497,P106,P106 - Meubles Inconnu,2,63.5,Clients similaires + Contenu,Oui
+497,P088,P088 - Écrans Arracher,3,50.0,Clients similaires,Oui
+497,P171,P171 - Décoration Mon,4,50.0,Contenu,Oui
+497,P133,P133 - Décoration Ne,5,50.0,Contenu,Oui
+498,P001,P001 - Téléphones Supporter,1,50.0,Clients similaires,Oui
+498,P039,P039 - Écrans Avoir,2,50.0,Contenu,Oui
+498,P066,P066 - Écrans Dans,3,50.0,Contenu,Oui
+498,P070,P070 - PC Respecter,4,50.0,Clients similaires,Oui
+498,P074,P074 - PC Résistance,5,50.0,Clients similaires,Oui

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Créer un compte — DataVision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body>
+
+<button class="tfloat" data-theme-toggle aria-label="Thème">
+  <svg class="imoon" viewBox="0 0 20 20" fill="none"><path d="M17.5 11A8 8 0 119 2.5a6 6 0 008.5 8.5z" stroke="currentColor" stroke-width="1.5"/></svg>
+  <svg class="isun" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M4.2 15.8l1.4-1.4M14.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+</button>
+
+<div class="lp">
+  <div class="ll">
+    <div class="lb">
+      <div class="ll-logo">
+        <div class="ll-logo-i">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="13" width="4" height="8" rx="1.2" fill="currentColor"/><rect x="10" y="8" width="4" height="13" rx="1.2" fill="currentColor"/><rect x="17" y="3" width="4" height="18" rx="1.2" fill="currentColor"/></svg>
+        </div>
+        <span class="ll-logo-t">Data<span>Vision</span> Store</span>
+      </div>
+
+      <h1 class="lh">Rejoignez<br>la boutique.</h1>
+      <p class="ls">Votre compte est enregistré dans l'entrepôt de données. Dès votre
+        premier achat, le moteur de recommandation apprend vos préférences.</p>
+
+      <div class="lfeat">
+        <div class="lf">
+          <div class="lf-i"><svg viewBox="0 0 20 20" fill="none"><path d="M3 6c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7-1.3-7-3z" stroke="currentColor" stroke-width="1.4"/><path d="M3 6v8c0 1.7 3.1 3 7 3s7-1.3 7-3V6" stroke="currentColor" stroke-width="1.4"/></svg></div>
+          <div><b>Entrée par le fichier source</b>
+            Votre profil traverse ensuite l'ETL Talend jusqu'à l'entrepôt</div>
+        </div>
+        <div class="lf">
+          <div class="lf-i"><svg viewBox="0 0 20 20" fill="none"><rect x="4" y="9" width="12" height="8.5" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6a3 3 0 116 0v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <div><b>Mot de passe haché</b>Jamais stocké en clair, dans une table séparée</div>
+        </div>
+        <div class="lf">
+          <div class="lf-i"><svg viewBox="0 0 20 20" fill="none"><path d="M10 1.5l2.3 5.5 5.7.5-4.4 3.8 1.4 5.7L10 14l-5 3 1.4-5.7L2 7.5l5.7-.5L10 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+          <div><b>Démarrage à froid</b>Sans historique, on part des best-sellers</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lr">
+    <div class="lc" style="max-width:460px;">
+      <h2 class="lt">Créer un compte</h2>
+      <p class="lsub">Quelques informations pour ouvrir votre espace client.</p>
+
+      <div class="etl-mini">
+        <span class="etl-step on">Fichier source</span>
+        <span class="etl-arr">→</span>
+        <span class="etl-step {{ 'half' if mode != 'CSV' }}">sa_pfe</span>
+        <span class="etl-arr">→</span>
+        <span class="etl-step {{ 'half' if mode != 'CSV' }}">dw_pfe</span>
+      </div>
+      <p class="etl-note">Votre inscription est écrite dans le fichier lu par Talend,
+        au format exact des lignes existantes. Elle apparaîtra dans l'entrepôt après la
+        prochaine alimentation — d'ici là, vos recommandations sont celles du démarrage
+        à froid.</p>
+
+      {% if erreurs %}
+      <div class="flash error" style="flex-direction:column;align-items:flex-start;gap:.3rem;">
+        {% for e in erreurs %}<div>• {{ e }}</div>{% endfor %}
+      </div>
+      {% endif %}
+
+      <form method="POST">
+        <div class="grid2" style="gap:.85rem;">
+          <div class="fg">
+            <label class="lbl" for="prenom">Prénom</label>
+            <input class="fld" id="prenom" name="prenom" value="{{ form.get('prenom','') }}" required>
+          </div>
+          <div class="fg">
+            <label class="lbl" for="nom">Nom</label>
+            <input class="fld" id="nom" name="nom" value="{{ form.get('nom','') }}" required>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label class="lbl" for="email">Adresse e-mail</label>
+          <div class="iw">
+            <svg class="ii" viewBox="0 0 20 20" fill="none"><path d="M2.5 5.5L10 11l7.5-5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="1.5" y="3.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+            <input class="fld" type="email" id="email" name="email" placeholder="vous@exemple.com"
+                   value="{{ form.get('email','') }}" required>
+          </div>
+        </div>
+
+        <div class="grid2" style="gap:.85rem;">
+          <div class="fg">
+            <label class="lbl" for="ville">Ville</label>
+            <select class="fld" id="ville" name="ville" required>
+              <option value="">Choisir…</option>
+              {% for v in villes %}
+              <option value="{{ v }}" {% if form.get('ville')==v %}selected{% endif %}>{{ v }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="fg">
+            <label class="lbl" for="age">Âge</label>
+            <input class="fld" type="number" id="age" name="age" min="16" max="100"
+                   value="{{ form.get('age','') }}" required>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label class="lbl">Genre</label>
+          <div style="display:flex;gap:.5rem;">
+            {% for code, libelle in genres %}
+            <label class="radio-pill">
+              <input type="radio" name="genre" value="{{ code }}"
+                     {% if form.get('genre')==code %}checked{% endif %} required>
+              <span>{{ libelle }}</span>
+            </label>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="grid2" style="gap:.85rem;">
+          <div class="fg">
+            <label class="lbl" for="motdepasse">Mot de passe</label>
+            <div class="iw">
+              <svg class="ii" viewBox="0 0 20 20" fill="none"><rect x="4" y="9" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6a3 3 0 116 0v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <input class="fld" type="password" id="motdepasse" name="motdepasse"
+                     placeholder="6 caractères minimum" required>
+            </div>
+          </div>
+          <div class="fg">
+            <label class="lbl" for="confirmation">Confirmation</label>
+            <div class="iw">
+              <svg class="ii" viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <input class="fld" type="password" id="confirmation" name="confirmation"
+                     placeholder="Répétez" required>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-lg">
+          Créer mon compte
+          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+
+      <p class="hint">
+        Vous avez déjà un compte ? <a href="{{ url_for('login') }}"
+          style="color:var(--acc);font-weight:600;">Se connecter</a>
+      </p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

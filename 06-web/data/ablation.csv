@@ -1,0 +1,7 @@
+variante,brique,score,perte_points
+Systeme complet,-,85.1,0.0
+Fusion sans regles,regles,38.3,46.8
+Fusion sans semantique,semantique,78.7,6.4
+Fusion sans garde_fou,garde_fou,80.9,4.3
+Fusion sans conversation,conversation,80.9,4.3
+Fusion sans multilingue,multilingue,85.1,0.0

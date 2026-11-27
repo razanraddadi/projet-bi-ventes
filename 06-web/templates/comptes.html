@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}Comptes clients — DataVision BI{% endblock %}
+{% block ptitle %}Comptes clients{% endblock %}
+{% block bc %}<a href="{{ url_for('dashboard') }}">Accueil</a><span>›</span><span class="cur">Comptes</span>{% endblock %}
+{% block actions %}
+  <span class="src {{ 'reel' if sources.get('clients',{}).get('reel') else 'demo' }}">
+    <span class="dot"></span>{{ sources.get('clients',{}).get('note','—') }}
+  </span>
+{% endblock %}
+{% block content %}
+
+<div class="note">
+  <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M10 14v-4M10 6.5v.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <span>Convention : <b>prénom en minuscules, sans accent, + 123</b>.
+    <b>Un compte par client de l'entrepôt</b>, y compris ceux sans historique d'achat —
+    ils reçoivent des recommandations de démarrage à froid, ce qui est le comportement
+    correct. 136 adresses sont accentuées&nbsp;: la forme ASCII est affichée dessous et
+    fonctionne aussi à la connexion.
+    <b>En production, ces mots de passe seraient hachés et jamais affichés.</b></span>
+</div>
+
+<div class="card">
+  <div class="card-h">
+    <div>
+      <div class="card-t">
+        <svg viewBox="0 0 20 20" fill="none"><circle cx="7" cy="7" r="3.2" stroke="currentColor" stroke-width="1.4"/><path d="M1.5 17v-.8A5.5 5.5 0 0112.5 16v1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="15" cy="8" r="2.4" stroke="currentColor" stroke-width="1.4"/></svg>
+        <span id="cpt">{{ annuaire|length }}</span> comptes clients
+      </div>
+      <div class="sub">Triés par volume d'achats — les premiers donnent les meilleures démonstrations.</div>
+    </div>
+    <div class="filters" style="margin-right:.5rem;">
+      <button class="fchip on" onclick="fh('all',this)">Tous</button>
+      <button class="fchip" onclick="fh('oui',this)">Avec historique</button>
+      <button class="fchip" onclick="fh('non',this)">Démarrage à froid</button>
+    </div>
+    <div class="searchbox">
+      <svg viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M15 15l-3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <input id="rc" type="text" placeholder="Rechercher un client…">
+    </div>
+  </div>
+  <div class="card-b" style="padding-top:.4rem;">
+    <table class="tbl" id="tc">
+      <thead><tr><th>Client</th><th>ID</th><th>E-mail</th><th>Mot de passe</th>
+        <th>Ville</th><th class="num">Achats</th></tr></thead>
+      <tbody>
+        {% for a in annuaire %}
+        <tr data-s="{{ (a.nom ~ ' ' ~ a.email ~ ' ' ~ (a.alias or ''))|lower }}"
+            data-h="{{ 'oui' if a.historique else 'non' }}">
+          <td style="font-weight:600;">{{ a.nom }}</td>
+          <td><code>{{ a.client_id }}</code></td>
+          <td>
+            <code>{{ a.email }}</code>
+            {% if a.alias %}<br><code style="opacity:.6;font-size:.74rem;">{{ a.alias }}</code>{% endif %}
+          </td>
+          <td><code>{{ a.mdp }}</code></td>
+          <td style="color:var(--tm);">{{ a.ville or '—' }}</td>
+          <td class="num">
+            {% if a.achats %}{{ a.achats }}{% else %}
+            <span style="color:var(--ts);font-size:.74rem;">à froid</span>{% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock %}
+{% block js %}
+<script>
+var qh='all', qs='';
+function fh(v,el){qh=v;el.parentNode.querySelectorAll('.fchip').forEach(function(b){b.classList.remove('on');});el.classList.add('on');app();}
+document.getElementById('rc').addEventListener('input',function(){qs=this.value.toLowerCase();app();});
+function app(){
+  var n=0;
+  document.querySelectorAll('#tc tbody tr').forEach(function(r){
+    var ok=(qh==='all'||r.dataset.h===qh)&&(!qs||r.dataset.s.indexOf(qs)>=0);
+    r.style.display=ok?'':'none'; if(ok)n++;
+  });
+  var c=document.getElementById('cpt'); if(c)c.textContent=n;
+}
+</script>
+{% endblock %}
