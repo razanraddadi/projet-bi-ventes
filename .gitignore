@@ -36,6 +36,7 @@
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
 TempSaves/
+04-powerbi/exports/
 $*.pbix
 
 #
