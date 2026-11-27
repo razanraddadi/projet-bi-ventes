@@ -1,0 +1,120 @@
+# Intégration continue : à chaque git push, GitHub reconstruit tout le projet sur une machine vierge
+# et passe au rouge si quelque chose casse.
+#
+#   Job « entrepot » : recrée l'entrepôt dw_pfe depuis le dump, rejoue les contrôles qualité,
+#                      puis vérifie que le site Flask lit bien cet entrepôt.
+#   Job « web »      : relit le code du site (ruff), lance ses tests (pytest), construit l'image
+#                      Docker et vérifie que le conteneur démarre et répond.
+
+name: CI
+
+on: push
+
+jobs:
+  entrepot:
+    name: Entrepôt, contrôles qualité et intégration du site
+    runs-on: ubuntu-latest
+
+    # Une MariaDB temporaire, détruite à la fin du job.
+    services:
+      mariadb:
+        image: mariadb:10.11
+        env:
+          MARIADB_ROOT_PASSWORD: ci_root
+          MARIADB_DATABASE: dw_pfe
+          MARIADB_USER: pfe
+          MARIADB_PASSWORD: pfe_local
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="healthcheck.sh --connect --innodb_initialized"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=30
+
+    steps:
+      # 1. Récupérer le code du dépôt
+      - uses: actions/checkout@v7
+
+      # 2. Recréer l'entrepôt depuis le dump et installer la vue de contrôles
+      - name: Reconstruire l'entrepôt
+        run: |
+          DB="docker exec -i ${{ job.services.mariadb.id }} mariadb --default-character-set=utf8mb4 -uroot -pci_root dw_pfe"
+          $DB < 02-sql/00_dump_complet_dw_pfe.sql
+          $DB < 02-sql/controles_qualite.sql
+          $DB -e "SELECT COUNT(*) AS ventes FROM facttab"
+
+      # 3. Afficher les contrôles, et échouer si un contrôle BLOQUANT est en anomalie
+      - name: Contrôles qualité
+        run: |
+          DB="docker exec -i ${{ job.services.mariadb.id }} mariadb --default-character-set=utf8mb4 -uroot -pci_root dw_pfe"
+          $DB --table -e "SELECT * FROM v_controles_qualite"
+          BLOQUANTS=$($DB -N -e "SELECT COUNT(*) FROM v_controles_qualite WHERE niveau = 'BLOQUANT' AND anomalies > 0")
+          echo "Contrôles bloquants en anomalie : $BLOQUANTS"
+          test "$BLOQUANTS" = "0"
+
+      # 4. Le site lit-il bien cet entrepôt, et ses fichiers CSV sont-ils à jour ?
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: 06-web/requirements-dev.txt
+
+      - name: Tests d'intégration du site
+        working-directory: 06-web
+        env:
+          DB_HOST: 127.0.0.1
+          DB_PORT: "3306"
+          DB_USER: pfe
+          DB_PASSWORD: pfe_local
+          DB_NAME: dw_pfe
+        run: |
+          pip install -r requirements-dev.txt
+          pytest tests_integration
+
+  web:
+    name: Site Flask (ruff, pytest, image Docker)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 06-web
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: 06-web/requirements-dev.txt
+
+      - name: Installer les dépendances
+        run: pip install -r requirements-dev.txt
+
+      # Ruff relit le code sans l'exécuter : erreurs de syntaxe, noms non définis.
+      - name: Analyse du code (ruff)
+        run: ruff check .
+
+      # Les tests tournent sur les CSV de data/ : aucune base n'est nécessaire.
+      - name: Tests (pytest)
+        run: pytest
+
+      - name: Construire l'image Docker
+        run: docker build -t datavision-web:ci .
+
+      # Le conteneur démarre-t-il, et Docker le déclare-t-il « healthy » ?
+      - name: Démarrer le conteneur et vérifier qu'il répond
+        run: |
+          docker run -d --name site -p 5000:5000 -e SECRET_KEY=ci -e DB_NAME=absent datavision-web:ci
+          for i in $(seq 1 30); do
+            STATUT=$(docker inspect --format '{{.State.Health.Status}}' site)
+            echo "Santé du conteneur : $STATUT"
+            if [ "$STATUT" = "healthy" ]; then
+              curl -fsS http://localhost:5000/ | grep -q 'name="email"'
+              echo "La page de connexion répond."
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs site
+          exit 1
