@@ -121,19 +121,19 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Vérifier Docker
-        shell: pwsh
+        shell: powershell
         run: |
           docker --version
           docker compose version
           docker info
 
       - name: Déployer DataVision BI
-        shell: pwsh
+        shell: powershell
         run: |
           docker compose up -d --build --wait
 
       - name: Vérifier les conteneurs
-        shell: pwsh
+        shell: powershell
         run: |
           docker compose ps
           Write-Host "Déploiement DataVision BI terminé."
